@@ -1,0 +1,38 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets — large; download separately (see README / docs/DATASETS.md)
+ml/datasets/raw/
+ml/datasets/raw/
+ml/datasets/cleaned/
+
+# AI Studio tool scratch
+.aistudio/
+
+# Submission build output (regenerate with: git archive --format=zip --prefix=SAFWA-ML-Fashion/ HEAD -o SAFWA-ML-submission.zip)
+SAFWA-ML-submission.zip
+*.zip
+
+# Graphify knowledge graph (generated; rebuild with: uv run --python 3.12 --with "graphifyy[sql,mcp]==0.9.127" python -m graphify update .)
+graphify-out/
+
+# Server-side custom-products database (generated at runtime)
+backend/app/data/*.db
+
+# Raw Outfitters feed cache (scripts/import_outfitters.py)
+.cache/
+
+# ML pipeline intermediates (rebuilt by running the phases in order)
+ml/pipelines/*/work/

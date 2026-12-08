@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="254" viewBox="0 0 620 254" font-family="Helvetica, Arial, sans-serif">
+<rect width="620" height="254" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Validation F1 (bought again)</text>
+<text x="182" y="54" text-anchor="end" font-size="11" fill="#1a1714">Gradient Boosting</text>
+<rect x="190" y="44" width="360.0" height="14" fill="#1a1714"/>
+<text x="556.0" y="54" font-size="10" fill="#737373">0.520</text>
+<text x="182" y="76" text-anchor="end" font-size="11" fill="#1a1714">Linear Regression</text>
+<rect x="190" y="66" width="360.0" height="14" fill="#1a1714"/>
+<text x="556.0" y="76" font-size="10" fill="#737373">0.520</text>
+<text x="182" y="98" text-anchor="end" font-size="11" fill="#1a1714">Random Forest</text>
+<rect x="190" y="88" width="359.8" height="14" fill="#1a1714"/>
+<text x="555.8" y="98" font-size="10" fill="#737373">0.520</text>
+<text x="182" y="120" text-anchor="end" font-size="11" fill="#1a1714">Gradient Descent</text>
+<rect x="190" y="110" width="359.1" height="14" fill="#1a1714"/>
+<text x="555.1" y="120" font-size="10" fill="#737373">0.519</text>
+<text x="182" y="142" text-anchor="end" font-size="11" fill="#1a1714">SVM</text>
+<rect x="190" y="132" width="357.9" height="14" fill="#1a1714"/>
+<text x="553.9" y="142" font-size="10" fill="#737373">0.517</text>
+<text x="182" y="164" text-anchor="end" font-size="11" fill="#1a1714">Decision Tree</text>
+<rect x="190" y="154" width="353.9" height="14" fill="#1a1714"/>
+<text x="549.9" y="164" font-size="10" fill="#737373">0.512</text>
+<text x="182" y="186" text-anchor="end" font-size="11" fill="#1a1714">Logistic Regression</text>
+<rect x="190" y="176" width="352.5" height="14" fill="#1a1714"/>
+<text x="548.5" y="186" font-size="10" fill="#737373">0.509</text>
+<text x="182" y="208" text-anchor="end" font-size="11" fill="#1a1714">KNN</text>
+<rect x="190" y="198" width="339.2" height="14" fill="#1a1714"/>
+<text x="535.2" y="208" font-size="10" fill="#737373">0.490</text>
+<text x="182" y="230" text-anchor="end" font-size="11" fill="#1a1714">Best baseline</text>
+<rect x="190" y="220" width="343.3" height="14" fill="#b91c1c"/>
+<text x="539.3" y="230" font-size="10" fill="#737373">0.496</text>
+</svg>

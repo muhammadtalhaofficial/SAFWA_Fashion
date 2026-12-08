@@ -1,0 +1,233 @@
+{
+ "model": "K-Means (k-means++ seeding, Lloyd iterations), NumPy from scratch",
+ "task": "customer segmentation (RFM + age + channel)",
+ "dataset": "H&M Personalized Fashion Recommendations (Kaggle), cleaned by ml/preprocessing",
+ "cutoff": "2020-08-24",
+ "held_out_weeks": [
+  "2020-08-24",
+  "2020-09-22"
+ ],
+ "customers": 1337540,
+ "features": [
+  "recency (log days)",
+  "frequency (log shopping days)",
+  "monetary (log spend)"
+ ],
+ "scaler": {
+  "mean": [
+   4.75051,
+   1.57143,
+   3.29805
+  ],
+  "std": [
+   1.38293,
+   0.87169,
+   1.30155
+  ],
+  "transform": "recency, frequency, spend*100 as log(1 + x); then (x - mean) / std"
+ },
+ "described_by": [
+  "age",
+  "online share"
+ ],
+ "feature_sets_tried": [
+  {
+   "features": "R, F, M",
+   "k": 4,
+   "silhouette": 0.3853,
+   "stability_ari": 0.992,
+   "eta_squared": 0.1744,
+   "served": true
+  },
+  {
+   "features": "R, F, M + age",
+   "k": 3,
+   "silhouette": 0.3241,
+   "stability_ari": 0.9987,
+   "eta_squared": 0.1422,
+   "served": false
+  },
+  {
+   "features": "R, F, M + age + online share",
+   "k": 3,
+   "silhouette": 0.3059,
+   "stability_ari": 0.9992,
+   "eta_squared": 0.1424,
+   "served": false
+  }
+ ],
+ "centroids_z": [
+  [
+   -1.2144,
+   1.4962,
+   1.3101
+  ],
+  [
+   0.2169,
+   0.3686,
+   0.5208
+  ],
+  [
+   0.8242,
+   -0.8444,
+   -0.8403
+  ],
+  [
+   -0.8786,
+   -0.3982,
+   -0.4006
+  ]
+ ],
+ "k": 4,
+ "k_selection": [
+  {
+   "k": 2,
+   "inertia": 1737742.4,
+   "silhouette": 0.4735,
+   "davies_bouldin": 0.7933,
+   "stability_ari": 0.9992
+  },
+  {
+   "k": 3,
+   "inertia": 1290668.2,
+   "silhouette": 0.3768,
+   "davies_bouldin": 1.015,
+   "stability_ari": 0.9937
+  },
+  {
+   "k": 4,
+   "inertia": 1026450.0,
+   "silhouette": 0.3853,
+   "davies_bouldin": 0.9629,
+   "stability_ari": 0.992
+  },
+  {
+   "k": 5,
+   "inertia": 863031.6,
+   "silhouette": 0.3301,
+   "davies_bouldin": 1.003,
+   "stability_ari": 0.7254
+  },
+  {
+   "k": 6,
+   "inertia": 748333.1,
+   "silhouette": 0.3278,
+   "davies_bouldin": 0.9669,
+   "stability_ari": 0.7608
+  },
+  {
+   "k": 7,
+   "inertia": 663280.0,
+   "silhouette": 0.3066,
+   "davies_bouldin": 0.9784,
+   "stability_ari": 0.572
+  },
+  {
+   "k": 8,
+   "inertia": 603480.8,
+   "silhouette": 0.3111,
+   "davies_bouldin": 0.9996,
+   "stability_ari": 0.7827
+  }
+ ],
+ "k_rule": "highest silhouette among k = 3..8 with stability ARI >= 0.9",
+ "segments": [
+  {
+   "customers": 275742,
+   "pct_customers": 20.6,
+   "pct_revenue": 64.6,
+   "median_recency_days": 23.0,
+   "median_visits": 16.0,
+   "median_spend": 1.393,
+   "median_age": 31.0,
+   "median_online_share": 0.719,
+   "bought_next_4w_pct": 45.1,
+   "pct_revenue_next_4w": 66.5,
+   "centroid_z": [
+    -1.214,
+    1.496,
+    1.31
+   ],
+   "name": "Active frequent high spenders, 30 to 44",
+   "channel": "online and in store",
+   "action": "Protect: early access and new-in alerts; no discount needed.",
+   "id": 1
+  },
+  {
+   "customers": 325384,
+   "pct_customers": 24.3,
+   "pct_revenue": 24.2,
+   "median_recency_days": 165.0,
+   "median_visits": 6.0,
+   "median_spend": 0.4975,
+   "median_age": 32.0,
+   "median_online_share": 0.818,
+   "bought_next_4w_pct": 15.3,
+   "pct_revenue_next_4w": 18.9,
+   "centroid_z": [
+    0.217,
+    0.369,
+    0.521
+   ],
+   "name": "Lapsed regular buyers, 30 to 44",
+   "channel": "mostly online",
+   "action": "Win back: targeted offer and new-in picks; they bought regularly before.",
+   "id": 2
+  },
+  {
+   "customers": 534917,
+   "pct_customers": 40.0,
+   "pct_revenue": 6.6,
+   "median_recency_days": 420.0,
+   "median_visits": 1.0,
+   "median_spend": 0.0813,
+   "median_age": 33.0,
+   "median_online_share": 1.0,
+   "bought_next_4w_pct": 3.2,
+   "pct_revenue_next_4w": 5.5,
+   "centroid_z": [
+    0.824,
+    -0.844,
+    -0.84
+   ],
+   "name": "Lapsed occasional buyers, 30 to 44",
+   "channel": "mostly online",
+   "action": "Low-cost reminders only; most will not return.",
+   "id": 3
+  },
+  {
+   "customers": 201497,
+   "pct_customers": 15.1,
+   "pct_revenue": 4.6,
+   "median_recency_days": 41.0,
+   "median_visits": 2.0,
+   "median_spend": 0.1644,
+   "median_age": 29.0,
+   "median_online_share": 1.0,
+   "bought_next_4w_pct": 15.0,
+   "pct_revenue_next_4w": 9.1,
+   "centroid_z": [
+    -0.879,
+    -0.398,
+    -0.401
+   ],
+   "name": "Cooling occasional buyers, under 30",
+   "channel": "mostly online",
+   "action": "Light-touch reminders of best sellers in their categories.",
+   "id": 4
+  }
+ ],
+ "validation": {
+  "bought_next_4w_overall_pct": 16.6,
+  "eta_squared_kmeans": 0.1744,
+  "eta_squared_rfm_scores": 0.1602,
+  "rfm_score_group_rates_pct": [
+   2.1,
+   5.6,
+   14.0,
+   38.1
+  ],
+  "note": "eta squared = share of the variance in 'bought in the 4 held-out weeks' explained by the grouping; the held-out weeks were never used to build the segments."
+ },
+ "trained_at": "2026-12-07"
+}

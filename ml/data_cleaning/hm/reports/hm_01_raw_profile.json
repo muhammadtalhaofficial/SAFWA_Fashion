@@ -1,0 +1,888 @@
+{
+  "stage": "RAW (before cleaning)",
+  "generated": "2026-12-07",
+  "articles": {
+    "file": "articles.csv",
+    "rows": 105542,
+    "columns": 25,
+    "column_names": [
+      "article_id",
+      "product_code",
+      "prod_name",
+      "product_type_no",
+      "product_type_name",
+      "product_group_name",
+      "graphical_appearance_no",
+      "graphical_appearance_name",
+      "colour_group_code",
+      "colour_group_name",
+      "perceived_colour_value_id",
+      "perceived_colour_value_name",
+      "perceived_colour_master_id",
+      "perceived_colour_master_name",
+      "department_no",
+      "department_name",
+      "index_code",
+      "index_name",
+      "index_group_no",
+      "index_group_name",
+      "section_no",
+      "section_name",
+      "garment_group_no",
+      "garment_group_name",
+      "detail_desc"
+    ],
+    "missing": {
+      "article_id": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "product_code": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "prod_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "product_type_no": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "product_type_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "product_group_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "graphical_appearance_no": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "graphical_appearance_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "colour_group_code": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "colour_group_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "perceived_colour_value_id": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "perceived_colour_value_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "perceived_colour_master_id": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "perceived_colour_master_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "department_no": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "department_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "index_code": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "index_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "index_group_no": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "index_group_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "section_no": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "section_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "garment_group_no": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "garment_group_name": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "detail_desc": {
+        "missing": 416,
+        "pct": 0.394
+      }
+    },
+    "duplicate_article_ids": 0,
+    "unique_products (product_code)": 47224,
+    "placeholder_labels": {
+      "product_type_name": 121,
+      "product_group_name": 121,
+      "perceived_colour_value_name": 133,
+      "graphical_appearance_name": 52,
+      "garment_group_name": 3873,
+      "colour_group_name": 28
+    },
+    "redundant_code_columns": [
+      "product_type_no",
+      "graphical_appearance_no",
+      "colour_group_code",
+      "perceived_colour_value_id",
+      "perceived_colour_master_id",
+      "department_no",
+      "index_code",
+      "index_group_no",
+      "section_no",
+      "garment_group_no"
+    ],
+    "index_group": {
+      "Ladieswear": 39737,
+      "Baby/Children": 34711,
+      "Menswear": 12553,
+      "Sport": 3392,
+      "Divided": 15149
+    },
+    "product_group": {
+      "Garment Upper body": 42741,
+      "Garment Lower body": 19812,
+      "Garment Full body": 13292,
+      "Accessories": 11158,
+      "Underwear": 5490,
+      "Shoes": 5283,
+      "Swimwear": 3127,
+      "Socks & Tights": 2442,
+      "Nightwear": 1899,
+      "Unknown": 121,
+      "Underwear/nightwear": 54,
+      "Cosmetic": 49,
+      "Bags": 25,
+      "Items": 17,
+      "Furniture": 13,
+      "Garment and Shoe care": 9,
+      "Stationery": 5,
+      "Interior textile": 3,
+      "Fun": 2
+    },
+    "store_category_if_mapped": {
+      "T-Shirts": 14880,
+      "Dresses": 11818,
+      "Accessories": 11183,
+      "Sweaters": 10734,
+      "Trousers": 10244,
+      "Underwear & Nightwear": 9885,
+      "Shirts": 7384,
+      "Outerwear": 5552,
+      "Footwear": 5283,
+      "Shorts": 3648,
+      "Swimwear": 3127,
+      "Skirts": 2695,
+      "Activewear": 2652,
+      "Jeans": 2172,
+      "Sweatshirts": 2143,
+      "Other": 1693,
+      "Polos": 449
+    }
+  },
+  "customers": {
+    "file": "customers.csv",
+    "rows": 1371980,
+    "columns": 7,
+    "column_names": [
+      "customer_id",
+      "FN",
+      "Active",
+      "club_member_status",
+      "fashion_news_frequency",
+      "age",
+      "postal_code"
+    ],
+    "missing": {
+      "customer_id": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "FN": {
+        "missing": 895050,
+        "pct": 65.238
+      },
+      "Active": {
+        "missing": 907576,
+        "pct": 66.151
+      },
+      "club_member_status": {
+        "missing": 6062,
+        "pct": 0.442
+      },
+      "fashion_news_frequency": {
+        "missing": 16009,
+        "pct": 1.167
+      },
+      "age": {
+        "missing": 15861,
+        "pct": 1.156
+      },
+      "postal_code": {
+        "missing": 0,
+        "pct": 0.0
+      }
+    },
+    "duplicate_customer_ids": 0,
+    "value_counts": {
+      "FN": {
+        "<missing>": 895050,
+        "1.0": 476930
+      },
+      "Active": {
+        "<missing>": 907576,
+        "1.0": 464404
+      },
+      "club_member_status": {
+        "ACTIVE": 1272491,
+        "<missing>": 6062,
+        "PRE-CREATE": 92960,
+        "LEFT CLUB": 467
+      },
+      "fashion_news_frequency": {
+        "NONE": 877711,
+        "Regularly": 477416,
+        "<missing>": 16009,
+        "Monthly": 842,
+        "None": 2
+      }
+    },
+    "inconsistent_labels": {
+      "fashion_news_frequency": "'None' and 'NONE' both mean no newsletter"
+    },
+    "age": {
+      "count": 1356119,
+      "mean": 36.386964565794,
+      "std": 14.313622704203805,
+      "min": 16.0,
+      "q1": 24.0,
+      "median": 32.0,
+      "q3": 49.0,
+      "max": 99.0,
+      "p99": 71.0
+    },
+    "age_outside_16_99": 0,
+    "postal_code_unique": null
+  },
+  "transactions": {
+    "file": "transactions_train.csv",
+    "rows": 31788324,
+    "columns": 5,
+    "column_names": [
+      "t_dat",
+      "customer_id",
+      "article_id",
+      "price",
+      "sales_channel_id"
+    ],
+    "missing": {
+      "t_dat": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "customer_id": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "article_id": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "price": {
+        "missing": 0,
+        "pct": 0.0
+      },
+      "sales_channel_id": {
+        "missing": 0,
+        "pct": 0.0
+      }
+    },
+    "invalid_dates": 0,
+    "non_numeric_prices": 0,
+    "zero_or_negative_prices": 0,
+    "date_range": [
+      "2018-09-20",
+      "2020-09-22"
+    ],
+    "days_covered": 734,
+    "days_with_no_sales": 0,
+    "rows_per_day": {
+      "count": 734,
+      "mean": 43308.34332425068,
+      "std": 17063.389691528533,
+      "min": 12760.0,
+      "q1": 33935.75,
+      "median": 39515.5,
+      "q3": 47447.5,
+      "max": 198622.0,
+      "p99": 109422.07999999981
+    },
+    "busiest_day": "2019-09-28",
+    "price_exact": {
+      "min": 1.694915254237288e-05,
+      "max": 0.5915254237288136,
+      "mean": 0.02782927385390111
+    },
+    "price_sample_every_nth_row": 10,
+    "price_sample": {
+      "count": 3178832,
+      "mean": 0.027834246741346547,
+      "std": 0.019210378564812475,
+      "min": 1.694915254237288e-05,
+      "q1": 0.015796610169491524,
+      "median": 0.025406779661016947,
+      "q3": 0.033881355932203386,
+      "max": 0.5067796610169492,
+      "p99": 0.10083050847457627
+    },
+    "price_outlier_fences_by_product_type": {
+      "Trousers": {
+        "low": 0.005483473530012275,
+        "high": 0.19624929908726818,
+        "sample": 421618
+      },
+      "Skirt": {
+        "low": 0.005483473530012275,
+        "high": 0.19624929908726818,
+        "sample": 93122
+      },
+      "T-shirt": {
+        "low": 0.0010540317817785978,
+        "high": 0.13586522251404792,
+        "sample": 220237
+      },
+      "Belt": {
+        "low": 0.0018459895497073958,
+        "high": 0.1413035475767008,
+        "sample": 20393
+      },
+      "Sweater": {
+        "low": 0.0021133506361227525,
+        "high": 0.2714580344413735,
+        "sample": 277652
+      },
+      "Blouse": {
+        "low": 0.002472702091803699,
+        "high": 0.241297333207485,
+        "sample": 149642
+      },
+      "Cardigan": {
+        "low": 0.0021133506361227525,
+        "high": 0.2714580344413735,
+        "sample": 38044
+      },
+      "Scarf": {
+        "low": 0.0018459895497073958,
+        "high": 0.1413035475767008,
+        "sample": 15893
+      },
+      "Dress": {
+        "low": 0.0034727357022233123,
+        "high": 0.32803852423390417,
+        "sample": 324422
+      },
+      "Shirt": {
+        "low": 0.004155742066985008,
+        "high": 0.1634725852817542,
+        "sample": 78559
+      },
+      "Pumps": {
+        "low": 0.00695051115003122,
+        "high": 0.21897558478146203,
+        "sample": 3337
+      },
+      "Swimsuit": {
+        "low": 0.004107829846535622,
+        "high": 0.3353578372353999,
+        "sample": 28672
+      },
+      "Bra": {
+        "low": 0.002899455523468237,
+        "high": 0.17806402131776672,
+        "sample": 133505
+      },
+      "Blazer": {
+        "low": 0.014063885247834198,
+        "high": 0.22046768975517994,
+        "sample": 44963
+      },
+      "Underwear bottom": {
+        "low": 0.0013658774793810294,
+        "high": 0.14727382478383477,
+        "sample": 106657
+      },
+      "Pyjama jumpsuit/playsuit": {
+        "low": 0.001616634568493222,
+        "high": 0.3033673040447569,
+        "sample": 1261
+      },
+      "Hat/beanie": {
+        "low": 0.0010540317817785978,
+        "high": 0.13586522251404792,
+        "sample": 8776
+      },
+      "Heeled sandals": {
+        "low": 0.003902526172402499,
+        "high": 0.30885503358763744,
+        "sample": 6277
+      },
+      "Swimwear bottom": {
+        "low": 0.0038314960172458794,
+        "high": 0.08171442144595988,
+        "sample": 110334
+      },
+      "Hoodie": {
+        "low": 0.010713124139996286,
+        "high": 0.0803515513810036,
+        "sample": 48404
+      },
+      "Earring": {
+        "low": 0.0010540317817785978,
+        "high": 0.13586522251404792,
+        "sample": 17403
+      },
+      "Jacket": {
+        "low": 0.005291314830593202,
+        "high": 0.6782374509342831,
+        "sample": 59958
+      },
+      "Bag": {
+        "low": 0.004689003463562772,
+        "high": 0.1493210221617862,
+        "sample": 21674
+      },
+      "Bodysuit": {
+        "low": 0.0021133506361227525,
+        "high": 0.2714580344413735,
+        "sample": 13834
+      },
+      "Vest top": {
+        "low": 0.00047942725278075384,
+        "high": 0.3884033399067238,
+        "sample": 141483
+      },
+      "Ring": {
+        "low": 0.005540016816952595,
+        "high": 0.026474790439007488,
+        "sample": 3719
+      },
+      "Top": {
+        "low": 0.002050832575010412,
+        "high": 0.16776995259215374,
+        "sample": 158915
+      },
+      "Sneakers": {
+        "low": 0.0030923299325997496,
+        "high": 0.30156821101122416,
+        "sample": 12357
+      },
+      "Gloves": {
+        "low": 0.00025704240713252975,
+        "high": 0.8917440216714494,
+        "sample": 3496
+      },
+      "Coat": {
+        "low": 0.006906514622817047,
+        "high": 1.2426071426627043,
+        "sample": 11951
+      },
+      "Sunglasses": {
+        "low": 0.0010540317817785978,
+        "high": 0.13586522251404792,
+        "sample": 11686
+      },
+      "Boots": {
+        "low": 0.008778387905288154,
+        "high": 0.3139517158677572,
+        "sample": 18261
+      },
+      "Leggings/Tights": {
+        "low": 0.0021133506361227525,
+        "high": 0.2714580344413735,
+        "sample": 73247
+      },
+      "Socks": {
+        "low": 0.0008421689651727124,
+        "high": 0.10874678306173925,
+        "sample": 48614
+      },
+      "Pyjama set": {
+        "low": 0.006041519899466588,
+        "high": 0.12347291793980092,
+        "sample": 19121
+      },
+      "Jumpsuit/Playsuit": {
+        "low": 0.0026430110172880683,
+        "high": 0.339254563059339,
+        "sample": 22745
+      },
+      "Other accessories": {
+        "low": 0.0005239714398954403,
+        "high": 0.22949216991980634,
+        "sample": 9290
+      },
+      "Underwear Tights": {
+        "low": 0.0014463423259928705,
+        "high": 0.08910152115040984,
+        "sample": 20176
+      },
+      "Robe": {
+        "low": 0.01137558849578057,
+        "high": 0.11353232266659755,
+        "sample": 3506
+      },
+      "Sandals": {
+        "low": 0.0021133506361227525,
+        "high": 0.2714580344413735,
+        "sample": 12652
+      },
+      "Shorts": {
+        "low": 0.002249789194438629,
+        "high": 0.21559043739864492,
+        "sample": 115508
+      },
+      "Polo shirt": {
+        "low": 0.004509733790868502,
+        "high": 0.07725324161185382,
+        "sample": 8943
+      },
+      "Outdoor trousers": {
+        "low": 0.004231993114539182,
+        "high": 0.5426442713221203,
+        "sample": 828
+      },
+      "Flat shoe": {
+        "low": 0.004317237950896518,
+        "high": 0.32308240355720996,
+        "sample": 4791
+      },
+      "Cap/peaked": {
+        "low": 0.0006236223419655605,
+        "high": 0.27353801526738597,
+        "sample": 3040
+      },
+      "Pyjama bottom": {
+        "low": 0.0031920551621471126,
+        "high": 0.1071608294058778,
+        "sample": 9784
+      },
+      "Hair/alice band": {
+        "low": 0.001350495105140449,
+        "high": 0.07631257051749044,
+        "sample": 9128
+      },
+      "Other shoe": {
+        "low": 0.0011265559487678893,
+        "high": 1.1590343442442714,
+        "sample": 2708
+      },
+      "Hair ties": {
+        "low": 0.0009943670596592325,
+        "high": 0.01718990641942108,
+        "sample": 4628
+      },
+      "Bikini top": {
+        "low": 0.003624603686457412,
+        "high": 0.13222616686958846,
+        "sample": 112749
+      },
+      "Garment Set": {
+        "low": 0.003797578819801165,
+        "high": 0.12425743469417132,
+        "sample": 4090
+      },
+      "Outdoor Waistcoat": {
+        "low": 0.0010152304471143993,
+        "high": 1.58307124864064,
+        "sample": 1046
+      },
+      "Hat/brim": {
+        "low": 0.0026104175892735595,
+        "high": 0.10896637506749794,
+        "sample": 2722
+      },
+      "Ballerinas": {
+        "low": 0.00315142990882435,
+        "high": 0.09461157117875182,
+        "sample": 5034
+      },
+      "Hair string": {
+        "low": 0.0010424218123301634,
+        "high": 0.024748511763518475,
+        "sample": 4346
+      },
+      "Necklace": {
+        "low": 0.0020602021350565694,
+        "high": 0.055594709947721206,
+        "sample": 13279
+      },
+      "Underwear body": {
+        "low": 0.007099750303624423,
+        "high": 0.16168421470279754,
+        "sample": 8599
+      },
+      "Wedge": {
+        "low": 0.0031726716104048575,
+        "high": 0.40705111888532836,
+        "sample": 3965
+      },
+      "Dungarees": {
+        "low": 0.0035483288427418285,
+        "high": 0.4076554376337946,
+        "sample": 3532
+      },
+      "Kids Underwear top": {
+        "low": 0.0040174575460899,
+        "high": 0.07886086236981937,
+        "sample": 929
+      },
+      "Watch": {
+        "low": 0.0021133506361227525,
+        "high": 0.2714580344413735,
+        "sample": 608
+      },
+      "Underwear set": {
+        "low": 0.014327806053356354,
+        "high": 0.03904155136127214,
+        "sample": 1218
+      },
+      "Flip flop": {
+        "low": 0.0004994577318349214,
+        "high": 0.21824806838187719,
+        "sample": 2111
+      },
+      "Umbrella": {
+        "low": 0.0064592183802265335,
+        "high": 0.023595591429105226,
+        "sample": 513
+      },
+      "Unknown": {
+        "low": 0.005528510630635394,
+        "high": 0.13197001241890643,
+        "sample": 9527
+      },
+      "Hair clip": {
+        "low": 0.00021392357963164648,
+        "high": 0.13334936182827944,
+        "sample": 4083
+      },
+      "Costumes": {
+        "low": 0.015237119891365074,
+        "high": 0.018326157743326684,
+        "sample": 1008
+      },
+      "Outdoor overall": {
+        "low": 0.003912646884170498,
+        "high": 0.36837805205643526,
+        "sample": 169
+      },
+      "Tailored Waistcoat": {
+        "low": 0.013870862319186664,
+        "high": 0.06619935737661899,
+        "sample": 563
+      },
+      "Soft Toys": {
+        "low": 0.0008707971342797652,
+        "high": 0.20641755558936636,
+        "sample": 134
+      },
+      "Night gown": {
+        "low": 0.003095283094246047,
+        "high": 0.20389477070586667,
+        "sample": 4739
+      },
+      "Bracelet": {
+        "low": 0.004277745469126429,
+        "high": 0.03214064873649497,
+        "sample": 1008
+      },
+      "Slippers": {
+        "low": 0.0016896226173527594,
+        "high": 0.21722084830644417,
+        "sample": 2277
+      },
+      "Tie": {
+        "low": 0.0010540317817785978,
+        "high": 0.13586522251404792,
+        "sample": 648
+      },
+      "Fine cosmetics": {
+        "low": 0.0016853541114408915,
+        "high": 0.019173136909590667,
+        "sample": 136
+      },
+      "Bootie": {
+        "low": 0.0021885617930858265,
+        "high": 0.07854697679754213,
+        "sample": 282
+      },
+      "Bra extender": {
+        "low": 0.006881212661329796,
+        "high": 0.01359118061740904,
+        "sample": 155
+      },
+      "Nipple covers": {
+        "low": 0.0011776323321146208,
+        "high": 0.11719262574511295,
+        "sample": 642
+      },
+      "Swimwear set": {
+        "low": 0.008694390873881809,
+        "high": 0.0567848478479183,
+        "sample": 1955
+      },
+      "Waterbottle": {
+        "low": 0.0002655781881605043,
+        "high": 0.2584172738625276,
+        "sample": 243
+      },
+      "Earrings": {
+        "low": 0.0003966442970825513,
+        "high": 0.15137115557555259,
+        "sample": 1057
+      },
+      "Hairband": {
+        "low": 0.0034573069103870074,
+        "high": 0.016543655724675095,
+        "sample": 271
+      },
+      "Underdress": {
+        "low": 0.00867574346365243,
+        "high": 0.09412420976780835,
+        "sample": 904
+      },
+      "Wallet": {
+        "low": 0.002050832575010412,
+        "high": 0.16776995259215374,
+        "sample": 484
+      },
+      "Long John": {
+        "low": 0.004797969479387694,
+        "high": 0.06902904788673285,
+        "sample": 136
+      },
+      "Underwear corset": {
+        "low": 0.003495375587888225,
+        "high": 0.256118840493768,
+        "sample": 249
+      },
+      "Alice band": {
+        "low": 0.0002655781881605043,
+        "high": 0.2584172738625276,
+        "sample": 97
+      },
+      "Sarong": {
+        "low": 0.0007550691921154853,
+        "high": 0.6357779429077655,
+        "sample": 4406
+      },
+      "Braces": {
+        "low": 0.007062960013669403,
+        "high": 0.02206611020108263,
+        "sample": 209
+      },
+      "Weekend/Gym bag": {
+        "low": 0.009550961351497779,
+        "high": 0.1781076112308187,
+        "sample": 143
+      },
+      "Straw hat": {
+        "low": 0.006092673967124687,
+        "high": 0.03644539235630722,
+        "sample": 140
+      },
+      "Beanie": {
+        "low": 0.0020602021350565694,
+        "high": 0.055594709947721206,
+        "sample": 437
+      },
+      "Backpack": {
+        "low": 0.022224615666292455,
+        "high": 0.04648423357727865,
+        "sample": 165
+      },
+      "Felt hat": {
+        "low": 0.01745661914873583,
+        "high": 0.039680844009953295,
+        "sample": 138
+      },
+      "Heels": {
+        "low": 0.0031726716104048575,
+        "high": 0.40705111888532836,
+        "sample": 682
+      },
+      "Bucket hat": {
+        "low": 0.011987109165912892,
+        "high": 0.014839866638863159,
+        "sample": 210
+      },
+      "Flat shoes": {
+        "low": 0.010033899979447192,
+        "high": 0.17163879980562477,
+        "sample": 117
+      },
+      "Cap": {
+        "low": 0.008457627118644069,
+        "high": 0.008457627118644069,
+        "sample": 162
+      },
+      "Tote bag": {
+        "low": 0.022224615666292455,
+        "high": 0.04648423357727865,
+        "sample": 266
+      },
+      "Dog Wear": {
+        "low": 0.014327806053356354,
+        "high": 0.03904155136127214,
+        "sample": 368
+      },
+      "Mobile case": {
+        "low": 0.004889559143670564,
+        "high": 0.017561177843040655,
+        "sample": 160
+      },
+      "Cross-body bag": {
+        "low": 0.010713124139996286,
+        "high": 0.0803515513810036,
+        "sample": 85
+      }
+    },
+    "price_outliers_estimated": 93920,
+    "sales_channel": {
+      "2": 22379862,
+      "1": 9408462
+    },
+    "unique_articles": 104547,
+    "unique_customers": 1362281,
+    "rows_with_unknown_article": 0,
+    "rows_with_unknown_customer": 0,
+    "exact_duplicate_rows": 2974905,
+    "duplicate_note": "H&M writes one row per unit sold, so an identical row means the same customer bought 2+ units of the same item that day; not an error.",
+    "price_note": "Prices are scaled by H&M (not real currency), roughly 0 to 0.6."
+  },
+  "runtime_seconds": 407.4
+}

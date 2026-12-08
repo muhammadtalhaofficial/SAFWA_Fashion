@@ -1,0 +1,141 @@
+{
+  "params": {
+    "numeric": {
+      "recency_days": {
+        "median": 160.4944444444409,
+        "mean": 204.9149457506569,
+        "std": 172.92589708964098
+      },
+      "frequency": {
+        "median": 1.3862943611198906,
+        "mean": 1.4829148351253856,
+        "std": 0.7704158230680794
+      },
+      "monetary": {
+        "median": 6.636550048089151,
+        "mean": 6.676708961806831,
+        "std": 1.4277146933356375
+      },
+      "avg_basket": {
+        "median": 5.627405263058436,
+        "mean": 5.605867350485734,
+        "std": 0.7445183034973588
+      },
+      "avg_items": {
+        "median": 5.017279836814924,
+        "mean": 4.993025227838905,
+        "std": 0.9145033433364227
+      },
+      "n_products": {
+        "median": 3.7376696182833684,
+        "mean": 3.6936396704522845,
+        "std": 1.1809093604360428
+      },
+      "tenure_days": {
+        "median": 471.48333333332994,
+        "mean": 429.5170834465888,
+        "std": 180.9890583841604
+      },
+      "days_between": {
+        "median": 4.832265179321483,
+        "mean": 4.81929696740857,
+        "std": 0.7818485291025908
+      },
+      "return_rate": {
+        "median": 0.0,
+        "mean": 0.023301587409263715,
+        "std": 0.08438219890771972
+      },
+      "purchases_last_90": {
+        "median": 0.0,
+        "mean": 0.35568236419535215,
+        "std": 0.5315905640527804
+      },
+      "bought_same_season_last_year": {
+        "median": 1.0,
+        "mean": 0.5463441152487089,
+        "std": 0.4978475901134949
+      }
+    },
+    "categorical": {
+      "country": [
+        "United Kingdom",
+        "Germany",
+        "France",
+        "Spain",
+        "Belgium",
+        "Netherlands",
+        "Portugal",
+        "Sweden",
+        "__other__"
+      ]
+    },
+    "numeric_order": [
+      "recency_days",
+      "frequency",
+      "monetary",
+      "avg_basket",
+      "avg_items",
+      "n_products",
+      "tenure_days",
+      "days_between",
+      "return_rate",
+      "purchases_last_90",
+      "bought_same_season_last_year"
+    ],
+    "categorical_order": [
+      "country"
+    ],
+    "feature_order": [
+      "recency_days",
+      "frequency",
+      "monetary",
+      "avg_basket",
+      "avg_items",
+      "n_products",
+      "tenure_days",
+      "days_between",
+      "return_rate",
+      "purchases_last_90",
+      "bought_same_season_last_year",
+      "country=United Kingdom",
+      "country=Germany",
+      "country=France",
+      "country=Spain",
+      "country=Belgium",
+      "country=Netherlands",
+      "country=Portugal",
+      "country=Sweden",
+      "country=__other__"
+    ],
+    "n_features": 20
+  },
+  "numeric": [
+    "recency_days",
+    "frequency",
+    "monetary",
+    "avg_basket",
+    "avg_items",
+    "n_products",
+    "tenure_days",
+    "days_between",
+    "return_rate",
+    "purchases_last_90",
+    "bought_same_season_last_year"
+  ],
+  "skewed_log1p": [
+    "frequency",
+    "monetary",
+    "avg_basket",
+    "avg_items",
+    "n_products",
+    "days_between",
+    "purchases_last_90"
+  ],
+  "cutoff": "2011-09-11",
+  "horizon_days": 90,
+  "labels": [
+    "not back",
+    "came back"
+  ]
+}

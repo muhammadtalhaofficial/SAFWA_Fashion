@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="100" viewBox="0 0 620 100" font-family="Helvetica, Arial, sans-serif">
+<rect width="620" height="100" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Missing values by column (%)</text>
+<text x="182" y="54" text-anchor="end" font-size="11" fill="#1a1714">Customer ID</text>
+<rect x="190" y="44" width="360.0" height="14" fill="#1a1714"/>
+<text x="556.0" y="54" font-size="10" fill="#737373">22.77%</text>
+<text x="182" y="76" text-anchor="end" font-size="11" fill="#1a1714">Description</text>
+<rect x="190" y="66" width="6.5" height="14" fill="#1a1714"/>
+<text x="202.5" y="76" font-size="10" fill="#737373">0.41%</text>
+</svg>

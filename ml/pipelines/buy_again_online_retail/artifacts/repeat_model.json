@@ -1,0 +1,158 @@
+{
+  "task": "will the customer buy again in the next 90 days",
+  "dataset": "UCI Online Retail II (Chen 2019), Dec 2009 - Dec 2011",
+  "pipeline": "ml/pipelines/buy_again_online_retail (phases 1-11, one file per phase)",
+  "cutoff": "2011-09-11",
+  "horizon_days": 90,
+  "customers": 5256,
+  "test_customers": 789,
+  "came_back_share": 0.4355,
+  "model": "Linear Regression",
+  "threshold": 0.48,
+  "hyperparameters": {
+    "l2": 1.0
+  },
+  "metrics_test": {
+    "accuracy": 0.7389,
+    "precision": 0.676,
+    "recall": 0.7703,
+    "f1": 0.7201,
+    "roc_auc": 0.8175
+  },
+  "comparison_test": {
+    "linear_regression": {
+      "accuracy": 0.7389,
+      "precision": 0.676,
+      "recall": 0.7703,
+      "f1": 0.7201,
+      "roc_auc": 0.8175
+    },
+    "logistic_regression": {
+      "accuracy": 0.7389,
+      "precision": 0.6778,
+      "recall": 0.7645,
+      "f1": 0.7186,
+      "roc_auc": 0.8152
+    },
+    "gradient_descent": {
+      "accuracy": 0.7326,
+      "precision": 0.6684,
+      "recall": 0.7674,
+      "f1": 0.7145,
+      "roc_auc": 0.8161
+    },
+    "svm": {
+      "accuracy": 0.7275,
+      "precision": 0.6608,
+      "recall": 0.7703,
+      "f1": 0.7114,
+      "roc_auc": 0.8127
+    },
+    "knn": {
+      "accuracy": 0.692,
+      "precision": 0.6046,
+      "recall": 0.8488,
+      "f1": 0.7062,
+      "roc_auc": 0.8137
+    },
+    "decision_tree": {
+      "accuracy": 0.6502,
+      "precision": 0.5614,
+      "recall": 0.9041,
+      "f1": 0.6927,
+      "roc_auc": 0.8045
+    },
+    "random_forest": {
+      "accuracy": 0.7452,
+      "precision": 0.6848,
+      "recall": 0.7703,
+      "f1": 0.725,
+      "roc_auc": 0.8242
+    },
+    "gradient_boosting": {
+      "accuracy": 0.7402,
+      "precision": 0.6853,
+      "recall": 0.7471,
+      "f1": 0.7149,
+      "roc_auc": 0.825
+    },
+    "baseline": {
+      "accuracy": 0.7098,
+      "precision": 0.6976,
+      "recall": 0.5901,
+      "f1": 0.6394,
+      "roc_auc": 0.6962
+    }
+  },
+  "features": [
+    "recency_days",
+    "frequency",
+    "monetary",
+    "avg_basket",
+    "avg_items",
+    "n_products",
+    "tenure_days",
+    "days_between",
+    "return_rate",
+    "purchases_last_90",
+    "bought_same_season_last_year",
+    "country"
+  ],
+  "scored": {
+    "predicted_back": 2504,
+    "predicted_not_back": 2752,
+    "high_value_at_risk": 103,
+    "high_value_at_risk_spend": 440323.22
+  },
+  "at_risk_examples": [
+    {
+      "customer_id": "15098",
+      "net_spend": 39619.5,
+      "days_since_last": 92.3520833333314,
+      "p_back": 0.458
+    },
+    {
+      "customer_id": "13902",
+      "net_spend": 30375.26,
+      "days_since_last": 542.4520833333299,
+      "p_back": 0.24
+    },
+    {
+      "customer_id": "12482",
+      "net_spend": 21941.72,
+      "days_since_last": 486.29791666667006,
+      "p_back": 0.429
+    },
+    {
+      "customer_id": "15749",
+      "net_spend": 21535.9,
+      "days_since_last": 145.44444444444525,
+      "p_back": 0.468
+    },
+    {
+      "customer_id": "13687",
+      "net_spend": 11880.84,
+      "days_since_last": 348.3125,
+      "p_back": 0.47
+    },
+    {
+      "customer_id": "12357",
+      "net_spend": 11229.99,
+      "days_since_last": 298.5798611111095,
+      "p_back": 0.476
+    },
+    {
+      "customer_id": "18052",
+      "net_spend": 10877.18,
+      "days_since_last": 474.53402777777956,
+      "p_back": 0.224
+    },
+    {
+      "customer_id": "14091",
+      "net_spend": 9530.08,
+      "days_since_last": 564.3631944444423,
+      "p_back": 0.095
+    }
+  ],
+  "trained_at": "2026-12-07"
+}

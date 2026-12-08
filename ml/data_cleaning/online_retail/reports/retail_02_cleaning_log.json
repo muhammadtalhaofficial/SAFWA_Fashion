@@ -1,0 +1,102 @@
+{
+  "generated": "2026-12-07T15:04:05Z",
+  "steps": [
+    {
+      "rule": "R1",
+      "description": "drop rows with no invoice / stock code or a non-numeric quantity or price",
+      "rows_before": 1067371,
+      "rows_after": 1067371,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "rule": "R2",
+      "description": "drop exact duplicate rows (the same line entered twice)",
+      "rows_before": 1067371,
+      "rows_after": 1033036,
+      "rows_removed": 34335,
+      "values_changed": 0
+    },
+    {
+      "rule": "R3",
+      "description": "drop non-merchandise lines (postage, fees, discounts, manual and bad-debt adjustments, tests, vouchers)",
+      "rows_before": 1033036,
+      "rows_after": 1027235,
+      "rows_removed": 5801,
+      "values_changed": 0,
+      "by_kind": {
+        "postage": 2086,
+        "dotcom postage": 1425,
+        "manual entry": 1392,
+        "carriage": 278,
+        "discount": 173,
+        "gift voucher": 101,
+        "samples": 101,
+        "bank charges": 100,
+        "manual adjustment": 70,
+        "Amazon fee": 36,
+        "test product": 17,
+        "charity commission": 16,
+        "bad-debt adjustment": 6
+      }
+    },
+    {
+      "rule": "R4",
+      "description": "drop lines with price 0 or below (free or write-off lines, no sale value)",
+      "rows_before": 1027235,
+      "rows_after": 1021272,
+      "rows_removed": 5963,
+      "values_changed": 0
+    },
+    {
+      "rule": "R5",
+      "description": "drop quantity 0 or below on a non-cancelled invoice (stock write-offs)",
+      "rows_before": 1021272,
+      "rows_after": 1021272,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "rule": "R6",
+      "description": "keep cancellation invoices (C...) as returns with negative quantity; revenue becomes net of returns (cancellations with a positive quantity are dropped)",
+      "rows_before": 1021272,
+      "rows_after": 1021272,
+      "rows_removed": 0,
+      "values_changed": 0,
+      "returns": 17915
+    },
+    {
+      "rule": "R7",
+      "description": "missing Customer ID kept as a guest purchase (is_guest = 1): counted in revenue, not in customer counts",
+      "rows_before": 1021272,
+      "rows_after": 1021272,
+      "rows_removed": 0,
+      "values_changed": 227089
+    },
+    {
+      "rule": "R8",
+      "description": "missing Description filled with the most common description of the same stock code",
+      "rows_before": 1021272,
+      "rows_after": 1021272,
+      "rows_removed": 0,
+      "values_changed": 0,
+      "left_unknown": 0
+    },
+    {
+      "rule": "R9",
+      "description": "country 'Unspecified' relabelled 'Unknown' (kept in totals, not ranked as a country)",
+      "rows_before": 1021272,
+      "rows_after": 1021272,
+      "rows_removed": 0,
+      "values_changed": 750
+    },
+    {
+      "rule": "R10",
+      "description": "InvoiceDate converted from Excel serial numbers to timestamps",
+      "rows_before": 1021272,
+      "rows_after": 1021272,
+      "rows_removed": 0,
+      "values_changed": 1021272
+    }
+  ]
+}

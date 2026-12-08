@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="210" viewBox="0 0 620 210" font-family="Helvetica, Arial, sans-serif">
+<rect width="620" height="210" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Missing values by feature (%)</text>
+<text x="182" y="54" text-anchor="end" font-size="11" fill="#1a1714">weight_lbs</text>
+<rect x="190" y="44" width="360.0" height="14" fill="#1a1714"/>
+<text x="556.0" y="54" font-size="10" fill="#737373">15.6%</text>
+<text x="182" y="76" text-anchor="end" font-size="11" fill="#1a1714">bust_band</text>
+<rect x="190" y="66" width="221.1" height="14" fill="#1a1714"/>
+<text x="417.1" y="76" font-size="10" fill="#737373">9.6%</text>
+<text x="182" y="98" text-anchor="end" font-size="11" fill="#1a1714">cup</text>
+<rect x="190" y="88" width="221.1" height="14" fill="#1a1714"/>
+<text x="417.1" y="98" font-size="10" fill="#737373">9.6%</text>
+<text x="182" y="120" text-anchor="end" font-size="11" fill="#1a1714">body_type</text>
+<rect x="190" y="110" width="175.7" height="14" fill="#1a1714"/>
+<text x="371.7" y="120" font-size="10" fill="#737373">7.6%</text>
+<text x="182" y="142" text-anchor="end" font-size="11" fill="#1a1714">age</text>
+<rect x="190" y="132" width="11.5" height="14" fill="#1a1714"/>
+<text x="207.5" y="142" font-size="10" fill="#737373">0.5%</text>
+<text x="182" y="164" text-anchor="end" font-size="11" fill="#1a1714">height_in</text>
+<rect x="190" y="154" width="8.1" height="14" fill="#1a1714"/>
+<text x="204.1" y="164" font-size="10" fill="#737373">0.4%</text>
+<text x="182" y="186" text-anchor="end" font-size="11" fill="#1a1714">rented_for</text>
+<rect x="190" y="176" width="0.1" height="14" fill="#1a1714"/>
+<text x="196.1" y="186" font-size="10" fill="#737373">0.0%</text>
+</svg>

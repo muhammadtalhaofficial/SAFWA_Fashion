@@ -1,0 +1,105 @@
+{
+  "generated": "2026-12-07T15:02:46Z",
+  "raw": {
+    "rows": 192544,
+    "missing": {
+      "fit": 0,
+      "user_id": 0,
+      "bust size": 18411,
+      "item_id": 0,
+      "weight": 29982,
+      "rating": 82,
+      "rented for": 10,
+      "review_text": 2,
+      "body type": 14637,
+      "review_summary": 16,
+      "category": 0,
+      "height": 677,
+      "size": 0,
+      "age": 960,
+      "review_date": 0
+    },
+    "exact_duplicate_rows": 189,
+    "fit_labels": {
+      "fit": 142058,
+      "small": 25779,
+      "large": 24707
+    },
+    "unusable_numbers": {
+      "weight": {
+        "unparseable": 0,
+        "out_of_range": 6,
+        "range": [
+          70,
+          400
+        ],
+        "examples": [
+          "50lbs",
+          "58lbs"
+        ]
+      },
+      "height": {
+        "unparseable": 0,
+        "out_of_range": 0,
+        "range": [
+          48,
+          84
+        ],
+        "examples": []
+      },
+      "age": {
+        "unparseable": 0,
+        "out_of_range": 131,
+        "range": [
+          12,
+          99
+        ],
+        "examples": [
+          "117",
+          "0",
+          "116",
+          "3",
+          "2"
+        ]
+      },
+      "size": {
+        "unparseable": 0,
+        "out_of_range": 0,
+        "range": [
+          0,
+          58
+        ],
+        "examples": []
+      }
+    },
+    "unparseable_bust": 0
+  },
+  "fit_models": {
+    "rows": 179247,
+    "removed_no_label": 0,
+    "removed_identical_rows": 13297,
+    "missing_after": {
+      "weight_lbs": 28085,
+      "height_in": 662,
+      "bmi": 28521,
+      "age": 1048,
+      "size": 0,
+      "bust_band": 17360,
+      "cup_num": 23559,
+      "body_type": 13903,
+      "category": 0,
+      "rented_for": 9,
+      "bust_cup": 17360
+    },
+    "fit_labels": {
+      "fit": 130238,
+      "small": 25101,
+      "large": 23908
+    }
+  },
+  "sentiment": {
+    "no_rating": 82,
+    "no_review_text": 2,
+    "reviews_used": 192460
+  }
+}

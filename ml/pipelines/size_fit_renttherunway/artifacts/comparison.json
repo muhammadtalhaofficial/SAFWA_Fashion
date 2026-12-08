@@ -1,0 +1,95 @@
+{
+  "dataset": "RentTheRunway (UCSD McAuley / Misra et al. 2018)",
+  "rows_used": 179222,
+  "test_rows": 26884,
+  "source": "ml/pipelines/size_fit_renttherunway, Phase 10 test set",
+  "baseline": {
+    "accuracy": 0.7266,
+    "balanced_accuracy": 0.3333,
+    "macro_f1": 0.2805,
+    "weighted_f1": 0.6115,
+    "precision_macro": 0.2422,
+    "roc_auc": 0.5,
+    "cross_entropy": 7.5553
+  },
+  "logistic_regression": {
+    "accuracy": 0.6182,
+    "balanced_accuracy": 0.4294,
+    "macro_f1": 0.4279,
+    "weighted_f1": 0.6195,
+    "precision_macro": 0.4278,
+    "roc_auc": 0.6284,
+    "cross_entropy": 1.0551
+  },
+  "svm": {
+    "accuracy": 0.5882,
+    "balanced_accuracy": 0.4142,
+    "macro_f1": 0.3998,
+    "weighted_f1": 0.5926,
+    "precision_macro": 0.4255,
+    "roc_auc": 0.6098,
+    "cross_entropy": 1.0979
+  },
+  "knn": {
+    "accuracy": 0.6012,
+    "balanced_accuracy": 0.3919,
+    "macro_f1": 0.3919,
+    "weighted_f1": 0.5999,
+    "precision_macro": 0.3921,
+    "roc_auc": 0.5743,
+    "cross_entropy": 1.087
+  },
+  "decision_tree": {
+    "accuracy": 0.6039,
+    "balanced_accuracy": 0.4249,
+    "macro_f1": 0.4216,
+    "weighted_f1": 0.6097,
+    "precision_macro": 0.4201,
+    "roc_auc": 0.6204,
+    "cross_entropy": 1.0618
+  },
+  "random_forest": {
+    "accuracy": 0.6191,
+    "balanced_accuracy": 0.4312,
+    "macro_f1": 0.4298,
+    "weighted_f1": 0.62,
+    "precision_macro": 0.4291,
+    "roc_auc": 0.6326,
+    "cross_entropy": 1.0494
+  },
+  "gradient_boosting": {
+    "accuracy": 0.6088,
+    "balanced_accuracy": 0.4427,
+    "macro_f1": 0.4369,
+    "weighted_f1": 0.6163,
+    "precision_macro": 0.4347,
+    "roc_auc": 0.6423,
+    "cross_entropy": 1.0451
+  },
+  "gradient_descent": {
+    "accuracy": 0.6217,
+    "balanced_accuracy": 0.4256,
+    "macro_f1": 0.4253,
+    "weighted_f1": 0.6204,
+    "precision_macro": 0.4296,
+    "roc_auc": 0.6293,
+    "cross_entropy": 1.0609
+  },
+  "linear_regression": {
+    "accuracy": 0.5831,
+    "balanced_accuracy": 0.437,
+    "macro_f1": 0.4243,
+    "weighted_f1": 0.5994,
+    "precision_macro": 0.4185,
+    "roc_auc": 0.6257,
+    "cross_entropy": 1.0686
+  },
+  "active_model": "gradient_boosting",
+  "selected_on": "validation macro F1 (Phase 9); test scores reported once (Phase 10)",
+  "winner_by": {
+    "accuracy": "baseline",
+    "balanced_accuracy": "gradient_boosting",
+    "macro_f1": "gradient_boosting"
+  },
+  "trained_at": "2026-12-08"
+}

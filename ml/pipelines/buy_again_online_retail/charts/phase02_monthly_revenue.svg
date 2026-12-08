@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="320" viewBox="0 0 620 320" font-family="Helvetica, Arial, sans-serif">
+<rect width="620" height="320" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Net revenue per month</text>
+<line x1="60" x2="480" y1="276.0" y2="276.0" stroke="#e5e5e5"/>
+<text x="54" y="280.0" text-anchor="end" font-size="10" fill="#737373">434</text>
+<line x1="60" x2="480" y1="217.0" y2="217.0" stroke="#e5e5e5"/>
+<text x="54" y="221.0" text-anchor="end" font-size="10" fill="#737373">691</text>
+<line x1="60" x2="480" y1="158.0" y2="158.0" stroke="#e5e5e5"/>
+<text x="54" y="162.0" text-anchor="end" font-size="10" fill="#737373">948</text>
+<line x1="60" x2="480" y1="99.0" y2="99.0" stroke="#e5e5e5"/>
+<text x="54" y="103.0" text-anchor="end" font-size="10" fill="#737373">1.2k</text>
+<line x1="60" x2="480" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="54" y="44.0" text-anchor="end" font-size="10" fill="#737373">1.5k</text>
+<polyline fill="none" stroke="#1a1714" stroke-width="2" points="60.0,191.9 77.5,232.3 95.0,253.2 112.5,199.7 130.0,240.0 147.5,234.3 165.0,219.5 182.5,243.5 200.0,224.8 217.5,179.6 235.0,135.6 252.5,49.0 270.0,117.0 287.5,247.0 305.0,261.2 322.5,218.7 340.0,262.3 357.5,209.5 375.0,216.9 392.5,219.2 410.0,218.8 427.5,141.5 445.0,129.8 462.5,40.0 480.0,276.0"/>
+<rect x="492" y="40" width="10" height="10" fill="#1a1714"/>
+<text x="506" y="49" font-size="10" fill="#1a1714">net revenue (£k)</text>
+<text x="60.0" y="292" text-anchor="middle" font-size="10" fill="#737373">2009-12</text>
+<text x="147.5" y="292" text-anchor="middle" font-size="10" fill="#737373">2010-05</text>
+<text x="235.0" y="292" text-anchor="middle" font-size="10" fill="#737373">2010-10</text>
+<text x="305.0" y="292" text-anchor="middle" font-size="10" fill="#737373">2011-02</text>
+<text x="392.5" y="292" text-anchor="middle" font-size="10" fill="#737373">2011-07</text>
+<text x="480.0" y="292" text-anchor="middle" font-size="10" fill="#737373">2011-12</text>
+<text x="270.0" y="312" text-anchor="middle" font-size="11" fill="#737373">month</text>
+<text transform="translate(14,158.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#737373">£ thousand</text>
+</svg>

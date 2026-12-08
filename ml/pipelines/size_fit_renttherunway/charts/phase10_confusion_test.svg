@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="350" viewBox="0 0 380 350" font-family="Helvetica, Arial, sans-serif">
+<rect width="380" height="350" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Confusion matrix on the test set, Gradient Boosting</text>
+<text x="230.0" y="50" text-anchor="middle" font-size="11" fill="#737373">predicted</text>
+<text transform="translate(20,180.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#737373">actual</text>
+<text x="102" y="104.0" text-anchor="end" font-size="11" fill="#1a1714">small</text>
+<text x="150.0" y="316" text-anchor="middle" font-size="11" fill="#1a1714">small</text>
+<rect x="110" y="60" width="78" height="78" fill="rgb(190,189,188)"/>
+<text x="150.0" y="100.0" text-anchor="middle" font-size="12" fill="#1a1714">1,067</text>
+<text x="150.0" y="115.0" text-anchor="middle" font-size="9" fill="#1a1714">28%</text>
+<rect x="190" y="60" width="78" height="78" fill="rgb(112,110,108)"/>
+<text x="230.0" y="100.0" text-anchor="middle" font-size="12" fill="#ffffff">2,341</text>
+<text x="230.0" y="115.0" text-anchor="middle" font-size="9" fill="#ffffff">62%</text>
+<rect x="270" y="60" width="78" height="78" fill="rgb(233,233,232)"/>
+<text x="310.0" y="100.0" text-anchor="middle" font-size="12" fill="#1a1714">357</text>
+<text x="310.0" y="115.0" text-anchor="middle" font-size="9" fill="#1a1714">9%</text>
+<text x="102" y="184.0" text-anchor="end" font-size="11" fill="#1a1714">fit</text>
+<text x="230.0" y="316" text-anchor="middle" font-size="11" fill="#1a1714">fit</text>
+<rect x="110" y="140" width="78" height="78" fill="rgb(228,228,228)"/>
+<text x="150.0" y="180.0" text-anchor="middle" font-size="12" fill="#1a1714">2,233</text>
+<text x="150.0" y="195.0" text-anchor="middle" font-size="9" fill="#1a1714">11%</text>
+<rect x="190" y="140" width="78" height="78" fill="rgb(89,86,84)"/>
+<text x="230.0" y="180.0" text-anchor="middle" font-size="12" fill="#ffffff">14,150</text>
+<text x="230.0" y="195.0" text-anchor="middle" font-size="9" fill="#ffffff">72%</text>
+<rect x="270" y="140" width="78" height="78" fill="rgb(218,217,217)"/>
+<text x="310.0" y="180.0" text-anchor="middle" font-size="12" fill="#1a1714">3,150</text>
+<text x="310.0" y="195.0" text-anchor="middle" font-size="9" fill="#1a1714">16%</text>
+<text x="102" y="264.0" text-anchor="end" font-size="11" fill="#1a1714">large</text>
+<text x="310.0" y="316" text-anchor="middle" font-size="11" fill="#1a1714">large</text>
+<rect x="110" y="220" width="78" height="78" fill="rgb(237,237,237)"/>
+<text x="150.0" y="260.0" text-anchor="middle" font-size="12" fill="#1a1714">271</text>
+<text x="150.0" y="275.0" text-anchor="middle" font-size="9" fill="#1a1714">8%</text>
+<rect x="190" y="220" width="78" height="78" fill="rgb(116,114,113)"/>
+<text x="230.0" y="260.0" text-anchor="middle" font-size="12" fill="#ffffff">2,166</text>
+<text x="230.0" y="275.0" text-anchor="middle" font-size="9" fill="#ffffff">60%</text>
+<rect x="270" y="220" width="78" height="78" fill="rgb(181,180,179)"/>
+<text x="310.0" y="260.0" text-anchor="middle" font-size="12" fill="#1a1714">1,149</text>
+<text x="310.0" y="275.0" text-anchor="middle" font-size="9" fill="#1a1714">32%</text>
+</svg>

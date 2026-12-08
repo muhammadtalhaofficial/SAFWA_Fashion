@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="300" viewBox="0 0 980 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="980" height="300" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Invoice lines by hour of day</text>
+<rect x="65.1" y="240.0" width="42.4" height="0.0" fill="#1a1714"/>
+<text x="86.3" y="236.0" text-anchor="middle" font-size="10" fill="#737373">1</text>
+<text x="86.3" y="256" text-anchor="middle" font-size="10" fill="#1a1714">6:00</text>
+<rect x="125.6" y="238.6" width="42.4" height="1.4" fill="#1a1714"/>
+<text x="146.8" y="234.6" text-anchor="middle" font-size="10" fill="#737373">1.1k</text>
+<text x="146.8" y="256" text-anchor="middle" font-size="10" fill="#1a1714">7:00</text>
+<rect x="186.1" y="220.0" width="42.4" height="20.0" fill="#1a1714"/>
+<text x="207.3" y="216.0" text-anchor="middle" font-size="10" fill="#737373">15.7k</text>
+<text x="207.3" y="256" text-anchor="middle" font-size="10" fill="#1a1714">8:00</text>
+<rect x="246.7" y="154.4" width="42.4" height="85.6" fill="#1a1714"/>
+<text x="267.9" y="150.4" text-anchor="middle" font-size="10" fill="#737373">67.3k</text>
+<text x="267.9" y="256" text-anchor="middle" font-size="10" fill="#1a1714">9:00</text>
+<rect x="307.2" y="124.0" width="42.4" height="116.0" fill="#1a1714"/>
+<text x="328.4" y="120.0" text-anchor="middle" font-size="10" fill="#737373">91.2k</text>
+<text x="328.4" y="256" text-anchor="middle" font-size="10" fill="#1a1714">10:00</text>
+<rect x="367.7" y="88.4" width="42.4" height="151.6" fill="#1a1714"/>
+<text x="388.9" y="84.4" text-anchor="middle" font-size="10" fill="#737373">119.2k</text>
+<text x="388.9" y="256" text-anchor="middle" font-size="10" fill="#1a1714">11:00</text>
+<rect x="428.3" y="40.0" width="42.4" height="200.0" fill="#1a1714"/>
+<text x="449.5" y="36.0" text-anchor="middle" font-size="10" fill="#737373">157.2k</text>
+<text x="449.5" y="256" text-anchor="middle" font-size="10" fill="#1a1714">12:00</text>
+<rect x="488.8" y="52.0" width="42.4" height="188.0" fill="#1a1714"/>
+<text x="510.0" y="48.0" text-anchor="middle" font-size="10" fill="#737373">147.8k</text>
+<text x="510.0" y="256" text-anchor="middle" font-size="10" fill="#1a1714">13:00</text>
+<rect x="549.3" y="62.7" width="42.4" height="177.3" fill="#1a1714"/>
+<text x="570.5" y="58.7" text-anchor="middle" font-size="10" fill="#737373">139.4k</text>
+<text x="570.5" y="256" text-anchor="middle" font-size="10" fill="#1a1714">14:00</text>
+<rect x="609.9" y="70.3" width="42.4" height="169.7" fill="#1a1714"/>
+<text x="631.1" y="66.3" text-anchor="middle" font-size="10" fill="#737373">133.4k</text>
+<text x="631.1" y="256" text-anchor="middle" font-size="10" fill="#1a1714">15:00</text>
+<rect x="670.4" y="122.6" width="42.4" height="117.4" fill="#1a1714"/>
+<text x="691.6" y="118.6" text-anchor="middle" font-size="10" fill="#737373">92.3k</text>
+<text x="691.6" y="256" text-anchor="middle" font-size="10" fill="#1a1714">16:00</text>
+<rect x="730.9" y="168.6" width="42.4" height="71.4" fill="#1a1714"/>
+<text x="752.1" y="164.6" text-anchor="middle" font-size="10" fill="#737373">56.1k</text>
+<text x="752.1" y="256" text-anchor="middle" font-size="10" fill="#1a1714">17:00</text>
+<rect x="791.5" y="219.1" width="42.4" height="20.9" fill="#1a1714"/>
+<text x="812.7" y="215.1" text-anchor="middle" font-size="10" fill="#737373">16.4k</text>
+<text x="812.7" y="256" text-anchor="middle" font-size="10" fill="#1a1714">18:00</text>
+<rect x="852.0" y="229.1" width="42.4" height="10.9" fill="#1a1714"/>
+<text x="873.2" y="225.1" text-anchor="middle" font-size="10" fill="#737373">8.6k</text>
+<text x="873.2" y="256" text-anchor="middle" font-size="10" fill="#1a1714">19:00</text>
+<rect x="912.5" y="237.4" width="42.4" height="2.6" fill="#1a1714"/>
+<text x="933.7" y="233.4" text-anchor="middle" font-size="10" fill="#737373">2.0k</text>
+<text x="933.7" y="256" text-anchor="middle" font-size="10" fill="#1a1714">20:00</text>
+</svg>

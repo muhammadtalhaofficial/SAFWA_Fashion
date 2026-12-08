@@ -1,0 +1,363 @@
+{
+  "task": "sales analytics (monthly + top/least sellers)",
+  "dataset": "H&M Personalized Fashion Recommendations (Kaggle), cleaned",
+  "cleaned": true,
+  "total_transactions": 31695578,
+  "purchase_lines": 28728083,
+  "distinct_articles_sold": 104241,
+  "monthly": [
+    {
+      "month": "2018-09",
+      "units": 592761,
+      "revenue": 17697.52
+    },
+    {
+      "month": "2018-10",
+      "units": 1392506,
+      "revenue": 41442.44
+    },
+    {
+      "month": "2018-11",
+      "units": 1267495,
+      "revenue": 38893.07
+    },
+    {
+      "month": "2018-12",
+      "units": 1143309,
+      "revenue": 32439.84
+    },
+    {
+      "month": "2019-01",
+      "units": 1258665,
+      "revenue": 33351.82
+    },
+    {
+      "month": "2019-02",
+      "units": 1148874,
+      "revenue": 31353.19
+    },
+    {
+      "month": "2019-03",
+      "units": 1285497,
+      "revenue": 37482.22
+    },
+    {
+      "month": "2019-04",
+      "units": 1474108,
+      "revenue": 42753.14
+    },
+    {
+      "month": "2019-05",
+      "units": 1556036,
+      "revenue": 43301.54
+    },
+    {
+      "month": "2019-06",
+      "units": 1902988,
+      "revenue": 48607.28
+    },
+    {
+      "month": "2019-07",
+      "units": 1798571,
+      "revenue": 40337.52
+    },
+    {
+      "month": "2019-08",
+      "units": 1240936,
+      "revenue": 30468.99
+    },
+    {
+      "month": "2019-09",
+      "units": 1223727,
+      "revenue": 40106.56
+    },
+    {
+      "month": "2019-10",
+      "units": 1144621,
+      "revenue": 36843.92
+    },
+    {
+      "month": "2019-11",
+      "units": 1196369,
+      "revenue": 38757.38
+    },
+    {
+      "month": "2019-12",
+      "units": 1115388,
+      "revenue": 31203.89
+    },
+    {
+      "month": "2020-01",
+      "units": 1073612,
+      "revenue": 28746.25
+    },
+    {
+      "month": "2020-02",
+      "units": 999392,
+      "revenue": 28723.38
+    },
+    {
+      "month": "2020-03",
+      "units": 1046701,
+      "revenue": 30234.02
+    },
+    {
+      "month": "2020-04",
+      "units": 1340405,
+      "revenue": 37787.81
+    },
+    {
+      "month": "2020-05",
+      "units": 1359626,
+      "revenue": 37126.02
+    },
+    {
+      "month": "2020-06",
+      "units": 1755964,
+      "revenue": 43010.79
+    },
+    {
+      "month": "2020-07",
+      "units": 1347258,
+      "revenue": 32334.9
+    },
+    {
+      "month": "2020-08",
+      "units": 1233673,
+      "revenue": 33048.33
+    },
+    {
+      "month": "2020-09",
+      "units": 797096,
+      "revenue": 26699.9
+    }
+  ],
+  "best_month": {
+    "month": "2019-06",
+    "units": 1902988,
+    "revenue": 48607.28
+  },
+  "top_sellers": [
+    {
+      "article_id": "0706016001",
+      "name": "Jade HW Skinny Denim TRS",
+      "type": "Trousers",
+      "units": 50287,
+      "revenue": 1631.73
+    },
+    {
+      "article_id": "0706016002",
+      "name": "Jade HW Skinny Denim TRS",
+      "type": "Trousers",
+      "units": 35042,
+      "revenue": 1136.32
+    },
+    {
+      "article_id": "0372860001",
+      "name": "7p Basic Shaftless",
+      "type": "Socks",
+      "units": 31718,
+      "revenue": 411.0
+    },
+    {
+      "article_id": "0610776002",
+      "name": "Tilly (1)",
+      "type": "T-shirt",
+      "units": 30199,
+      "revenue": 244.1
+    },
+    {
+      "article_id": "0759871002",
+      "name": "Tilda tank",
+      "type": "Vest top",
+      "units": 26329,
+      "revenue": 147.58
+    },
+    {
+      "article_id": "0464297007",
+      "name": "Greta Thong Mynta Low 3p",
+      "type": "Underwear bottom",
+      "units": 25024,
+      "revenue": 405.19
+    },
+    {
+      "article_id": "0372860002",
+      "name": "7p Basic Shaftless",
+      "type": "Socks",
+      "units": 24458,
+      "revenue": 297.28
+    },
+    {
+      "article_id": "0610776001",
+      "name": "Tilly (1)",
+      "type": "T-shirt",
+      "units": 22451,
+      "revenue": 181.38
+    },
+    {
+      "article_id": "0399223001",
+      "name": "Curvy Jeggings HW Ankle",
+      "type": "Trousers",
+      "units": 22232,
+      "revenue": 686.47
+    },
+    {
+      "article_id": "0706016003",
+      "name": "Jade HW Skinny Denim TRS",
+      "type": "Trousers",
+      "units": 21241,
+      "revenue": 692.2
+    },
+    {
+      "article_id": "0720125001",
+      "name": "SUPREME RW tights",
+      "type": "Leggings/Tights",
+      "units": 21063,
+      "revenue": 683.61
+    },
+    {
+      "article_id": "0156231001",
+      "name": "Box 4p Tights",
+      "type": "Underwear Tights",
+      "units": 21004,
+      "revenue": 137.86
+    }
+  ],
+  "least_sellers": [
+    {
+      "article_id": "0533261032",
+      "name": "5P LS BODY SOLID",
+      "type": "Bodysuit",
+      "units": 1,
+      "revenue": 0.03
+    },
+    {
+      "article_id": "0810737015",
+      "name": "Sleepbag Padded",
+      "type": "Sleeping sack",
+      "units": 1,
+      "revenue": 0.03
+    },
+    {
+      "article_id": "0860135008",
+      "name": "Pat ls bd plaid",
+      "type": "Shirt",
+      "units": 1,
+      "revenue": 0.04
+    },
+    {
+      "article_id": "0913290001",
+      "name": "NASA Bryson Pile 39.99:-",
+      "type": "Sweater",
+      "units": 1,
+      "revenue": 0.07
+    },
+    {
+      "article_id": "0930283003",
+      "name": "Chip Hood 19.99:-",
+      "type": "Hoodie",
+      "units": 1,
+      "revenue": 0.03
+    },
+    {
+      "article_id": "0884704003",
+      "name": "LITEN overall",
+      "type": "Jumpsuit/Playsuit",
+      "units": 1,
+      "revenue": 0.02
+    },
+    {
+      "article_id": "0874390010",
+      "name": "SWEATPANTS",
+      "type": "Trousers",
+      "units": 1,
+      "revenue": 0.01
+    },
+    {
+      "article_id": "0942035001",
+      "name": "HW Tarran ring",
+      "type": "Ring",
+      "units": 1,
+      "revenue": 0.01
+    },
+    {
+      "article_id": "0921829001",
+      "name": "MONTANA SCARF S2",
+      "type": "Scarf",
+      "units": 1,
+      "revenue": 0.02
+    },
+    {
+      "article_id": "0902358003",
+      "name": "Joan heeled boot",
+      "type": "Boots",
+      "units": 1,
+      "revenue": 0.05
+    },
+    {
+      "article_id": "0866731007",
+      "name": "LANA seamless HW tigths",
+      "type": "Leggings/Tights",
+      "units": 1,
+      "revenue": 0.03
+    },
+    {
+      "article_id": "0895610008",
+      "name": "Hedwig pleated trouser",
+      "type": "Trousers",
+      "units": 1,
+      "revenue": 0.05
+    }
+  ],
+  "top_types": [
+    {
+      "type": "Trousers",
+      "units": 4207165
+    },
+    {
+      "type": "Dress",
+      "units": 3234592
+    },
+    {
+      "type": "Sweater",
+      "units": 2781717
+    },
+    {
+      "type": "T-shirt",
+      "units": 2203441
+    },
+    {
+      "type": "Top",
+      "units": 1581089
+    },
+    {
+      "type": "Blouse",
+      "units": 1504435
+    },
+    {
+      "type": "Vest top",
+      "units": 1414081
+    },
+    {
+      "type": "Bra",
+      "units": 1334520
+    },
+    {
+      "type": "Shorts",
+      "units": 1151095
+    },
+    {
+      "type": "Bikini top",
+      "units": 1113852
+    },
+    {
+      "type": "Swimwear bottom",
+      "units": 1094269
+    },
+    {
+      "type": "Underwear bottom",
+      "units": 1067056
+    }
+  ],
+  "generated_at": "2026-12-07"
+}

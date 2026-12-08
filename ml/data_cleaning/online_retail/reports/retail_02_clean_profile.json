@@ -1,0 +1,30 @@
+{
+  "generated": "2026-12-07T15:04:05Z",
+  "rows": 1021272,
+  "missing": {
+    "Invoice": 0,
+    "StockCode": 0,
+    "Description": 0,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "Price": 0,
+    "Customer ID": 227089,
+    "Country": 0
+  },
+  "exact_duplicate_rows": 0,
+  "unparseable_quantity_or_price": 0,
+  "cancellation_lines": 17915,
+  "quantity_le_0": 17915,
+  "price_le_0": 0,
+  "non_product_lines": 0,
+  "unspecified_country": 0,
+  "countries": 43,
+  "customers": 5875,
+  "net_value_gbp": 18927399.07,
+  "returns_value_gbp": -716462.57,
+  "guest_value_gbp": 2568806.36,
+  "date_range": [
+    "2009-12-01 07:45",
+    "2011-12-09 12:50"
+  ]
+}

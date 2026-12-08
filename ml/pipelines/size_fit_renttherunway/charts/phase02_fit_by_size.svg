@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="320" viewBox="0 0 620 320" font-family="Helvetica, Arial, sans-serif">
+<rect width="620" height="320" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Share too small / too large by size rented</text>
+<line x1="60" x2="480" y1="276.0" y2="276.0" stroke="#e5e5e5"/>
+<text x="54" y="280.0" text-anchor="end" font-size="10" fill="#737373">5.20</text>
+<line x1="60" x2="480" y1="217.0" y2="217.0" stroke="#e5e5e5"/>
+<text x="54" y="221.0" text-anchor="end" font-size="10" fill="#737373">8.97</text>
+<line x1="60" x2="480" y1="158.0" y2="158.0" stroke="#e5e5e5"/>
+<text x="54" y="162.0" text-anchor="end" font-size="10" fill="#737373">13</text>
+<line x1="60" x2="480" y1="99.0" y2="99.0" stroke="#e5e5e5"/>
+<text x="54" y="103.0" text-anchor="end" font-size="10" fill="#737373">17</text>
+<line x1="60" x2="480" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="54" y="44.0" text-anchor="end" font-size="10" fill="#737373">20</text>
+<polyline fill="none" stroke="#1a1714" stroke-width="2" points="60.0,276.0 98.2,217.9 136.4,183.7 174.5,118.3 212.7,61.5 250.9,66.8 289.1,72.5 327.3,49.0 365.5,188.3 403.6,200.6 441.8,123.4 480.0,40.0"/>
+<rect x="492" y="40" width="10" height="10" fill="#1a1714"/>
+<text x="506" y="49" font-size="10" fill="#1a1714">small %</text>
+<polyline fill="none" stroke="#a3a3a3" stroke-width="2" points="60.0,81.4 98.2,75.7 136.4,151.3 174.5,191.0 212.7,218.8 250.9,192.7 289.1,218.8 327.3,218.7 365.5,56.4 403.6,103.1 441.8,148.5 480.0,181.8"/>
+<rect x="492" y="58" width="10" height="10" fill="#a3a3a3"/>
+<text x="506" y="67" font-size="10" fill="#1a1714">large %</text>
+<text x="60.0" y="292" text-anchor="middle" font-size="10" fill="#737373">0-3</text>
+<text x="136.4" y="292" text-anchor="middle" font-size="10" fill="#737373">8-11</text>
+<text x="212.7" y="292" text-anchor="middle" font-size="10" fill="#737373">16-19</text>
+<text x="327.3" y="292" text-anchor="middle" font-size="10" fill="#737373">28-31</text>
+<text x="403.6" y="292" text-anchor="middle" font-size="10" fill="#737373">36-39</text>
+<text x="480.0" y="292" text-anchor="middle" font-size="10" fill="#737373">48-51</text>
+<text x="270.0" y="312" text-anchor="middle" font-size="11" fill="#737373">size band</text>
+<text transform="translate(14,158.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#737373">% of rentals</text>
+</svg>

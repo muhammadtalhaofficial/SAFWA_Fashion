@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="360" height="300" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Rows per split (70 / 15 / 15)</text>
+<rect x="70.4" y="40.0" width="67.2" height="200.0" fill="#1a1714"/>
+<text x="104.0" y="36.0" text-anchor="middle" font-size="10" fill="#737373">125.5k</text>
+<text x="104.0" y="256" text-anchor="middle" font-size="10" fill="#1a1714">train</text>
+<rect x="166.4" y="197.1" width="67.2" height="42.9" fill="#1a1714"/>
+<text x="200.0" y="193.1" text-anchor="middle" font-size="10" fill="#737373">26.9k</text>
+<text x="200.0" y="256" text-anchor="middle" font-size="10" fill="#1a1714">validation</text>
+<rect x="262.4" y="197.1" width="67.2" height="42.9" fill="#1a1714"/>
+<text x="296.0" y="193.1" text-anchor="middle" font-size="10" fill="#737373">26.9k</text>
+<text x="296.0" y="256" text-anchor="middle" font-size="10" fill="#1a1714">test</text>
+</svg>

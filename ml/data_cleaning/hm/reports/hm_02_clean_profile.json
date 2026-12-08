@@ -1,0 +1,133 @@
+{
+  "stage": "CLEAN (after cleaning)",
+  "generated": "2026-12-07",
+  "customers": {
+    "rows": 1371980,
+    "columns": 7,
+    "missing_values": 0,
+    "age": {
+      "count": 1371980,
+      "mean": 36.33624834181256,
+      "std": 14.238369519026646,
+      "min": 16.0,
+      "q1": 24.0,
+      "median": 32.0,
+      "q3": 49.0,
+      "max": 99.0,
+      "p99": 71.0
+    },
+    "age_imputed": 15861,
+    "club_member_status": {
+      "ACTIVE": 1272491,
+      "UNKNOWN": 6062,
+      "PRE-CREATE": 92960,
+      "LEFT CLUB": 467
+    },
+    "fashion_news_frequency": {
+      "NONE": 893722,
+      "Regularly": 477416,
+      "Monthly": 842
+    },
+    "FN": {
+      "0": 895050,
+      "1": 476930
+    },
+    "Active": {
+      "0": 907576,
+      "1": 464404
+    }
+  },
+  "articles": {
+    "rows": 105542,
+    "columns": 16,
+    "columns_dropped": [
+      "product_type_no",
+      "graphical_appearance_no",
+      "colour_group_code",
+      "perceived_colour_value_id",
+      "perceived_colour_master_id",
+      "department_no",
+      "index_code",
+      "index_group_no",
+      "section_no",
+      "garment_group_no"
+    ],
+    "missing_values": 0,
+    "without_description": 416,
+    "store_category": {
+      "T-Shirts": 14880,
+      "Dresses": 11818,
+      "Accessories": 11183,
+      "Sweaters": 10734,
+      "Trousers": 10244,
+      "Underwear & Nightwear": 9885,
+      "Shirts": 7384,
+      "Outerwear": 5552,
+      "Footwear": 5283,
+      "Shorts": 3648,
+      "Swimwear": 3127,
+      "Skirts": 2695,
+      "Activewear": 2652,
+      "Jeans": 2172,
+      "Sweatshirts": 2143,
+      "Other": 1693,
+      "Polos": 449
+    },
+    "segment": {
+      "Women": 54886,
+      "Kids": 34711,
+      "Men": 12553,
+      "Sport": 3392
+    },
+    "fashion_articles": 90837
+  },
+  "transactions": {
+    "rows_in": 31788324,
+    "line_items": 28728083,
+    "units_sold": 31695578,
+    "columns": 7,
+    "missing_values": 0,
+    "date_range": [
+      "2018-09-20",
+      "2020-09-22"
+    ],
+    "weeks": 106,
+    "partial_weeks": [
+      "2018-09-17",
+      "2020-09-21"
+    ],
+    "unique_customers": 1361792,
+    "unique_articles": 104241,
+    "quantity_per_line": {
+      "1": 26189907,
+      "2": 2280225,
+      "3": 176681,
+      "4": 55223,
+      "5": 9201,
+      "6": 8158,
+      "7": 1721,
+      "8": 2120,
+      "9": 903,
+      "10+": 3944
+    },
+    "price_sample": {
+      "count": 2872481,
+      "mean": 0.027760201827300074,
+      "std": 0.0188254850881866,
+      "min": 0.0003220338983050848,
+      "q1": 0.01593220338983051,
+      "median": 0.025406779661016947,
+      "q3": 0.033881355932203386,
+      "max": 0.5915254237288136,
+      "p99": 0.0984610169491557
+    },
+    "customers_who_bought_once": 447833,
+    "aggregate_files": {
+      "hm_weekly_total.csv": 106,
+      "hm_weekly_category.csv": 5454,
+      "hm_customer_activity.csv": 1361792,
+      "hm_article_sales.csv": 104241
+    }
+  },
+  "runtime_seconds": 585.9
+}

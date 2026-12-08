@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="320" viewBox="0 0 620 320" font-family="Helvetica, Arial, sans-serif">
+<rect width="620" height="320" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Mini-batch gradient descent: training loss per epoch</text>
+<line x1="60" x2="480" y1="276.0" y2="276.0" stroke="#e5e5e5"/>
+<text x="54" y="280.0" text-anchor="end" font-size="10" fill="#737373">1.03</text>
+<line x1="60" x2="480" y1="217.0" y2="217.0" stroke="#e5e5e5"/>
+<text x="54" y="221.0" text-anchor="end" font-size="10" fill="#737373">1.03</text>
+<line x1="60" x2="480" y1="158.0" y2="158.0" stroke="#e5e5e5"/>
+<text x="54" y="162.0" text-anchor="end" font-size="10" fill="#737373">1.03</text>
+<line x1="60" x2="480" y1="99.0" y2="99.0" stroke="#e5e5e5"/>
+<text x="54" y="103.0" text-anchor="end" font-size="10" fill="#737373">1.04</text>
+<line x1="60" x2="480" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="54" y="44.0" text-anchor="end" font-size="10" fill="#737373">1.04</text>
+<polyline fill="none" stroke="#1a1714" stroke-width="2" points="60.0,40.0 67.1,135.7 74.2,157.2 81.4,145.6 88.5,190.2 95.6,195.1 102.7,216.6 109.8,223.2 116.9,216.6 124.1,223.2 131.2,162.1 138.3,219.9 145.4,216.6 152.5,205.0 159.7,234.7 166.8,213.3 173.9,224.8 181.0,203.4 188.1,228.1 195.3,241.3 202.4,247.9 209.5,246.3 216.6,175.3 223.7,247.9 230.8,251.2 238.0,252.9 245.1,223.2 252.2,224.8 259.3,241.3 266.4,259.5 273.6,261.1 280.7,266.1 287.8,196.8 294.9,254.5 302.0,246.3 309.2,249.6 316.3,247.9 323.4,261.1 330.5,266.1 337.6,271.0 344.7,264.4 351.9,249.6 359.0,254.5 366.1,271.0 373.2,276.0 380.3,262.8 387.5,262.8 394.6,267.7 401.7,276.0 408.8,266.1 415.9,241.3 423.1,271.0 430.2,201.7 437.3,256.2 444.4,272.7 451.5,274.3 458.6,274.3 465.8,274.3 472.9,252.9 480.0,261.1"/>
+<rect x="492" y="40" width="10" height="10" fill="#1a1714"/>
+<text x="506" y="49" font-size="10" fill="#1a1714">Logistic Regressio</text>
+<text x="60.0" y="292" text-anchor="middle" font-size="10" fill="#737373">1</text>
+<text x="145.4" y="292" text-anchor="middle" font-size="10" fill="#737373">13</text>
+<text x="230.8" y="292" text-anchor="middle" font-size="10" fill="#737373">25</text>
+<text x="309.2" y="292" text-anchor="middle" font-size="10" fill="#737373">36</text>
+<text x="394.6" y="292" text-anchor="middle" font-size="10" fill="#737373">48</text>
+<text x="480.0" y="292" text-anchor="middle" font-size="10" fill="#737373">60</text>
+<text x="270.0" y="312" text-anchor="middle" font-size="11" fill="#737373">epoch</text>
+<text transform="translate(14,158.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#737373">weighted log loss</text>
+</svg>

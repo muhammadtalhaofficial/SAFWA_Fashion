@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="300" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Net spend per customer, log(1 + £)</text>
+<rect x="56.0" y="255.7" width="15.3" height="0.3" fill="#1a1714"/>
+<rect x="72.3" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="88.5" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="104.8" y="255.7" width="15.3" height="0.3" fill="#1a1714"/>
+<rect x="121.1" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="137.3" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="153.6" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="169.9" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="186.1" y="255.7" width="15.3" height="0.3" fill="#1a1714"/>
+<rect x="202.4" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="218.7" y="253.2" width="15.3" height="2.8" fill="#1a1714"/>
+<rect x="234.9" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="251.2" y="255.4" width="15.3" height="0.6" fill="#1a1714"/>
+<rect x="267.5" y="254.8" width="15.3" height="1.2" fill="#1a1714"/>
+<rect x="283.7" y="253.8" width="15.3" height="2.2" fill="#1a1714"/>
+<rect x="300.0" y="253.2" width="15.3" height="2.8" fill="#1a1714"/>
+<rect x="316.3" y="241.4" width="15.3" height="14.6" fill="#1a1714"/>
+<rect x="332.5" y="206.7" width="15.3" height="49.3" fill="#1a1714"/>
+<rect x="348.8" y="120.3" width="15.3" height="135.7" fill="#1a1714"/>
+<rect x="365.1" y="43.4" width="15.3" height="212.6" fill="#1a1714"/>
+<rect x="381.3" y="40.0" width="15.3" height="216.0" fill="#1a1714"/>
+<rect x="397.6" y="59.8" width="15.3" height="196.2" fill="#1a1714"/>
+<rect x="413.9" y="104.1" width="15.3" height="151.9" fill="#1a1714"/>
+<rect x="430.1" y="165.5" width="15.3" height="90.5" fill="#1a1714"/>
+<rect x="446.4" y="216.6" width="15.3" height="39.4" fill="#1a1714"/>
+<rect x="462.7" y="240.8" width="15.3" height="15.2" fill="#1a1714"/>
+<rect x="478.9" y="250.1" width="15.3" height="5.9" fill="#1a1714"/>
+<rect x="495.2" y="254.8" width="15.3" height="1.2" fill="#1a1714"/>
+<rect x="511.5" y="255.1" width="15.3" height="0.9" fill="#1a1714"/>
+<rect x="527.7" y="255.7" width="15.3" height="0.3" fill="#1a1714"/>
+<line x1="56" x2="544" y1="256.0" y2="256.0" stroke="#e5e5e5"/>
+<text x="50" y="260.0" text-anchor="end" font-size="10" fill="#737373">0</text>
+<line x1="56" x2="544" y1="202.0" y2="202.0" stroke="#e5e5e5"/>
+<text x="50" y="206.0" text-anchor="end" font-size="10" fill="#737373">174</text>
+<line x1="56" x2="544" y1="148.0" y2="148.0" stroke="#e5e5e5"/>
+<text x="50" y="152.0" text-anchor="end" font-size="10" fill="#737373">348</text>
+<line x1="56" x2="544" y1="94.0" y2="94.0" stroke="#e5e5e5"/>
+<text x="50" y="98.0" text-anchor="end" font-size="10" fill="#737373">523</text>
+<line x1="56" x2="544" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="50" y="44.0" text-anchor="end" font-size="10" fill="#737373">697</text>
+<text x="56.0" y="272" text-anchor="middle" font-size="10" fill="#737373">-7.42</text>
+<text x="153.6" y="272" text-anchor="middle" font-size="10" fill="#737373">-3.34</text>
+<text x="251.2" y="272" text-anchor="middle" font-size="10" fill="#737373">0.73</text>
+<text x="348.8" y="272" text-anchor="middle" font-size="10" fill="#737373">4.80</text>
+<text x="446.4" y="272" text-anchor="middle" font-size="10" fill="#737373">8.88</text>
+<text x="544.0" y="272" text-anchor="middle" font-size="10" fill="#737373">13</text>
+<text x="300.0" y="292" text-anchor="middle" font-size="11" fill="#737373">log(1 + £)</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "source": "online_retail_II.xlsx",
+  "generated": "2026-12-07T15:04:05Z",
+  "rows": 1067371,
+  "missing": {
+    "Invoice": 0,
+    "StockCode": 0,
+    "Description": 4382,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "Price": 0,
+    "Customer ID": 243007,
+    "Country": 0
+  },
+  "exact_duplicate_rows": 34335,
+  "unparseable_quantity_or_price": 0,
+  "cancellation_lines": 19494,
+  "quantity_le_0": 22950,
+  "price_le_0": 6207,
+  "non_product_lines": 5913,
+  "unspecified_country": 756,
+  "countries": 43,
+  "customers": 5942,
+  "net_value_gbp": 19287250.57
+}

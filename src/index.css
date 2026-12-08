@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* SAFWA black-and-white palette */
+  --color-cream: #ffffff;
+  --color-sand: #e5e5e5;
+  --color-linen: #f5f5f5;
+  --color-ink: #1a1714;
+  --color-stone: #737373;
+  --color-fit: #1a1714;
+  --color-fit-soft: #f1f1f1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    /* Keep focus clear of the sticky header when tabbing to anchors (WCAG 2.2). */
+    scroll-padding-top: 90px;
+  }
+
+  body {
+    background-color: var(--color-cream);
+  }
+
+  /* Visible focus ring on every interactive control (mid grey reads on both the
+     white storefront and the black footer and admin surfaces). Only shows for
+     keyboard users via :focus-visible. */
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid #737373;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* Every interactive control reads as clickable. */
+  :where(button, a, select, summary, [role="button"]):not(:disabled) {
+    cursor: pointer;
+  }
+  :where(button, [role="button"]):disabled {
+    cursor: not-allowed;
+  }
+
+  /* App-wide micro-interactions: smooth state changes + tactile press feedback
+     on every button (UX: never snap 0ms; always confirm a press). Neutralised
+     for reduced-motion users by the media query below. */
+  :where(button, [role="button"]):not(:disabled) {
+    transition:
+      transform 0.12s ease,
+      opacity 0.2s ease,
+      box-shadow 0.25s ease,
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease;
+  }
+  :where(button, [role="button"]):not(:disabled):active {
+    transform: scale(0.97);
+  }
+
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Display serif helper — the SAFWA editorial voice */
+.display {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.02;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: 0.68rem;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Thin, premium horizontal rule */
+.hairline {
+  border-color: rgba(26, 23, 20, 0.12);
+}
+
+/* Card hover lift for clickable product/content cards. A soft resting shadow
+   gives the grid visible depth; hover lifts it further. */
+.lift {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+  box-shadow: 0 2px 6px -3px rgba(26, 23, 20, 0.14);
+}
+.lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 42px -16px rgba(26, 23, 20, 0.3);
+}
+
+/* Infinite announcement marquee (content is duplicated, so -50% loops seamlessly) */
+@keyframes safwa-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee {
+  animation: safwa-marquee 38s linear infinite;
+}
+
+/* Horizontal rails scroll without a visible scrollbar */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle fade-up used on page/section mounts */
+@keyframes safwa-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.rise {
+  animation: safwa-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Hide scrollbars on horizontal strips while keeping scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

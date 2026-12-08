@@ -1,0 +1,688 @@
+{
+ "task": "recommend 12 articles per customer for the next week (H&M, MAP@12)",
+ "dataset": "H&M Personalized Fashion Recommendations (Kaggle), cleaned by ml/preprocessing",
+ "served": "Gradient Boosting ranker",
+ "best_baseline": "Best sellers, last week",
+ "weeks": {
+  "history_days": 56,
+  "tuning": [
+   "2020-09-09",
+   "2020-09-15"
+  ],
+  "test": [
+   "2020-09-16",
+   "2020-09-22"
+  ]
+ },
+ "test_customers": 68927,
+ "test_customers_with_history": 42475,
+ "candidate_recall": 0.0853,
+ "candidate_recall_tuning": 0.0711,
+ "training_rows": 354753,
+ "features": [
+  "own: times bought (log)",
+  "own: days since bought (log)",
+  "own: bought before",
+  "bought-together score (log)",
+  "article sales last week (log)",
+  "article sales week before (log)",
+  "article trend (last vs week before)",
+  "article best-seller rank last week (log)",
+  "customer lines in history (log)",
+  "article price / customer's average price (log)",
+  "from best sellers"
+ ],
+ "results": {
+  "Best sellers, last week": {
+   "map12": 0.00876,
+   "hit_rate": 0.0644,
+   "recall12": 0.0255,
+   "customers": 68927,
+   "map12_with_history": 0.00929,
+   "validation_map12": 0.00653
+  },
+  "Best sellers, last 8 weeks": {
+   "map12": 0.00489,
+   "hit_rate": 0.0437,
+   "recall12": 0.0161,
+   "customers": 68927,
+   "map12_with_history": 0.00438,
+   "validation_map12": 0.00444
+  },
+  "Own recent items, then best sellers": {
+   "map12": 0.02578,
+   "hit_rate": 0.1055,
+   "recall12": 0.0538,
+   "customers": 68927,
+   "map12_with_history": 0.03691,
+   "validation_map12": 0.02439
+  },
+  "Own items + bought together, then best sellers": {
+   "map12": 0.02667,
+   "hit_rate": 0.1053,
+   "recall12": 0.0564,
+   "customers": 68927,
+   "map12_with_history": 0.03836,
+   "validation_map12": 0.02586
+  },
+  "Logistic Regression ranker": {
+   "map12": 0.02849,
+   "hit_rate": 0.1168,
+   "recall12": 0.0605,
+   "customers": 68927,
+   "map12_with_history": 0.04065,
+   "validation_map12": 0.02745
+  },
+  "Gradient Boosting ranker": {
+   "map12": 0.02801,
+   "hit_rate": 0.115,
+   "recall12": 0.0597,
+   "customers": 68927,
+   "map12_with_history": 0.04153,
+   "validation_map12": 0.02795
+  }
+ },
+ "lift_vs_best_baseline": 2.1975,
+ "logistic_coefficients": {
+  "own: times bought (log)": 0.199,
+  "own: days since bought (log)": -1.5119,
+  "own: bought before": -1.2002,
+  "bought-together score (log)": 0.2873,
+  "article sales last week (log)": 0.2637,
+  "article sales week before (log)": 0.2128,
+  "article trend (last vs week before)": 0.0451,
+  "article best-seller rank last week (log)": -0.0925,
+  "customer lines in history (log)": -0.1086,
+  "article price / customer's average price (log)": 0.0766,
+  "from best sellers": -0.2627
+ },
+ "gb_splits_per_feature": {
+  "own: times bought (log)": 77,
+  "own: days since bought (log)": 119,
+  "own: bought before": 0,
+  "bought-together score (log)": 248,
+  "article sales last week (log)": 263,
+  "article sales week before (log)": 273,
+  "article trend (last vs week before)": 307,
+  "article best-seller rank last week (log)": 165,
+  "customer lines in history (log)": 323,
+  "article price / customer's average price (log)": 364,
+  "from best sellers": 1
+ },
+ "examples": [
+  {
+   "customer": "customer #21335",
+   "recent_purchases": [
+    {
+     "article_id": "0885827001",
+     "name": "Chaplin hw tapered trousers",
+     "type": "Trousers",
+     "colour": "Dark Yellow"
+    },
+    {
+     "article_id": "0874816001",
+     "name": "Barrista cardigan",
+     "type": "Cardigan",
+     "colour": "Dark Grey"
+    },
+    {
+     "article_id": "0865598001",
+     "name": "Xtina Swimsuit",
+     "type": "Swimsuit",
+     "colour": "White"
+    },
+    {
+     "article_id": "0874816003",
+     "name": "Barrista cardigan",
+     "type": "Cardigan",
+     "colour": "Beige"
+    },
+    {
+     "article_id": "0630994004",
+     "name": "Simple as that Padded Swimsuit",
+     "type": "Swimsuit",
+     "colour": "Black"
+    },
+    {
+     "article_id": "0902288001",
+     "name": "Jones elastic waist",
+     "type": "Belt",
+     "colour": "Black"
+    }
+   ],
+   "recommended": [
+    {
+     "article_id": "0902288001",
+     "name": "Jones elastic waist",
+     "type": "Belt",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0874816001",
+     "name": "Barrista cardigan",
+     "type": "Cardigan",
+     "colour": "Dark Grey",
+     "bought": true
+    },
+    {
+     "article_id": "0680391030",
+     "name": "Mary Scarf",
+     "type": "Scarf",
+     "colour": "Dark Green",
+     "bought": false
+    },
+    {
+     "article_id": "0874816003",
+     "name": "Barrista cardigan",
+     "type": "Cardigan",
+     "colour": "Beige",
+     "bought": true
+    },
+    {
+     "article_id": "0863646003",
+     "name": "Matey",
+     "type": "Sweater",
+     "colour": "Beige",
+     "bought": true
+    },
+    {
+     "article_id": "0885827002",
+     "name": "Chaplin hw tapered trousers",
+     "type": "Trousers",
+     "colour": "White",
+     "bought": false
+    },
+    {
+     "article_id": "0857778011",
+     "name": "Luve Jumper",
+     "type": "Sweater",
+     "colour": "Greenish Khaki",
+     "bought": false
+    },
+    {
+     "article_id": "0630994004",
+     "name": "Simple as that Padded Swimsuit",
+     "type": "Swimsuit",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0863595004",
+     "name": "Baraboom",
+     "type": "Cardigan",
+     "colour": "Greyish Beige",
+     "bought": false
+    },
+    {
+     "article_id": "0751471001",
+     "name": "Pluto RW slacks (1)",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0885827001",
+     "name": "Chaplin hw tapered trousers",
+     "type": "Trousers",
+     "colour": "Dark Yellow",
+     "bought": false
+    },
+    {
+     "article_id": "0863595001",
+     "name": "Baraboom",
+     "type": "Cardigan",
+     "colour": "Black",
+     "bought": false
+    }
+   ]
+  },
+  {
+   "customer": "customer #1502",
+   "recent_purchases": [
+    {
+     "article_id": "0903924001",
+     "name": "Cool Zahara earcuff pk",
+     "type": "Earring",
+     "colour": "Gold"
+    }
+   ],
+   "recommended": [
+    {
+     "article_id": "0903924001",
+     "name": "Cool Zahara earcuff pk",
+     "type": "Earring",
+     "colour": "Gold",
+     "bought": false
+    },
+    {
+     "article_id": "0673677002",
+     "name": "Henry polo. (1)",
+     "type": "Sweater",
+     "colour": "Black",
+     "bought": true
+    },
+    {
+     "article_id": "0751471001",
+     "name": "Pluto RW slacks (1)",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0915526001",
+     "name": "Nika vest",
+     "type": "Sweater",
+     "colour": "Off White",
+     "bought": false
+    },
+    {
+     "article_id": "0751471043",
+     "name": "Pluto RW slacks (1)",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0918292001",
+     "name": "STRONG HW seamless tights",
+     "type": "Leggings/Tights",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0706016001",
+     "name": "Jade HW Skinny Denim TRS",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0915529003",
+     "name": "Liliana",
+     "type": "Sweater",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0715624001",
+     "name": "Becka hoodie",
+     "type": "Hoodie",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0918640001",
+     "name": "Flirty Alaska hoop pk",
+     "type": "Earring",
+     "colour": "Gold",
+     "bought": false
+    },
+    {
+     "article_id": "0448509014",
+     "name": "Perrie Slim Mom Denim TRS",
+     "type": "Trousers",
+     "colour": "Blue",
+     "bought": false
+    },
+    {
+     "article_id": "0863583001",
+     "name": "Morris",
+     "type": "Sweater",
+     "colour": "Off White",
+     "bought": false
+    }
+   ]
+  },
+  {
+   "customer": "customer #15479",
+   "recent_purchases": [
+    {
+     "article_id": "0760084003",
+     "name": "Victorville HW Pull-on TRS",
+     "type": "Trousers",
+     "colour": "Black"
+    },
+    {
+     "article_id": "0547780001",
+     "name": "Basic sweatpants",
+     "type": "Trousers",
+     "colour": "Black"
+    },
+    {
+     "article_id": "0861514001",
+     "name": "Island HW bermuda",
+     "type": "Shorts",
+     "colour": "Black"
+    },
+    {
+     "article_id": "0750423012",
+     "name": "DeLuca pull on TVP RW",
+     "type": "Trousers",
+     "colour": "Light Beige"
+    },
+    {
+     "article_id": "0841402003",
+     "name": "Grimsby",
+     "type": "T-shirt",
+     "colour": "Greenish Khaki"
+    },
+    {
+     "article_id": "0871376002",
+     "name": "Kanye HW satin Trs",
+     "type": "Trousers",
+     "colour": "Black"
+    }
+   ],
+   "recommended": [
+    {
+     "article_id": "0760084003",
+     "name": "Victorville HW Pull-on TRS",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0706016003",
+     "name": "Jade HW Skinny Denim TRS",
+     "type": "Trousers",
+     "colour": "Dark Blue",
+     "bought": false
+    },
+    {
+     "article_id": "0547780003",
+     "name": "Basic sweatpants",
+     "type": "Trousers",
+     "colour": "Grey",
+     "bought": false
+    },
+    {
+     "article_id": "0845790001",
+     "name": "Fancy Pants",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0719530003",
+     "name": "Maja HW  WovenTRS",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0706016001",
+     "name": "Jade HW Skinny Denim TRS",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": true
+    },
+    {
+     "article_id": "0751471001",
+     "name": "Pluto RW slacks (1)",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0871376002",
+     "name": "Kanye HW satin Trs",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0845790006",
+     "name": "Fancy Pants",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0547780040",
+     "name": "Basic sweatpants",
+     "type": "Trousers",
+     "colour": "Light Orange",
+     "bought": false
+    },
+    {
+     "article_id": "0803757001",
+     "name": "Bradley trousers",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0547780001",
+     "name": "Basic sweatpants",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": true
+    }
+   ]
+  },
+  {
+   "customer": "customer #53709",
+   "recent_purchases": [
+    {
+     "article_id": "0909924001",
+     "name": "LW (J) MAHALIA Consc Jogger",
+     "type": "Trousers",
+     "colour": "Grey"
+    },
+    {
+     "article_id": "0858147006",
+     "name": "Venice SP bralette",
+     "type": "Bra",
+     "colour": "White"
+    },
+    {
+     "article_id": "0715624001",
+     "name": "Becka hoodie",
+     "type": "Hoodie",
+     "colour": "Black"
+    },
+    {
+     "article_id": "0918640001",
+     "name": "Flirty Alaska hoop pk",
+     "type": "Earring",
+     "colour": "Gold"
+    }
+   ],
+   "recommended": [
+    {
+     "article_id": "0909924001",
+     "name": "LW (J) MAHALIA Consc Jogger",
+     "type": "Trousers",
+     "colour": "Grey",
+     "bought": true
+    },
+    {
+     "article_id": "0858147006",
+     "name": "Venice SP bralette",
+     "type": "Bra",
+     "colour": "White",
+     "bought": false
+    },
+    {
+     "article_id": "0715624001",
+     "name": "Becka hoodie",
+     "type": "Hoodie",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0715624010",
+     "name": "Becka hoodie",
+     "type": "Hoodie",
+     "colour": "White",
+     "bought": false
+    },
+    {
+     "article_id": "0822311016",
+     "name": "Venice wide side thong",
+     "type": "Underwear bottom",
+     "colour": "White",
+     "bought": false
+    },
+    {
+     "article_id": "0909925001",
+     "name": "LW (J) Mahalia Consc S-shirt",
+     "type": "Sweater",
+     "colour": "Grey",
+     "bought": false
+    },
+    {
+     "article_id": "0759814009",
+     "name": "Sky HW jogger",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0715624013",
+     "name": "Becka hoodie",
+     "type": "Hoodie",
+     "colour": "Grey",
+     "bought": false
+    },
+    {
+     "article_id": "0918640001",
+     "name": "Flirty Alaska hoop pk",
+     "type": "Earring",
+     "colour": "Gold",
+     "bought": false
+    },
+    {
+     "article_id": "0706016001",
+     "name": "Jade HW Skinny Denim TRS",
+     "type": "Trousers",
+     "colour": "Black",
+     "bought": false
+    },
+    {
+     "article_id": "0715624052",
+     "name": "Becka hoodie",
+     "type": "Hoodie",
+     "colour": "Light Purple",
+     "bought": false
+    },
+    {
+     "article_id": "0456163085",
+     "name": "Woody(1)",
+     "type": "Hoodie",
+     "colour": "Purple",
+     "bought": false
+    }
+   ]
+  }
+ ],
+ "bought_together": [
+  {
+   "a": {
+    "article_id": "0918292001",
+    "name": "STRONG HW seamless tights",
+    "type": "Leggings/Tights",
+    "colour": "Black"
+   },
+   "b": {
+    "article_id": "0856270002",
+    "name": "Bounce seamless Cropped LS",
+    "type": "Top",
+    "colour": "Black"
+   },
+   "baskets": 434
+  },
+  {
+   "a": {
+    "article_id": "0751471001",
+    "name": "Pluto RW slacks (1)",
+    "type": "Trousers",
+    "colour": "Black"
+   },
+   "b": {
+    "article_id": "0783346001",
+    "name": "Primo slacks",
+    "type": "Trousers",
+    "colour": "Black"
+   },
+   "baskets": 215
+  },
+  {
+   "a": {
+    "article_id": "0924243001",
+    "name": "Ohlsson",
+    "type": "Sweater",
+    "colour": "Beige"
+   },
+   "b": {
+    "article_id": "0923758001",
+    "name": "Vanessa",
+    "type": "Unknown",
+    "colour": "White"
+   },
+   "baskets": 145
+  },
+  {
+   "a": {
+    "article_id": "0909370001",
+    "name": "FF PI Haley dress",
+    "type": "Dress",
+    "colour": "Off White"
+   },
+   "b": {
+    "article_id": "0909371001",
+    "name": "FF PI Mary dress",
+    "type": "Dress",
+    "colour": "Black"
+   },
+   "baskets": 62
+  },
+  {
+   "a": {
+    "article_id": "0918522001",
+    "name": "Jackie cable vest",
+    "type": "Sweater",
+    "colour": "Off White"
+   },
+   "b": {
+    "article_id": "0915526001",
+    "name": "Nika vest",
+    "type": "Sweater",
+    "colour": "Off White"
+   },
+   "baskets": 49
+  },
+  {
+   "a": {
+    "article_id": "0865799006",
+    "name": "Pink HW barrel",
+    "type": "Trousers",
+    "colour": "Light Beige"
+   },
+   "b": {
+    "article_id": "0874704002",
+    "name": "Flirt mini",
+    "type": "Sweater",
+    "colour": "Light Beige"
+   },
+   "baskets": 47
+  },
+  {
+   "a": {
+    "article_id": "0929165002",
+    "name": "Danila",
+    "type": "Cardigan",
+    "colour": "Beige"
+   },
+   "b": {
+    "article_id": "0918525001",
+    "name": "Frill cable",
+    "type": "Sweater",
+    "colour": "Beige"
+   },
+   "baskets": 18
+  }
+ ],
+ "trained_at": "2026-12-07"
+}

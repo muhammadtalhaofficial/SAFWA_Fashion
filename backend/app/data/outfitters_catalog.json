@@ -1,0 +1,10266 @@
+[
+ {
+  "id": "faux-leather-bomber-jacket-f0395-101",
+  "name": "Faux Leather Bomber Jacket",
+  "category": "Outerwear",
+  "gender": "Men",
+  "priceUsd": 13990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Navy Blue",
+    "family": "dark",
+    "swatch": "#1f2a44",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Burgundy",
+    "family": "dark",
+    "swatch": "#5e1f2a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1947,
+  "onHand": 79
+ },
+ {
+  "id": "faux-leather-zipper-jacket-f0354-101",
+  "name": "Faux Leather Zipper Jacket",
+  "category": "Outerwear",
+  "gender": "Men",
+  "priceUsd": 14990.0,
+  "colors": [
+   {
+    "name": "Dark Brown",
+    "family": "dark",
+    "swatch": "#3e2a1e",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 198,
+  "onHand": 856
+ },
+ {
+  "id": "faux-leather-jacket-f0396-101",
+  "name": "Faux Leather Jacket",
+  "category": "Outerwear",
+  "gender": "Men",
+  "priceUsd": 14990.0,
+  "colors": [
+   {
+    "name": "Dark Brown",
+    "family": "dark",
+    "swatch": "#3e2a1e",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 854,
+  "onHand": 443
+ },
+ {
+  "id": "cropped-embroidered-polo-shirt-f1962-106",
+  "name": "Cropped Embroidered Polo Shirt",
+  "category": "Polos",
+  "gender": "Men",
+  "priceUsd": 2190.0,
+  "colors": [
+   {
+    "name": "Antique Moss",
+    "family": "cool",
+    "swatch": "#6b6b47",
+    "available": false,
+    "sizesInStock": []
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": false
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": false
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1631,
+  "onHand": 884
+ },
+ {
+  "id": "striped-polo-sweater-f0208-102",
+  "name": "Striped Polo Sweater",
+  "category": "Sweaters",
+  "gender": "Men",
+  "priceUsd": 7490.0,
+  "colors": [
+   {
+    "name": "Navy Blue",
+    "family": "dark",
+    "swatch": "#1f2a44",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1294,
+  "onHand": 309
+ },
+ {
+  "id": "button-up-shirt-f1010-103",
+  "name": "Button Up Shirt",
+  "category": "Shirts",
+  "gender": "Men",
+  "priceUsd": 3190.0,
+  "colors": [
+   {
+    "name": "Apple Green",
+    "family": "cool",
+    "swatch": "#3f8f5a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Navy Blue",
+    "family": "dark",
+    "swatch": "#1f2a44",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1290,
+  "onHand": 604
+ },
+ {
+  "id": "checkered-shirt-f1285-103",
+  "name": "Checkered Shirt",
+  "category": "Shirts",
+  "gender": "Men",
+  "priceUsd": 7490.0,
+  "colors": [
+   {
+    "name": "Indigo Blue",
+    "family": "cool",
+    "swatch": "#2f3d73",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1060,
+  "onHand": 514
+ },
+ {
+  "id": "quarter-zip-up-sweatshirt-f0639-107",
+  "name": "Quarter Zip Up Sweatshirt",
+  "category": "Sweatshirts",
+  "gender": "Men",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Brown Grey",
+    "family": "neutral",
+    "swatch": "#8a7d70",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1817,
+  "onHand": 692
+ },
+ {
+  "id": "crew-neck-sweatshirt-f0628-107",
+  "name": "Crew Neck Sweatshirt",
+  "category": "Sweatshirts",
+  "gender": "Men",
+  "priceUsd": 4490.0,
+  "colors": [
+   {
+    "name": "Light Grey Marl",
+    "family": "neutral",
+    "swatch": "#c4c4c4",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Chocolate Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Sand",
+    "family": "bright",
+    "swatch": "#d2bf9a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2023,
+  "onHand": 417
+ },
+ {
+  "id": "super-baggy-fit-jeans-f0891-109",
+  "name": "Super Baggy Fit Jeans",
+  "category": "Jeans",
+  "gender": "Men",
+  "priceUsd": 7490.0,
+  "colors": [
+   {
+    "name": "Denim Blue",
+    "family": "cool",
+    "swatch": "#4a6a92",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   },
+   {
+    "size": "36",
+    "chest": [
+     103,
+     109
+    ],
+    "waist": [
+     89,
+     93
+    ],
+    "hips": [
+     105,
+     111
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     109,
+     115
+    ],
+    "waist": [
+     95,
+     99
+    ],
+    "hips": [
+     111,
+     117
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1302,
+  "onHand": 183
+ },
+ {
+  "id": "relaxed-fit-jeans-f0885-109",
+  "name": "Relaxed Fit Jeans",
+  "category": "Jeans",
+  "gender": "Men",
+  "priceUsd": 6990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "32",
+     "34",
+     "36"
+    ]
+   },
+   {
+    "name": "Dark Grey",
+    "family": "neutral",
+    "swatch": "#55585c",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   },
+   {
+    "size": "36",
+    "chest": [
+     103,
+     109
+    ],
+    "waist": [
+     89,
+     93
+    ],
+    "hips": [
+     105,
+     111
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     109,
+     115
+    ],
+    "waist": [
+     95,
+     99
+    ],
+    "hips": [
+     111,
+     117
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 435,
+  "onHand": 689
+ },
+ {
+  "id": "regular-fit-hoodie-f0631-107",
+  "name": "Regular Fit Hoodie",
+  "category": "Sweatshirts",
+  "gender": "Men",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Coconut Milk",
+    "family": "neutral",
+    "swatch": "#efe8da",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1552,
+  "onHand": 881
+ },
+ {
+  "id": "relaxed-fit-hoodie-f0633-107",
+  "name": "Relaxed Fit Hoodie",
+  "category": "Sweatshirts",
+  "gender": "Men",
+  "priceUsd": 6490.0,
+  "colors": [
+   {
+    "name": "Brown Grey",
+    "family": "neutral",
+    "swatch": "#8a7d70",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Anthracite Grey",
+    "family": "dark",
+    "swatch": "#3a3c40",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 398,
+  "onHand": 585
+ },
+ {
+  "id": "ribbed-knit-sweater-f0191-102",
+  "name": "Ribbed Knit Sweater",
+  "category": "Sweaters",
+  "gender": "Men",
+  "priceUsd": 6990.0,
+  "colors": [
+   {
+    "name": "Antique White",
+    "family": "neutral",
+    "swatch": "#ece4d4",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Shadow Grey",
+    "family": "neutral",
+    "swatch": "#c9c3b6",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1745,
+  "onHand": 726
+ },
+ {
+  "id": "cable-knit-sweater-f0200-102",
+  "name": "Cable Knit Sweater",
+  "category": "Sweaters",
+  "gender": "Men",
+  "priceUsd": 7990.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Dark Grey",
+    "family": "neutral",
+    "swatch": "#55585c",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1049,
+  "onHand": 294
+ },
+ {
+  "id": "straight-fit-trousers-f0784-108",
+  "name": "Straight Fit Trousers",
+  "category": "Trousers",
+  "gender": "Men",
+  "priceUsd": 5490.0,
+  "colors": [
+   {
+    "name": "Chocolate Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Light Grey Marl",
+    "family": "neutral",
+    "swatch": "#c4c4c4",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Navy Blue",
+    "family": "dark",
+    "swatch": "#1f2a44",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1234,
+  "onHand": 681
+ },
+ {
+  "id": "relaxed-fit-trousers-f0782-108",
+  "name": "Relaxed Fit Trousers",
+  "category": "Trousers",
+  "gender": "Men",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Beige",
+    "family": "bright",
+    "swatch": "#d8c7a8",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Brown Grey",
+    "family": "neutral",
+    "swatch": "#8a7d70",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2482,
+  "onHand": 300
+ },
+ {
+  "id": "ribbed-t-shirt-f2253-106",
+  "name": "Ribbed T-Shirt",
+  "category": "T-Shirts",
+  "gender": "Men",
+  "priceUsd": 4490.0,
+  "colors": [
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Grey Blue",
+    "family": "neutral",
+    "swatch": "#8c8c8c",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "White",
+    "family": "neutral",
+    "swatch": "#f6f6f3",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2481,
+  "onHand": 76
+ },
+ {
+  "id": "crew-neck-t-shirt-f2244-106",
+  "name": "Crew Neck T-Shirt",
+  "category": "T-Shirts",
+  "gender": "Men",
+  "priceUsd": 3090.0,
+  "colors": [
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Shadow Grey",
+    "family": "neutral",
+    "swatch": "#c9c3b6",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "White",
+    "family": "neutral",
+    "swatch": "#f6f6f3",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2198,
+  "onHand": 596
+ },
+ {
+  "id": "faux-leather-chelsea-boots-f0423-112-a",
+  "name": "Faux Leather Chelsea Boots",
+  "category": "Footwear",
+  "gender": "Men",
+  "priceUsd": 10990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "43",
+     "44",
+     "45"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "40",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": false
+   },
+   {
+    "size": "41",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": false
+   },
+   {
+    "size": "42",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": false
+   },
+   {
+    "size": "43",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "44",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "45",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 2475,
+  "onHand": 278
+ },
+ {
+  "id": "multi-piece-low-top-sneakers-f0431-112",
+  "name": "Multi-Piece Low-Top Sneakers",
+  "category": "Footwear",
+  "gender": "Men",
+  "priceUsd": 10990.0,
+  "colors": [
+   {
+    "name": "White",
+    "family": "neutral",
+    "swatch": "#f6f6f3",
+    "available": true,
+    "sizesInStock": [
+     "40",
+     "41",
+     "42",
+     "43",
+     "44",
+     "45"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "40",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "42",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "43",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "44",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "45",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 181,
+  "onHand": 883
+ },
+ {
+  "id": "suede-moc-toe-shoes-f0424-112",
+  "name": "Suede Moc-Toe Shoes",
+  "category": "Footwear",
+  "gender": "Men",
+  "priceUsd": 10990.0,
+  "colors": [
+   {
+    "name": "Taupe",
+    "family": "warm",
+    "swatch": "#8b7d6b",
+    "available": true,
+    "sizesInStock": [
+     "40",
+     "41",
+     "42",
+     "43",
+     "44"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "40",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "42",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "43",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "44",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "45",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1946,
+  "onHand": 70
+ },
+ {
+  "id": "relaxed-fit-shorts-f0199-110",
+  "name": "Relaxed Fit Shorts",
+  "category": "Shorts",
+  "gender": "Men",
+  "priceUsd": 5490.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   },
+   {
+    "size": "36",
+    "chest": [
+     103,
+     109
+    ],
+    "waist": [
+     89,
+     93
+    ],
+    "hips": [
+     105,
+     111
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     109,
+     115
+    ],
+    "waist": [
+     95,
+     99
+    ],
+    "hips": [
+     111,
+     117
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 686,
+  "onHand": 630
+ },
+ {
+  "id": "activewear-varsity-graphic-shorts-f0256-125",
+  "name": "Activewear Varsity Graphic Shorts",
+  "category": "Activewear",
+  "gender": "Men",
+  "priceUsd": 1990.0,
+  "colors": [
+   {
+    "name": "Twilight",
+    "family": "cool",
+    "swatch": "#2d3557",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Off White",
+    "family": "neutral",
+    "swatch": "#efece4",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Pale Grey",
+    "family": "neutral",
+    "swatch": "#8c8c8c",
+    "available": false,
+    "sizesInStock": []
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2189,
+  "onHand": 154
+ },
+ {
+  "id": "activewear-raglan-sleeves-t-shirt-f0267-125",
+  "name": "Activewear Raglan Sleeves T-Shirt",
+  "category": "Activewear",
+  "gender": "Men",
+  "priceUsd": 2490.0,
+  "colors": [
+   {
+    "name": "Persian Blue",
+    "family": "cool",
+    "swatch": "#3352b0",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 684,
+  "onHand": 424
+ },
+ {
+  "id": "activewear-slogan-print-t-shirt-f0285-125",
+  "name": "Activewear Slogan Print T-Shirt",
+  "category": "Activewear",
+  "gender": "Men",
+  "priceUsd": 4490.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 815,
+  "onHand": 280
+ },
+ {
+  "id": "activewear-relaxed-fit-trousers-f0251-125",
+  "name": "Activewear Relaxed Fit Trousers",
+  "category": "Activewear",
+  "gender": "Men",
+  "priceUsd": 2990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": false,
+    "sizesInStock": []
+   },
+   {
+    "name": "Stone",
+    "family": "bright",
+    "swatch": "#c9b998",
+    "available": true,
+    "sizesInStock": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 815,
+  "onHand": 41
+ },
+ {
+  "id": "embroidered-corduroy-p-cap-f0269-115",
+  "name": "Embroidered Corduroy P-Cap",
+  "category": "Accessories",
+  "gender": "Men",
+  "priceUsd": 2490.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 303,
+  "onHand": 655
+ },
+ {
+  "id": "faux-leather-bomber-jacket-f0350-101",
+  "name": "Faux Leather Bomber Jacket",
+  "category": "Outerwear",
+  "gender": "Men",
+  "priceUsd": 15990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Dark Brown",
+    "family": "dark",
+    "swatch": "#3e2a1e",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2208,
+  "onHand": 310
+ },
+ {
+  "id": "embroidered-polo-sweater-f0205-102",
+  "name": "Embroidered Polo Sweater",
+  "category": "Sweaters",
+  "gender": "Men",
+  "priceUsd": 7990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1049,
+  "onHand": 478
+ },
+ {
+  "id": "embroidered-polo-shirt-f1771-106",
+  "name": "Embroidered Polo Shirt",
+  "category": "Polos",
+  "gender": "Men",
+  "priceUsd": 2990.0,
+  "colors": [
+   {
+    "name": "Khaaki",
+    "family": "warm",
+    "swatch": "#b8a47a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1927,
+  "onHand": 102
+ },
+ {
+  "id": "checkered-shacket-f1284-103",
+  "name": "Checkered Shacket",
+  "category": "Shirts",
+  "gender": "Men",
+  "priceUsd": 9990.0,
+  "colors": [
+   {
+    "name": "Multi Color",
+    "family": "warm",
+    "swatch": "#9a8c7a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XXL",
+    "chest": [
+     112,
+     118
+    ],
+    "waist": [
+     98,
+     104
+    ],
+    "hips": [
+     113,
+     119
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1626,
+  "onHand": 435
+ },
+ {
+  "id": "button-up-shirt-f1256-103",
+  "name": "Button Up Shirt",
+  "category": "Shirts",
+  "gender": "Men",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Beige",
+    "family": "bright",
+    "swatch": "#d8c7a8",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Coffee",
+    "family": "warm",
+    "swatch": "#5b3e2b",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1009,
+  "onHand": 571
+ },
+ {
+  "id": "relaxed-fit-jeans-f0879-109",
+  "name": "Relaxed Fit Jeans",
+  "category": "Jeans",
+  "gender": "Men",
+  "priceUsd": 6990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   },
+   {
+    "name": "Skyway",
+    "family": "bright",
+    "swatch": "#9fc0e0",
+    "available": false,
+    "sizesInStock": []
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   },
+   {
+    "size": "36",
+    "chest": [
+     103,
+     109
+    ],
+    "waist": [
+     89,
+     93
+    ],
+    "hips": [
+     105,
+     111
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     109,
+     115
+    ],
+    "waist": [
+     95,
+     99
+    ],
+    "hips": [
+     111,
+     117
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2066,
+  "onHand": 82
+ },
+ {
+  "id": "straight-fit-jeans-f0902-109",
+  "name": "Straight Fit Jeans",
+  "category": "Jeans",
+  "gender": "Men",
+  "priceUsd": 6490.0,
+  "colors": [
+   {
+    "name": "Dark Blue",
+    "family": "dark",
+    "swatch": "#1f2c4f",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   },
+   {
+    "name": "Skyway",
+    "family": "bright",
+    "swatch": "#9fc0e0",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   },
+   {
+    "name": "Indigo Blue",
+    "family": "cool",
+    "swatch": "#2f3d73",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   },
+   {
+    "size": "36",
+    "chest": [
+     103,
+     109
+    ],
+    "waist": [
+     89,
+     93
+    ],
+    "hips": [
+     105,
+     111
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     109,
+     115
+    ],
+    "waist": [
+     95,
+     99
+    ],
+    "hips": [
+     111,
+     117
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2493,
+  "onHand": 75
+ },
+ {
+  "id": "relaxed-fit-trousers-f0708-108",
+  "name": "Relaxed Fit Trousers",
+  "category": "Trousers",
+  "gender": "Men",
+  "priceUsd": 3490.0,
+  "colors": [
+   {
+    "name": "Antique White",
+    "family": "neutral",
+    "swatch": "#ece4d4",
+    "available": false,
+    "sizesInStock": []
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "34"
+    ]
+   },
+   {
+    "name": "Peanut",
+    "family": "warm",
+    "swatch": "#b39276",
+    "available": true,
+    "sizesInStock": [
+     "32",
+     "34"
+    ]
+   },
+   {
+    "name": "Dark Brown",
+    "family": "dark",
+    "swatch": "#3e2a1e",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   },
+   {
+    "size": "36",
+    "chest": [
+     103,
+     109
+    ],
+    "waist": [
+     89,
+     93
+    ],
+    "hips": [
+     105,
+     111
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     109,
+     115
+    ],
+    "waist": [
+     95,
+     99
+    ],
+    "hips": [
+     111,
+     117
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2496,
+  "onHand": 232
+ },
+ {
+  "id": "regular-fit-jogger-trousers-f0777-108",
+  "name": "Regular Fit Jogger Trousers",
+  "category": "Trousers",
+  "gender": "Men",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Coconut Milk",
+    "family": "neutral",
+    "swatch": "#efe8da",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Dark Blue",
+    "family": "dark",
+    "swatch": "#1f2c4f",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Dark Olive",
+    "family": "dark",
+    "swatch": "#4b4f2a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1303,
+  "onHand": 776
+ },
+ {
+  "id": "slogan-print-t-shirt-f2025-106",
+  "name": "Slogan Print T-Shirt",
+  "category": "T-Shirts",
+  "gender": "Men",
+  "priceUsd": 1190.0,
+  "colors": [
+   {
+    "name": "Apple Green",
+    "family": "cool",
+    "swatch": "#3f8f5a",
+    "available": true,
+    "sizesInStock": [
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": false
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": false
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": false
+   },
+   {
+    "size": "XXL",
+    "chest": [
+     112,
+     118
+    ],
+    "waist": [
+     98,
+     104
+    ],
+    "hips": [
+     113,
+     119
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1381,
+  "onHand": 677
+ },
+ {
+  "id": "crew-neck-t-shirt-f2233-106",
+  "name": "Crew Neck T-Shirt",
+  "category": "T-Shirts",
+  "gender": "Men",
+  "priceUsd": 2890.0,
+  "colors": [
+   {
+    "name": "White",
+    "family": "neutral",
+    "swatch": "#f6f6f3",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL"
+    ]
+   },
+   {
+    "name": "Chocolate Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "XL",
+     "XXL"
+    ]
+   },
+   {
+    "name": "Jet Black",
+    "family": "dark",
+    "swatch": "#141414",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XXL",
+    "chest": [
+     112,
+     118
+    ],
+    "waist": [
+     98,
+     104
+    ],
+    "hips": [
+     113,
+     119
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1227,
+  "onHand": 753
+ },
+ {
+  "id": "faux-leather-loafers-f0422-112",
+  "name": "Faux Leather Loafers",
+  "category": "Footwear",
+  "gender": "Men",
+  "priceUsd": 9990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "40",
+     "41",
+     "42",
+     "43",
+     "44",
+     "45"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "40",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "42",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "43",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "44",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "45",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 2458,
+  "onHand": 654
+ },
+ {
+  "id": "relaxed-fit-cargo-shorts-f0196-110",
+  "name": "Relaxed Fit Cargo Shorts",
+  "category": "Shorts",
+  "gender": "Men",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   },
+   {
+    "name": "Coffee",
+    "family": "warm",
+    "swatch": "#5b3e2b",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   },
+   {
+    "name": "Golden Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": false,
+    "sizesInStock": []
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   },
+   {
+    "size": "36",
+    "chest": [
+     103,
+     109
+    ],
+    "waist": [
+     89,
+     93
+    ],
+    "hips": [
+     105,
+     111
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     109,
+     115
+    ],
+    "waist": [
+     95,
+     99
+    ],
+    "hips": [
+     111,
+     117
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 343,
+  "onHand": 170
+ },
+ {
+  "id": "relaxed-fit-shorts-f0193-110",
+  "name": "Relaxed Fit Shorts",
+  "category": "Shorts",
+  "gender": "Men",
+  "priceUsd": 4990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Khaaki",
+    "family": "warm",
+    "swatch": "#b8a47a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Pale Coral",
+    "family": "bright",
+    "swatch": "#e88b7a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 579,
+  "onHand": 664
+ },
+ {
+  "id": "relaxed-fit-cargo-shorts-f0206-110-a",
+  "name": "Relaxed Fit Cargo Shorts",
+  "category": "Shorts",
+  "gender": "Men",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   },
+   {
+    "name": "Dark Grey",
+    "family": "neutral",
+    "swatch": "#55585c",
+    "available": true,
+    "sizesInStock": [
+     "30",
+     "32",
+     "34",
+     "36",
+     "38"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   },
+   {
+    "size": "36",
+    "chest": [
+     103,
+     109
+    ],
+    "waist": [
+     89,
+     93
+    ],
+    "hips": [
+     105,
+     111
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     109,
+     115
+    ],
+    "waist": [
+     95,
+     99
+    ],
+    "hips": [
+     111,
+     117
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 347,
+  "onHand": 222
+ },
+ {
+  "id": "ribbed-polo-shirt-f2331-106",
+  "name": "Ribbed Polo Shirt",
+  "category": "Polos",
+  "gender": "Men",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Off White",
+    "family": "neutral",
+    "swatch": "#efece4",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Dark Blue",
+    "family": "dark",
+    "swatch": "#1f2c4f",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2430,
+  "onHand": 634
+ },
+ {
+  "id": "striped-knit-polo-shirt-f1511-106",
+  "name": "Striped Knit Polo Shirt",
+  "category": "Polos",
+  "gender": "Men",
+  "priceUsd": 2990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   },
+   {
+    "name": "Taupe",
+    "family": "warm",
+    "swatch": "#8b7d6b",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L",
+     "XL"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   },
+   {
+    "size": "XL",
+    "chest": [
+     106,
+     112
+    ],
+    "waist": [
+     92,
+     98
+    ],
+    "hips": [
+     107,
+     113
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1452,
+  "onHand": 765
+ },
+ {
+  "id": "textured-bi-fold-wallet-f0285-113",
+  "name": "Textured Bi-Fold Wallet",
+  "category": "Accessories",
+  "gender": "Men",
+  "priceUsd": 2890.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 950,
+  "onHand": 434
+ },
+ {
+  "id": "embroidered-p-cap-f0266-115",
+  "name": "Embroidered P-Cap",
+  "category": "Accessories",
+  "gender": "Men",
+  "priceUsd": 2690.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1774,
+  "onHand": 818
+ },
+ {
+  "id": "textured-faux-leather-wallet-f0284-113",
+  "name": "Textured Faux Leather Wallet",
+  "category": "Accessories",
+  "gender": "Men",
+  "priceUsd": 2890.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 184,
+  "onHand": 512
+ },
+ {
+  "id": "embroidered-suede-p-cap-f0264-115",
+  "name": "Embroidered Suede P-Cap",
+  "category": "Accessories",
+  "gender": "Men",
+  "priceUsd": 2490.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 2156,
+  "onHand": 83
+ },
+ {
+  "id": "faux-leather-bi-fold-wallet-f0283-113",
+  "name": "Faux Leather Bi-Fold Wallet",
+  "category": "Accessories",
+  "gender": "Men",
+  "priceUsd": 2890.0,
+  "colors": [
+   {
+    "name": "Coffee",
+    "family": "warm",
+    "swatch": "#5b3e2b",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 2305,
+  "onHand": 235
+ },
+ {
+  "id": "embroidered-trucker-p-cap-f0268-115",
+  "name": "Embroidered Trucker P-Cap",
+  "category": "Accessories",
+  "gender": "Men",
+  "priceUsd": 2490.0,
+  "colors": [
+   {
+    "name": "Grey",
+    "family": "neutral",
+    "swatch": "#8c8c8c",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1754,
+  "onHand": 494
+ },
+ {
+  "id": "pentagon-tinted-sunglasses-f0129-120",
+  "name": "Pentagon Tinted Sunglasses",
+  "category": "Accessories",
+  "gender": "Men",
+  "priceUsd": 2990.0,
+  "colors": [
+   {
+    "name": "Gold",
+    "family": "warm",
+    "swatch": "#c9a648",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1162,
+  "onHand": 242
+ },
+ {
+  "id": "cape-sweater-f0314-202",
+  "name": "Cape Sweater",
+  "category": "Sweaters",
+  "gender": "Women",
+  "priceUsd": 6990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1161,
+  "onHand": 651
+ },
+ {
+  "id": "cropped-striped-sweater-f0291-202",
+  "name": "Cropped Striped Sweater",
+  "category": "Sweaters",
+  "gender": "Women",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 482,
+  "onHand": 400
+ },
+ {
+  "id": "turtleneck-sweater-f0300-202",
+  "name": "Turtleneck Sweater",
+  "category": "Sweaters",
+  "gender": "Women",
+  "priceUsd": 6490.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1600,
+  "onHand": 130
+ },
+ {
+  "id": "super-cropped-button-up-cardigan-f0298-202",
+  "name": "Super Cropped Button Up Cardigan",
+  "category": "Sweaters",
+  "gender": "Women",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Crimson Red",
+    "family": "warm",
+    "swatch": "#a01c2c",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1868,
+  "onHand": 222
+ },
+ {
+  "id": "graphic-pullover-hoodie-f0421-207",
+  "name": "Graphic Pullover Hoodie",
+  "category": "Sweatshirts",
+  "gender": "Women",
+  "priceUsd": 7990.0,
+  "colors": [
+   {
+    "name": "Mulberry",
+    "family": "warm",
+    "swatch": "#6e2a4a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 522,
+  "onHand": 887
+ },
+ {
+  "id": "pullover-hoodie-f0365-207",
+  "name": "Pullover Hoodie",
+  "category": "Sweatshirts",
+  "gender": "Women",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Ember Clay",
+    "family": "warm",
+    "swatch": "#9a3b2e",
+    "available": true,
+    "sizesInStock": [
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Dark Olive",
+    "family": "dark",
+    "swatch": "#4b4f2a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Coconut Milk",
+    "family": "neutral",
+    "swatch": "#efe8da",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2019,
+  "onHand": 161
+ },
+ {
+  "id": "zipper-hoodie-f0483-201",
+  "name": "Zipper Hoodie",
+  "category": "Outerwear",
+  "gender": "Women",
+  "priceUsd": 12990.0,
+  "colors": [
+   {
+    "name": "Coconut Milk",
+    "family": "neutral",
+    "swatch": "#efe8da",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2348,
+  "onHand": 333
+ },
+ {
+  "id": "crew-neck-sweatshirt-f0361-207",
+  "name": "Crew Neck Sweatshirt",
+  "category": "Sweatshirts",
+  "gender": "Women",
+  "priceUsd": 4490.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Ember Clay",
+    "family": "warm",
+    "swatch": "#9a3b2e",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1286,
+  "onHand": 549
+ },
+ {
+  "id": "basic-sweatshirt-f0354-207",
+  "name": "Basic Sweatshirt",
+  "category": "Sweatshirts",
+  "gender": "Women",
+  "priceUsd": 4490.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Antique White",
+    "family": "neutral",
+    "swatch": "#ece4d4",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1676,
+  "onHand": 596
+ },
+ {
+  "id": "funnel-neck-coat-f0489-201",
+  "name": "Funnel Neck Coat",
+  "category": "Outerwear",
+  "gender": "Women",
+  "priceUsd": 24990.0,
+  "colors": [
+   {
+    "name": "Coffee",
+    "family": "warm",
+    "swatch": "#5b3e2b",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 920,
+  "onHand": 469
+ },
+ {
+  "id": "faux-leather-bomber-jacket-f0452-201",
+  "name": "Faux Leather Bomber Jacket",
+  "category": "Outerwear",
+  "gender": "Women",
+  "priceUsd": 12990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 832,
+  "onHand": 759
+ },
+ {
+  "id": "double-breasted-long-coat-f0460-201",
+  "name": "Double Breasted Long Coat",
+  "category": "Outerwear",
+  "gender": "Women",
+  "priceUsd": 18990.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1182,
+  "onHand": 536
+ },
+ {
+  "id": "v-neck-blouse-f1133-203",
+  "name": "V-Neck Blouse",
+  "category": "Shirts",
+  "gender": "Women",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Off White",
+    "family": "neutral",
+    "swatch": "#efece4",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2337,
+  "onHand": 869
+ },
+ {
+  "id": "oxford-popover-shirt-f1128-203",
+  "name": "Oxford Popover Shirt",
+  "category": "Shirts",
+  "gender": "Women",
+  "priceUsd": 5490.0,
+  "colors": [
+   {
+    "name": "Skyway",
+    "family": "bright",
+    "swatch": "#9fc0e0",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 341,
+  "onHand": 570
+ },
+ {
+  "id": "striped-button-up-shirt-f1136-203",
+  "name": "Striped Button Up Shirt",
+  "category": "Shirts",
+  "gender": "Women",
+  "priceUsd": 4990.0,
+  "colors": [
+   {
+    "name": "White",
+    "family": "neutral",
+    "swatch": "#f6f6f3",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 301,
+  "onHand": 677
+ },
+ {
+  "id": "mock-neck-t-shirt-f1722-206",
+  "name": "Mock Neck T-Shirt",
+  "category": "T-Shirts",
+  "gender": "Women",
+  "priceUsd": 2490.0,
+  "colors": [
+   {
+    "name": "Medium Oatmeal",
+    "family": "bright",
+    "swatch": "#cbb89a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 917,
+  "onHand": 805
+ },
+ {
+  "id": "striped-t-shirt-f1669-206",
+  "name": "Striped T-Shirt",
+  "category": "T-Shirts",
+  "gender": "Women",
+  "priceUsd": 3090.0,
+  "colors": [
+   {
+    "name": "Multi Colour",
+    "family": "warm",
+    "swatch": "#9a8c7a",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Multi Color",
+    "family": "warm",
+    "swatch": "#9a8c7a",
+    "available": true,
+    "sizesInStock": [
+     "L",
+     "M",
+     "S"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 834,
+  "onHand": 813
+ },
+ {
+  "id": "ruched-t-shirt-f1680-206",
+  "name": "Ruched T-Shirt",
+  "category": "T-Shirts",
+  "gender": "Women",
+  "priceUsd": 3290.0,
+  "colors": [
+   {
+    "name": "Forest Green",
+    "family": "cool",
+    "swatch": "#3f8f5a",
+    "available": true,
+    "sizesInStock": [
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": false
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1668,
+  "onHand": 389
+ },
+ {
+  "id": "high-rise-wide-leg-jeans-f0821-209",
+  "name": "High-Rise Wide Leg Jeans",
+  "category": "Jeans",
+  "gender": "Women",
+  "priceUsd": 6490.0,
+  "colors": [
+   {
+    "name": "Ocean Blue",
+    "family": "cool",
+    "swatch": "#3f6f8f",
+    "available": true,
+    "sizesInStock": [
+     "26",
+     "28",
+     "30",
+     "32",
+     "34"
+    ]
+   },
+   {
+    "name": "Denim Blue",
+    "family": "cool",
+    "swatch": "#4a6a92",
+    "available": true,
+    "sizesInStock": [
+     "26",
+     "28",
+     "30",
+     "32",
+     "34"
+    ]
+   },
+   {
+    "name": "Dark Blue",
+    "family": "dark",
+    "swatch": "#1f2c4f",
+    "available": true,
+    "sizesInStock": [
+     "24",
+     "26",
+     "28",
+     "30",
+     "32",
+     "34"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "24",
+    "chest": [
+     73,
+     79
+    ],
+    "waist": [
+     59,
+     63
+    ],
+    "hips": [
+     75,
+     81
+    ],
+    "inStock": true
+   },
+   {
+    "size": "26",
+    "chest": [
+     78,
+     84
+    ],
+    "waist": [
+     64,
+     68
+    ],
+    "hips": [
+     80,
+     86
+    ],
+    "inStock": true
+   },
+   {
+    "size": "28",
+    "chest": [
+     83,
+     89
+    ],
+    "waist": [
+     69,
+     73
+    ],
+    "hips": [
+     85,
+     91
+    ],
+    "inStock": true
+   },
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 692,
+  "onHand": 110
+ },
+ {
+  "id": "baggy-fit-jeans-f0838-209",
+  "name": "Baggy Fit Jeans",
+  "category": "Jeans",
+  "gender": "Women",
+  "priceUsd": 6990.0,
+  "colors": [
+   {
+    "name": "Ocean Blue",
+    "family": "cool",
+    "swatch": "#3f6f8f",
+    "available": true,
+    "sizesInStock": [
+     "24",
+     "26",
+     "28",
+     "30",
+     "32",
+     "34"
+    ]
+   },
+   {
+    "name": "Navy Blue",
+    "family": "dark",
+    "swatch": "#1f2a44",
+    "available": true,
+    "sizesInStock": [
+     "24",
+     "26",
+     "28",
+     "30",
+     "32",
+     "34"
+    ]
+   },
+   {
+    "name": "Denim Blue",
+    "family": "cool",
+    "swatch": "#4a6a92",
+    "available": true,
+    "sizesInStock": [
+     "24",
+     "26",
+     "28",
+     "30",
+     "32",
+     "34"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "24",
+    "chest": [
+     73,
+     79
+    ],
+    "waist": [
+     59,
+     63
+    ],
+    "hips": [
+     75,
+     81
+    ],
+    "inStock": true
+   },
+   {
+    "size": "26",
+    "chest": [
+     78,
+     84
+    ],
+    "waist": [
+     64,
+     68
+    ],
+    "hips": [
+     80,
+     86
+    ],
+    "inStock": true
+   },
+   {
+    "size": "28",
+    "chest": [
+     83,
+     89
+    ],
+    "waist": [
+     69,
+     73
+    ],
+    "hips": [
+     85,
+     91
+    ],
+    "inStock": true
+   },
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 907,
+  "onHand": 376
+ },
+ {
+  "id": "high-waisted-super-wide-leg-f0829-209",
+  "name": "High Waisted Super Wide Leg",
+  "category": "Jeans",
+  "gender": "Women",
+  "priceUsd": 6490.0,
+  "colors": [
+   {
+    "name": "Dark Blue",
+    "family": "dark",
+    "swatch": "#1f2c4f",
+    "available": true,
+    "sizesInStock": [
+     "24",
+     "26",
+     "28",
+     "30",
+     "32",
+     "34"
+    ]
+   },
+   {
+    "name": "Denim Blue",
+    "family": "cool",
+    "swatch": "#4a6a92",
+    "available": true,
+    "sizesInStock": [
+     "28",
+     "30",
+     "32"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "24",
+    "chest": [
+     73,
+     79
+    ],
+    "waist": [
+     59,
+     63
+    ],
+    "hips": [
+     75,
+     81
+    ],
+    "inStock": true
+   },
+   {
+    "size": "26",
+    "chest": [
+     78,
+     84
+    ],
+    "waist": [
+     64,
+     68
+    ],
+    "hips": [
+     80,
+     86
+    ],
+    "inStock": true
+   },
+   {
+    "size": "28",
+    "chest": [
+     83,
+     89
+    ],
+    "waist": [
+     69,
+     73
+    ],
+    "hips": [
+     85,
+     91
+    ],
+    "inStock": true
+   },
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 983,
+  "onHand": 492
+ },
+ {
+  "id": "super-wide-leg-trousers-f0778-208",
+  "name": "Super Wide Leg Trousers",
+  "category": "Trousers",
+  "gender": "Women",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S"
+    ]
+   },
+   {
+    "name": "Dark Grey Marl",
+    "family": "neutral",
+    "swatch": "#55585c",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1986,
+  "onHand": 311
+ },
+ {
+  "id": "wide-leg-trousers-f0774-208",
+  "name": "Wide Leg Trousers",
+  "category": "Trousers",
+  "gender": "Women",
+  "priceUsd": 4990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Medium Oatmeal",
+    "family": "bright",
+    "swatch": "#cbb89a",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1625,
+  "onHand": 700
+ },
+ {
+  "id": "activewear-flared-trousers-f0237-225",
+  "name": "Activewear Flared Trousers",
+  "category": "Activewear",
+  "gender": "Women",
+  "priceUsd": 4490.0,
+  "colors": [
+   {
+    "name": "Light Purple",
+    "family": "cool",
+    "swatch": "#9a6fb0",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Dark Grey",
+    "family": "neutral",
+    "swatch": "#55585c",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Coffee",
+    "family": "warm",
+    "swatch": "#5b3e2b",
+    "available": false,
+    "sizesInStock": []
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1492,
+  "onHand": 81
+ },
+ {
+  "id": "straight-fit-trousers-f0240-225",
+  "name": "Straight Fit Trousers",
+  "category": "Activewear",
+  "gender": "Women",
+  "priceUsd": 4990.0,
+  "colors": [
+   {
+    "name": "Navy Blue",
+    "family": "dark",
+    "swatch": "#1f2a44",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Bright Pink",
+    "family": "warm",
+    "swatch": "#d9608f",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Brown Grey",
+    "family": "neutral",
+    "swatch": "#8a7d70",
+    "available": false,
+    "sizesInStock": []
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 329,
+  "onHand": 543
+ },
+ {
+  "id": "activewear-scoop-neck-t-shirt-f0231-225",
+  "name": "Activewear Scoop Neck T-Shirt",
+  "category": "Activewear",
+  "gender": "Women",
+  "priceUsd": 2490.0,
+  "colors": [
+   {
+    "name": "Khaaki",
+    "family": "warm",
+    "swatch": "#b8a47a",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2282,
+  "onHand": 637
+ },
+ {
+  "id": "faux-fur-mules-f0394-212",
+  "name": "Faux Fur Mules",
+  "category": "Footwear",
+  "gender": "Women",
+  "priceUsd": 4990.0,
+  "colors": [
+   {
+    "name": "Beige",
+    "family": "bright",
+    "swatch": "#d8c7a8",
+    "available": true,
+    "sizesInStock": [
+     "36",
+     "37",
+     "38",
+     "39",
+     "40",
+     "41"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "36",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1214,
+  "onHand": 872
+ },
+ {
+  "id": "suede-low-top-sneakers-f0366-212",
+  "name": "Suede Low-Top Sneakers",
+  "category": "Footwear",
+  "gender": "Women",
+  "priceUsd": 8990.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "36",
+     "37",
+     "38",
+     "39",
+     "40",
+     "41"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "36",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1424,
+  "onHand": 576
+ },
+ {
+  "id": "suede-loafers-f0395-212",
+  "name": "Suede Loafers",
+  "category": "Footwear",
+  "gender": "Women",
+  "priceUsd": 6990.0,
+  "colors": [
+   {
+    "name": "Caramel",
+    "family": "warm",
+    "swatch": "#b07a45",
+    "available": true,
+    "sizesInStock": [
+     "36",
+     "37",
+     "38",
+     "39",
+     "40",
+     "41"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "36",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 2332,
+  "onHand": 589
+ },
+ {
+  "id": "v-neck-popover-shirt-f1135-203",
+  "name": "V-Neck Popover Shirt",
+  "category": "Shirts",
+  "gender": "Women",
+  "priceUsd": 5490.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 945,
+  "onHand": 234
+ },
+ {
+  "id": "ribbed-t-shirt-f1728-206",
+  "name": "Ribbed T-Shirt",
+  "category": "T-Shirts",
+  "gender": "Women",
+  "priceUsd": 2490.0,
+  "colors": [
+   {
+    "name": "Off White",
+    "family": "neutral",
+    "swatch": "#efece4",
+    "available": true,
+    "sizesInStock": [
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Ember Clay",
+    "family": "warm",
+    "swatch": "#9a3b2e",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 2439,
+  "onHand": 533
+ },
+ {
+  "id": "straight-fit-jeans-f0849-209",
+  "name": "Straight Fit Jeans",
+  "category": "Jeans",
+  "gender": "Women",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Anthracite Grey",
+    "family": "dark",
+    "swatch": "#3a3c40",
+    "available": true,
+    "sizesInStock": [
+     "24",
+     "26",
+     "28",
+     "30",
+     "32",
+     "34"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "24",
+    "chest": [
+     73,
+     79
+    ],
+    "waist": [
+     59,
+     63
+    ],
+    "hips": [
+     75,
+     81
+    ],
+    "inStock": true
+   },
+   {
+    "size": "26",
+    "chest": [
+     78,
+     84
+    ],
+    "waist": [
+     64,
+     68
+    ],
+    "hips": [
+     80,
+     86
+    ],
+    "inStock": true
+   },
+   {
+    "size": "28",
+    "chest": [
+     83,
+     89
+    ],
+    "waist": [
+     69,
+     73
+    ],
+    "hips": [
+     85,
+     91
+    ],
+    "inStock": true
+   },
+   {
+    "size": "30",
+    "chest": [
+     88,
+     94
+    ],
+    "waist": [
+     74,
+     78
+    ],
+    "hips": [
+     90,
+     96
+    ],
+    "inStock": true
+   },
+   {
+    "size": "32",
+    "chest": [
+     93,
+     99
+    ],
+    "waist": [
+     79,
+     83
+    ],
+    "hips": [
+     95,
+     101
+    ],
+    "inStock": true
+   },
+   {
+    "size": "34",
+    "chest": [
+     98,
+     104
+    ],
+    "waist": [
+     84,
+     88
+    ],
+    "hips": [
+     100,
+     106
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 663,
+  "onHand": 552
+ },
+ {
+  "id": "wide-leg-trousers-f0758-208",
+  "name": "Wide Leg Trousers",
+  "category": "Trousers",
+  "gender": "Women",
+  "priceUsd": 4990.0,
+  "colors": [
+   {
+    "name": "Antique White",
+    "family": "neutral",
+    "swatch": "#ece4d4",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Coffee",
+    "family": "warm",
+    "swatch": "#5b3e2b",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Medium Grey Marl",
+    "family": "neutral",
+    "swatch": "#9c9c9c",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 744,
+  "onHand": 898
+ },
+ {
+  "id": "wide-leg-trousers-f0765-208",
+  "name": "Wide Leg Trousers",
+  "category": "Trousers",
+  "gender": "Women",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Coffee",
+    "family": "warm",
+    "swatch": "#5b3e2b",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M"
+    ]
+   },
+   {
+    "name": "Dark Blue",
+    "family": "dark",
+    "swatch": "#1f2c4f",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 685,
+  "onHand": 387
+ },
+ {
+  "id": "wide-leg-trousers-f0238-225",
+  "name": "Wide Leg Trousers",
+  "category": "Activewear",
+  "gender": "Women",
+  "priceUsd": 5490.0,
+  "colors": [
+   {
+    "name": "Anthracite Grey",
+    "family": "dark",
+    "swatch": "#3a3c40",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1783,
+  "onHand": 64
+ },
+ {
+  "id": "gathered-loafers-f0396-212",
+  "name": "Gathered Loafers",
+  "category": "Footwear",
+  "gender": "Women",
+  "priceUsd": 6990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "36",
+     "37",
+     "38",
+     "39",
+     "40",
+     "41"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "36",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1466,
+  "onHand": 462
+ },
+ {
+  "id": "animal-print-knit-beanie-f0162-215",
+  "name": "Animal Print Knit Beanie",
+  "category": "Accessories",
+  "gender": "Women",
+  "priceUsd": 1890.0,
+  "colors": [
+   {
+    "name": "Multi Color",
+    "family": "warm",
+    "swatch": "#9a8c7a",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 850,
+  "onHand": 460
+ },
+ {
+  "id": "faux-leather-belt-f0206-214",
+  "name": "Faux Leather Belt",
+  "category": "Accessories",
+  "gender": "Women",
+  "priceUsd": 2990.0,
+  "colors": [
+   {
+    "name": "Red",
+    "family": "warm",
+    "swatch": "#b3262e",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 653,
+  "onHand": 367
+ },
+ {
+  "id": "pack-of-2-hair-bands-f0629-217",
+  "name": "Pack Of 2 Hair Bands",
+  "category": "Accessories",
+  "gender": "Women",
+  "priceUsd": 1090.0,
+  "colors": [
+   {
+    "name": "Multi Color",
+    "family": "warm",
+    "swatch": "#9a8c7a",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 2415,
+  "onHand": 211
+ },
+ {
+  "id": "color-block-beanie-f0164-215",
+  "name": "Color Block Beanie",
+  "category": "Accessories",
+  "gender": "Women",
+  "priceUsd": 1690.0,
+  "colors": [
+   {
+    "name": "Beige",
+    "family": "bright",
+    "swatch": "#d8c7a8",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1872,
+  "onHand": 705
+ },
+ {
+  "id": "cat-eye-sunglasses-f0137-220",
+  "name": "Cat Eye Sunglasses",
+  "category": "Accessories",
+  "gender": "Women",
+  "priceUsd": 1890.0,
+  "colors": [
+   {
+    "name": "Multi Color",
+    "family": "warm",
+    "swatch": "#9a8c7a",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1305,
+  "onHand": 657
+ },
+ {
+  "id": "pack-of-5-scrunchies-f0625-217",
+  "name": "Pack Of 5 Scrunchies",
+  "category": "Accessories",
+  "gender": "Women",
+  "priceUsd": 1490.0,
+  "colors": [
+   {
+    "name": "Multi Color",
+    "family": "warm",
+    "swatch": "#9a8c7a",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1200,
+  "onHand": 187
+ },
+ {
+  "id": "cat-eye-sunglasses-f0133-220",
+  "name": "Cat Eye Sunglasses",
+  "category": "Accessories",
+  "gender": "Women",
+  "priceUsd": 2690.0,
+  "colors": [
+   {
+    "name": "Gold",
+    "family": "warm",
+    "swatch": "#c9a648",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 1680,
+  "onHand": 104
+ },
+ {
+  "id": "animal-print-hair-clip-f0628-217",
+  "name": "Animal Print Hair Clip",
+  "category": "Accessories",
+  "gender": "Women",
+  "priceUsd": 1090.0,
+  "colors": [
+   {
+    "name": "Multi Color",
+    "family": "warm",
+    "swatch": "#9a8c7a",
+    "available": true,
+    "sizesInStock": [
+     "FREE"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "FREE",
+    "chest": [
+     0,
+     0
+    ],
+    "waist": [
+     0,
+     0
+    ],
+    "hips": [
+     0,
+     0
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": false,
+  "unitsSold": 567,
+  "onHand": 350
+ },
+ {
+  "id": "ribbed-midi-dress-f0368-204",
+  "name": "Ribbed Midi Dress",
+  "category": "Dresses",
+  "gender": "Women",
+  "priceUsd": 10490.0,
+  "colors": [
+   {
+    "name": "Coconut Milk",
+    "family": "neutral",
+    "swatch": "#efe8da",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Deep Maroon",
+    "family": "dark",
+    "swatch": "#5b1a22",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 652,
+  "onHand": 228
+ },
+ {
+  "id": "mock-neck-ribbed-dress-f0358-204",
+  "name": "Mock Neck Ribbed Dress",
+  "category": "Dresses",
+  "gender": "Women",
+  "priceUsd": 5990.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1788,
+  "onHand": 640
+ },
+ {
+  "id": "t-shirt-midi-dress-f0356-204",
+  "name": "T-Shirt Midi Dress",
+  "category": "Dresses",
+  "gender": "Women",
+  "priceUsd": 3990.0,
+  "colors": [
+   {
+    "name": "Grey",
+    "family": "neutral",
+    "swatch": "#8c8c8c",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Sand",
+    "family": "bright",
+    "swatch": "#d2bf9a",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1834,
+  "onHand": 842
+ },
+ {
+  "id": "ribbed-midi-dress-f0370-204",
+  "name": "Ribbed Midi Dress",
+  "category": "Dresses",
+  "gender": "Women",
+  "priceUsd": 10990.0,
+  "colors": [
+   {
+    "name": "Brown",
+    "family": "warm",
+    "swatch": "#5a3b28",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 460,
+  "onHand": 649
+ },
+ {
+  "id": "runner-shorts-with-piping-detail-f0092-210",
+  "name": "Runner Shorts With Piping Detail",
+  "category": "Shorts",
+  "gender": "Women",
+  "priceUsd": 3490.0,
+  "colors": [
+   {
+    "name": "Peanut",
+    "family": "warm",
+    "swatch": "#b39276",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Anthracite Grey",
+    "family": "dark",
+    "swatch": "#3a3c40",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1567,
+  "onHand": 709
+ },
+ {
+  "id": "loose-fit-shorts-f0091-210",
+  "name": "Loose Fit Shorts",
+  "category": "Shorts",
+  "gender": "Women",
+  "priceUsd": 3490.0,
+  "colors": [
+   {
+    "name": "Medium Grey Marl",
+    "family": "neutral",
+    "swatch": "#9c9c9c",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   },
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1632,
+  "onHand": 820
+ },
+ {
+  "id": "loose-fit-shorts-f0093-210",
+  "name": "Loose Fit Shorts",
+  "category": "Shorts",
+  "gender": "Women",
+  "priceUsd": 4990.0,
+  "colors": [
+   {
+    "name": "Denim Blue",
+    "family": "cool",
+    "swatch": "#4a6a92",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M",
+     "L"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": true
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 1360,
+  "onHand": 633
+ },
+ {
+  "id": "pleated-skirt-f0103-211",
+  "name": "Pleated Skirt",
+  "category": "Skirts",
+  "gender": "Women",
+  "priceUsd": 2490.0,
+  "colors": [
+   {
+    "name": "Black",
+    "family": "dark",
+    "swatch": "#161616",
+    "available": false,
+    "sizesInStock": []
+   },
+   {
+    "name": "Coconut Milk",
+    "family": "neutral",
+    "swatch": "#efe8da",
+    "available": true,
+    "sizesInStock": [
+     "XS"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": false
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": false
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 331,
+  "onHand": 236
+ },
+ {
+  "id": "a-line-skirt-f0082-211",
+  "name": "A-Line Skirt",
+  "category": "Skirts",
+  "gender": "Women",
+  "priceUsd": 2990.0,
+  "colors": [
+   {
+    "name": "Dark Blue",
+    "family": "dark",
+    "swatch": "#1f2c4f",
+    "available": true,
+    "sizesInStock": [
+     "XS"
+    ]
+   },
+   {
+    "name": "Coffee",
+    "family": "warm",
+    "swatch": "#5b3e2b",
+    "available": false,
+    "sizesInStock": []
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": false
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": false
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 691,
+  "onHand": 175
+ },
+ {
+  "id": "non-denim-shorts-f0085-210",
+  "name": "Non-Denim Shorts",
+  "category": "Shorts",
+  "gender": "Women",
+  "priceUsd": 1690.0,
+  "colors": [
+   {
+    "name": "Light Khaaki",
+    "family": "warm",
+    "swatch": "#b8a47a",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M"
+    ]
+   },
+   {
+    "name": "Baby Pink",
+    "family": "bright",
+    "swatch": "#e8a7b8",
+    "available": true,
+    "sizesInStock": [
+     "XS",
+     "S",
+     "M"
+    ]
+   }
+  ],
+  "sizeChart": [
+   {
+    "size": "XS",
+    "chest": [
+     86,
+     91
+    ],
+    "waist": [
+     71,
+     76
+    ],
+    "hips": [
+     88,
+     93
+    ],
+    "inStock": true
+   },
+   {
+    "size": "S",
+    "chest": [
+     91,
+     96
+    ],
+    "waist": [
+     76,
+     81
+    ],
+    "hips": [
+     93,
+     98
+    ],
+    "inStock": true
+   },
+   {
+    "size": "M",
+    "chest": [
+     96,
+     101
+    ],
+    "waist": [
+     81,
+     86
+    ],
+    "hips": [
+     98,
+     102
+    ],
+    "inStock": true
+   },
+   {
+    "size": "L",
+    "chest": [
+     101,
+     106
+    ],
+    "waist": [
+     87,
+     92
+    ],
+    "hips": [
+     102,
+     107
+    ],
+    "inStock": false
+   }
+  ],
+  "advisor": true,
+  "unitsSold": 282,
+  "onHand": 292
+ }
+]

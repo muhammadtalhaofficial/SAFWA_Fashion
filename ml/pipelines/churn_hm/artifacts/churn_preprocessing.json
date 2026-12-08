@@ -1,0 +1,230 @@
+{
+  "params": {
+    "numeric": {
+      "age": {
+        "median": 32.0,
+        "mean": 36.29157142857143,
+        "std": 14.167162750097674
+      },
+      "age_missing": {
+        "median": 0.0,
+        "mean": 0.011585714285714286,
+        "std": 0.10701161390337069
+      },
+      "club_active": {
+        "median": 1.0,
+        "mean": 0.9273571428571429,
+        "std": 0.2595493641852732
+      },
+      "active_flag": {
+        "median": 0.0,
+        "mean": 0.3362857142857143,
+        "std": 0.4724379669893829
+      },
+      "recency_days": {
+        "median": 141.0,
+        "mean": 215.22452857142858,
+        "std": 204.12355117443815
+      },
+      "tenure_days": {
+        "median": 535.0,
+        "mean": 466.3090857142857,
+        "std": 197.93699923465857
+      },
+      "visits": {
+        "median": 1.3862943611198906,
+        "mean": 1.5581737186031384,
+        "std": 0.862017203506084
+      },
+      "units": {
+        "median": 2.302585092994046,
+        "mean": 2.4271842739777214,
+        "std": 1.1706936095695344
+      },
+      "spend": {
+        "median": 0.21552258538284552,
+        "mean": 0.3711563569992042,
+        "std": 0.4096957175356594
+      },
+      "avg_units_per_visit": {
+        "median": 1.3498896792260908,
+        "mean": 1.3842811737183678,
+        "std": 0.4779798285470286
+      },
+      "avg_price": {
+        "median": 0.025640455927843652,
+        "mean": 0.02810964386867935,
+        "std": 0.013259984536620405
+      },
+      "online_share": {
+        "median": 0.9167,
+        "mean": 0.6624630214285714,
+        "std": 0.40597703032967214
+      },
+      "visits_last_8w": {
+        "median": 0.0,
+        "mean": 0.3165359421896949,
+        "std": 0.5065158521624169
+      },
+      "spend_last_8w": {
+        "median": 0.0,
+        "mean": 0.04585644593923917,
+        "std": 0.10335514076230247
+      },
+      "visits_per_month": {
+        "median": 0.23361485118150516,
+        "mean": 0.3095687285696426,
+        "std": 0.2594905090656422
+      },
+      "recent_visit_share": {
+        "median": 0.0,
+        "mean": 0.08078962480619858,
+        "std": 0.16339036887395408
+      },
+      "one_timer": {
+        "median": 0.0,
+        "mean": 0.3318285714285714,
+        "std": 0.47086980218765884
+      },
+      "days_since_per_gap": {
+        "median": 0.7404830690351731,
+        "mean": 0.9724157060832411,
+        "std": 0.9067802488665442
+      }
+    },
+    "categorical": {
+      "club_member_status": [
+        "ACTIVE",
+        "PRE-CREATE",
+        "UNKNOWN",
+        "LEFT CLUB",
+        "__other__"
+      ],
+      "fashion_news_frequency": [
+        "NONE",
+        "Regularly",
+        "Monthly",
+        "__other__"
+      ]
+    },
+    "numeric_order": [
+      "age",
+      "age_missing",
+      "club_active",
+      "active_flag",
+      "recency_days",
+      "tenure_days",
+      "visits",
+      "units",
+      "spend",
+      "avg_units_per_visit",
+      "avg_price",
+      "online_share",
+      "visits_last_8w",
+      "spend_last_8w",
+      "visits_per_month",
+      "recent_visit_share",
+      "one_timer",
+      "days_since_per_gap"
+    ],
+    "categorical_order": [
+      "club_member_status",
+      "fashion_news_frequency"
+    ],
+    "feature_order": [
+      "age",
+      "age_missing",
+      "club_active",
+      "active_flag",
+      "recency_days",
+      "tenure_days",
+      "visits",
+      "units",
+      "spend",
+      "avg_units_per_visit",
+      "avg_price",
+      "online_share",
+      "visits_last_8w",
+      "spend_last_8w",
+      "visits_per_month",
+      "recent_visit_share",
+      "one_timer",
+      "days_since_per_gap",
+      "club_member_status=ACTIVE",
+      "club_member_status=PRE-CREATE",
+      "club_member_status=UNKNOWN",
+      "club_member_status=LEFT CLUB",
+      "club_member_status=__other__",
+      "fashion_news_frequency=NONE",
+      "fashion_news_frequency=Regularly",
+      "fashion_news_frequency=Monthly",
+      "fashion_news_frequency=__other__"
+    ],
+    "n_features": 27
+  },
+  "skewed": [
+    "visits",
+    "units",
+    "spend",
+    "avg_units_per_visit",
+    "avg_price",
+    "visits_last_8w",
+    "spend_last_8w",
+    "visits_per_month",
+    "recent_visit_share",
+    "spend_per_visit",
+    "days_since_per_gap"
+  ],
+  "raw_medians": {
+    "age": 32.0,
+    "age_missing": 0.0,
+    "club_active": 1.0,
+    "fashion_news": 0.0,
+    "active_flag": 0.0,
+    "recency_days": 141.0,
+    "tenure_days": 535.0,
+    "visits": 3.0,
+    "units": 9.0,
+    "spend": 0.24051,
+    "avg_units_per_visit": 2.857,
+    "avg_price": 0.025972,
+    "online_share": 0.9167,
+    "visits_last_8w": 0.0,
+    "spend_last_8w": 0.0
+  },
+  "cutoff": "2020-07-25",
+  "labels": [
+    "churned",
+    "bought again"
+  ],
+  "engineered": {
+    "visits_per_month": "visits / months of tenure (how often they shop)",
+    "recent_visit_share": "visits_last_8w / visits (is activity rising or fading)",
+    "spend_per_visit": "spend / visits",
+    "one_timer": "1 if the customer bought on a single day only",
+    "days_since_per_gap": "recency_days / average gap between visits (late compared with their own rhythm?)"
+  },
+  "dropped": [
+    "fashion_news",
+    "spend_per_visit"
+  ],
+  "inputs": [
+    "age",
+    "age_missing",
+    "club_active",
+    "fashion_news",
+    "active_flag",
+    "recency_days",
+    "tenure_days",
+    "visits",
+    "units",
+    "spend",
+    "avg_units_per_visit",
+    "avg_price",
+    "online_share",
+    "visits_last_8w",
+    "spend_last_8w",
+    "club_member_status",
+    "fashion_news_frequency"
+  ]
+}

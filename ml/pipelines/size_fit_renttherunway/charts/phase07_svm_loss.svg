@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="320" viewBox="0 0 620 320" font-family="Helvetica, Arial, sans-serif">
+<rect width="620" height="320" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">SVM: hinge loss per epoch</text>
+<line x1="60" x2="480" y1="276.0" y2="276.0" stroke="#e5e5e5"/>
+<text x="54" y="280.0" text-anchor="end" font-size="10" fill="#737373">2.01</text>
+<line x1="60" x2="480" y1="217.0" y2="217.0" stroke="#e5e5e5"/>
+<text x="54" y="221.0" text-anchor="end" font-size="10" fill="#737373">2.02</text>
+<line x1="60" x2="480" y1="158.0" y2="158.0" stroke="#e5e5e5"/>
+<text x="54" y="162.0" text-anchor="end" font-size="10" fill="#737373">2.03</text>
+<line x1="60" x2="480" y1="99.0" y2="99.0" stroke="#e5e5e5"/>
+<text x="54" y="103.0" text-anchor="end" font-size="10" fill="#737373">2.04</text>
+<line x1="60" x2="480" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="54" y="44.0" text-anchor="end" font-size="10" fill="#737373">2.04</text>
+<polyline fill="none" stroke="#1a1714" stroke-width="2" points="60.0,140.4 67.1,171.5 74.2,201.9 81.4,222.7 88.5,190.9 95.6,158.3 102.7,145.2 109.8,224.8 116.9,60.1 124.1,126.5 131.2,79.4 138.3,98.8 145.4,132.7 152.5,161.1 159.7,210.3 166.8,208.2 173.9,204.0 181.0,136.9 188.1,117.5 195.3,175.0 202.4,224.8 209.5,215.8 216.6,62.1 223.7,183.3 230.8,116.8 238.0,195.7 245.1,162.5 252.2,82.9 259.3,121.0 266.4,115.4 273.6,176.3 280.7,171.5 287.8,40.0 294.9,130.0 302.0,124.4 309.2,222.7 316.3,149.3 323.4,157.7 330.5,160.4 337.6,210.3 344.7,109.2 351.9,189.5 359.0,191.6 366.1,211.6 373.2,188.8 380.3,264.2 387.5,174.3 394.6,168.7 401.7,130.7 408.8,217.9 415.9,131.4 423.1,177.7 430.2,276.0 437.3,145.2 444.4,199.2 451.5,261.5 458.6,250.4 465.8,260.8 472.9,186.0 480.0,191.6"/>
+<rect x="492" y="40" width="10" height="10" fill="#1a1714"/>
+<text x="506" y="49" font-size="10" fill="#1a1714">SVM hinge loss</text>
+<text x="60.0" y="292" text-anchor="middle" font-size="10" fill="#737373">1</text>
+<text x="145.4" y="292" text-anchor="middle" font-size="10" fill="#737373">13</text>
+<text x="230.8" y="292" text-anchor="middle" font-size="10" fill="#737373">25</text>
+<text x="309.2" y="292" text-anchor="middle" font-size="10" fill="#737373">36</text>
+<text x="394.6" y="292" text-anchor="middle" font-size="10" fill="#737373">48</text>
+<text x="480.0" y="292" text-anchor="middle" font-size="10" fill="#737373">60</text>
+<text x="270.0" y="312" text-anchor="middle" font-size="11" fill="#737373">epoch</text>
+<text transform="translate(14,158.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#737373">weighted hinge loss</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="270" viewBox="0 0 300 270" font-family="Helvetica, Arial, sans-serif">
+<rect width="300" height="270" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Test confusion matrix, Linear Regression</text>
+<text x="190.0" y="50" text-anchor="middle" font-size="11" fill="#737373">predicted</text>
+<text transform="translate(20,140.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#737373">actual</text>
+<text x="102" y="104.0" text-anchor="end" font-size="11" fill="#1a1714">not back</text>
+<text x="150.0" y="236" text-anchor="middle" font-size="11" fill="#1a1714">not back</text>
+<rect x="110" y="60" width="78" height="78" fill="rgb(91,89,87)"/>
+<text x="150.0" y="100.0" text-anchor="middle" font-size="12" fill="#ffffff">318</text>
+<text x="150.0" y="115.0" text-anchor="middle" font-size="9" fill="#ffffff">71%</text>
+<rect x="190" y="60" width="78" height="78" fill="rgb(189,188,187)"/>
+<text x="230.0" y="100.0" text-anchor="middle" font-size="12" fill="#1a1714">127</text>
+<text x="230.0" y="115.0" text-anchor="middle" font-size="9" fill="#1a1714">29%</text>
+<text x="102" y="184.0" text-anchor="end" font-size="11" fill="#1a1714">came back</text>
+<text x="230.0" y="236" text-anchor="middle" font-size="11" fill="#1a1714">came back</text>
+<rect x="110" y="140" width="78" height="78" fill="rgb(202,201,201)"/>
+<text x="150.0" y="180.0" text-anchor="middle" font-size="12" fill="#1a1714">79</text>
+<text x="150.0" y="195.0" text-anchor="middle" font-size="9" fill="#1a1714">23%</text>
+<rect x="190" y="140" width="78" height="78" fill="rgb(78,76,73)"/>
+<text x="230.0" y="180.0" text-anchor="middle" font-size="12" fill="#ffffff">265</text>
+<text x="230.0" y="195.0" text-anchor="middle" font-size="9" fill="#ffffff">77%</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="300" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Distribution of size rented</text>
+<rect x="56.0" y="185.2" width="15.3" height="70.8" fill="#1a1714"/>
+<rect x="72.3" y="248.8" width="15.3" height="7.2" fill="#1a1714"/>
+<rect x="88.5" y="109.1" width="15.3" height="146.9" fill="#1a1714"/>
+<rect x="104.8" y="247.3" width="15.3" height="8.7" fill="#1a1714"/>
+<rect x="121.1" y="252.7" width="15.3" height="3.3" fill="#1a1714"/>
+<rect x="137.3" y="40.0" width="15.3" height="216.0" fill="#1a1714"/>
+<rect x="153.6" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="169.9" y="131.0" width="15.3" height="125.0" fill="#1a1714"/>
+<rect x="186.1" y="243.2" width="15.3" height="12.8" fill="#1a1714"/>
+<rect x="202.4" y="195.0" width="15.3" height="61.0" fill="#1a1714"/>
+<rect x="218.7" y="168.2" width="15.3" height="87.8" fill="#1a1714"/>
+<rect x="234.9" y="245.4" width="15.3" height="10.6" fill="#1a1714"/>
+<rect x="251.2" y="255.5" width="15.3" height="0.5" fill="#1a1714"/>
+<rect x="267.5" y="155.8" width="15.3" height="100.2" fill="#1a1714"/>
+<rect x="283.7" y="255.9" width="15.3" height="0.1" fill="#1a1714"/>
+<rect x="300.0" y="209.5" width="15.3" height="46.5" fill="#1a1714"/>
+<rect x="316.3" y="245.4" width="15.3" height="10.6" fill="#1a1714"/>
+<rect x="332.5" y="255.8" width="15.3" height="0.2" fill="#1a1714"/>
+<rect x="348.8" y="236.1" width="15.3" height="19.9" fill="#1a1714"/>
+<rect x="365.1" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="381.3" y="249.9" width="15.3" height="6.1" fill="#1a1714"/>
+<rect x="397.6" y="255.8" width="15.3" height="0.2" fill="#1a1714"/>
+<rect x="413.9" y="251.2" width="15.3" height="4.8" fill="#1a1714"/>
+<rect x="430.1" y="255.0" width="15.3" height="1.0" fill="#1a1714"/>
+<rect x="446.4" y="255.9" width="15.3" height="0.1" fill="#1a1714"/>
+<rect x="462.7" y="250.0" width="15.3" height="6.0" fill="#1a1714"/>
+<rect x="478.9" y="255.6" width="15.3" height="0.4" fill="#1a1714"/>
+<rect x="495.2" y="255.5" width="15.3" height="0.5" fill="#1a1714"/>
+<rect x="511.5" y="255.9" width="15.3" height="0.1" fill="#1a1714"/>
+<rect x="527.7" y="251.1" width="15.3" height="4.9" fill="#1a1714"/>
+<line x1="56" x2="544" y1="256.0" y2="256.0" stroke="#e5e5e5"/>
+<text x="50" y="260.0" text-anchor="end" font-size="10" fill="#737373">0</text>
+<line x1="56" x2="544" y1="202.0" y2="202.0" stroke="#e5e5e5"/>
+<text x="50" y="206.0" text-anchor="end" font-size="10" fill="#737373">10.9k</text>
+<line x1="56" x2="544" y1="148.0" y2="148.0" stroke="#e5e5e5"/>
+<text x="50" y="152.0" text-anchor="end" font-size="10" fill="#737373">21.7k</text>
+<line x1="56" x2="544" y1="94.0" y2="94.0" stroke="#e5e5e5"/>
+<text x="50" y="98.0" text-anchor="end" font-size="10" fill="#737373">32.6k</text>
+<line x1="56" x2="544" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="50" y="44.0" text-anchor="end" font-size="10" fill="#737373">43.5k</text>
+<text x="56.0" y="272" text-anchor="middle" font-size="10" fill="#737373">0</text>
+<text x="153.6" y="272" text-anchor="middle" font-size="10" fill="#737373">9.20</text>
+<text x="251.2" y="272" text-anchor="middle" font-size="10" fill="#737373">18</text>
+<text x="348.8" y="272" text-anchor="middle" font-size="10" fill="#737373">28</text>
+<text x="446.4" y="272" text-anchor="middle" font-size="10" fill="#737373">37</text>
+<text x="544.0" y="272" text-anchor="middle" font-size="10" fill="#737373">46</text>
+<text x="300.0" y="292" text-anchor="middle" font-size="11" fill="#737373">size rented</text>
+<text x="544" y="24" text-anchor="end" font-size="9" fill="#737373">top 0.5% of values not drawn</text>
+</svg>

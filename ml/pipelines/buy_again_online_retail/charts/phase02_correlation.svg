@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="478" height="468" viewBox="0 0 478 468" font-family="Helvetica, Arial, sans-serif">
+<rect width="478" height="468" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Pearson correlation between line-level columns</text>
+<text x="144" y="66.0" text-anchor="end" font-size="10" fill="#1a1714">quantity</text>
+<text transform="translate(176.0,354) rotate(60)" font-size="10" fill="#1a1714">quantity</text>
+<rect x="150" y="40" width="43" height="43" fill="rgb(26, 23, 20)"/>
+<text x="172.0" y="65.0" text-anchor="middle" font-size="8" fill="#ffffff">1.00</text>
+<rect x="194" y="40" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="216.0" y="65.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.00</text>
+<rect x="238" y="40" width="43" height="43" fill="rgb(80, 78, 75)"/>
+<text x="260.0" y="65.0" text-anchor="middle" font-size="8" fill="#ffffff">0.76</text>
+<rect x="282" y="40" width="43" height="43" fill="rgb(254, 252, 252)"/>
+<text x="304.0" y="65.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.01</text>
+<rect x="326" y="40" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="348.0" y="65.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.00</text>
+<rect x="370" y="40" width="43" height="43" fill="rgb(253, 248, 248)"/>
+<text x="392.0" y="65.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.03</text>
+<rect x="414" y="40" width="43" height="43" fill="rgb(253, 249, 249)"/>
+<text x="436.0" y="65.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.03</text>
+<text x="144" y="110.0" text-anchor="end" font-size="10" fill="#1a1714">price</text>
+<text transform="translate(220.0,354) rotate(60)" font-size="10" fill="#1a1714">price</text>
+<rect x="150" y="84" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="172.0" y="109.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.00</text>
+<rect x="194" y="84" width="43" height="43" fill="rgb(26, 23, 20)"/>
+<text x="216.0" y="109.0" text-anchor="middle" font-size="8" fill="#ffffff">1.00</text>
+<rect x="238" y="84" width="43" height="43" fill="rgb(241, 240, 240)"/>
+<text x="260.0" y="109.0" text-anchor="middle" font-size="8" fill="#1a1714">0.06</text>
+<rect x="282" y="84" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="304.0" y="109.0" text-anchor="middle" font-size="8" fill="#1a1714">0.00</text>
+<rect x="326" y="84" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="348.0" y="109.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.00</text>
+<rect x="370" y="84" width="43" height="43" fill="rgb(244, 244, 244)"/>
+<text x="392.0" y="109.0" text-anchor="middle" font-size="8" fill="#1a1714">0.04</text>
+<rect x="414" y="84" width="43" height="43" fill="rgb(251, 251, 251)"/>
+<text x="436.0" y="109.0" text-anchor="middle" font-size="8" fill="#1a1714">0.01</text>
+<text x="144" y="154.0" text-anchor="end" font-size="10" fill="#1a1714">line_value</text>
+<text transform="translate(264.0,354) rotate(60)" font-size="10" fill="#1a1714">line_value</text>
+<rect x="150" y="128" width="43" height="43" fill="rgb(80, 78, 75)"/>
+<text x="172.0" y="153.0" text-anchor="middle" font-size="8" fill="#ffffff">0.76</text>
+<rect x="194" y="128" width="43" height="43" fill="rgb(241, 240, 240)"/>
+<text x="216.0" y="153.0" text-anchor="middle" font-size="8" fill="#1a1714">0.06</text>
+<rect x="238" y="128" width="43" height="43" fill="rgb(26, 23, 20)"/>
+<text x="260.0" y="153.0" text-anchor="middle" font-size="8" fill="#ffffff">1.00</text>
+<rect x="282" y="128" width="43" height="43" fill="rgb(254, 252, 252)"/>
+<text x="304.0" y="153.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.01</text>
+<rect x="326" y="128" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="348.0" y="153.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.00</text>
+<rect x="370" y="128" width="43" height="43" fill="rgb(251, 244, 244)"/>
+<text x="392.0" y="153.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.04</text>
+<rect x="414" y="128" width="43" height="43" fill="rgb(254, 251, 251)"/>
+<text x="436.0" y="153.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.01</text>
+<text x="144" y="198.0" text-anchor="end" font-size="10" fill="#1a1714">hour</text>
+<text transform="translate(308.0,354) rotate(60)" font-size="10" fill="#1a1714">hour</text>
+<rect x="150" y="172" width="43" height="43" fill="rgb(254, 252, 252)"/>
+<text x="172.0" y="197.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.01</text>
+<rect x="194" y="172" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="216.0" y="197.0" text-anchor="middle" font-size="8" fill="#1a1714">0.00</text>
+<rect x="238" y="172" width="43" height="43" fill="rgb(254, 252, 252)"/>
+<text x="260.0" y="197.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.01</text>
+<rect x="282" y="172" width="43" height="43" fill="rgb(26, 23, 20)"/>
+<text x="304.0" y="197.0" text-anchor="middle" font-size="8" fill="#ffffff">1.00</text>
+<rect x="326" y="172" width="43" height="43" fill="rgb(251, 251, 251)"/>
+<text x="348.0" y="197.0" text-anchor="middle" font-size="8" fill="#1a1714">0.02</text>
+<rect x="370" y="172" width="43" height="43" fill="rgb(252, 252, 252)"/>
+<text x="392.0" y="197.0" text-anchor="middle" font-size="8" fill="#1a1714">0.01</text>
+<rect x="414" y="172" width="43" height="43" fill="rgb(216, 215, 215)"/>
+<text x="436.0" y="197.0" text-anchor="middle" font-size="8" fill="#1a1714">0.17</text>
+<text x="144" y="242.0" text-anchor="end" font-size="10" fill="#1a1714">day_number</text>
+<text transform="translate(352.0,354) rotate(60)" font-size="10" fill="#1a1714">day_number</text>
+<rect x="150" y="216" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="172.0" y="241.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.00</text>
+<rect x="194" y="216" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="216.0" y="241.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.00</text>
+<rect x="238" y="216" width="43" height="43" fill="rgb(254, 254, 254)"/>
+<text x="260.0" y="241.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.00</text>
+<rect x="282" y="216" width="43" height="43" fill="rgb(251, 251, 251)"/>
+<text x="304.0" y="241.0" text-anchor="middle" font-size="8" fill="#1a1714">0.02</text>
+<rect x="326" y="216" width="43" height="43" fill="rgb(26, 23, 20)"/>
+<text x="348.0" y="241.0" text-anchor="middle" font-size="8" fill="#ffffff">1.00</text>
+<rect x="370" y="216" width="43" height="43" fill="rgb(254, 251, 251)"/>
+<text x="392.0" y="241.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.01</text>
+<rect x="414" y="216" width="43" height="43" fill="rgb(253, 253, 253)"/>
+<text x="436.0" y="241.0" text-anchor="middle" font-size="8" fill="#1a1714">0.01</text>
+<text x="144" y="286.0" text-anchor="end" font-size="10" fill="#1a1714">is_cancellation</text>
+<text transform="translate(396.0,354) rotate(60)" font-size="10" fill="#1a1714">is_cancellation</text>
+<rect x="150" y="260" width="43" height="43" fill="rgb(253, 248, 248)"/>
+<text x="172.0" y="285.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.03</text>
+<rect x="194" y="260" width="43" height="43" fill="rgb(244, 244, 244)"/>
+<text x="216.0" y="285.0" text-anchor="middle" font-size="8" fill="#1a1714">0.04</text>
+<rect x="238" y="260" width="43" height="43" fill="rgb(251, 244, 244)"/>
+<text x="260.0" y="285.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.04</text>
+<rect x="282" y="260" width="43" height="43" fill="rgb(252, 252, 252)"/>
+<text x="304.0" y="285.0" text-anchor="middle" font-size="8" fill="#1a1714">0.01</text>
+<rect x="326" y="260" width="43" height="43" fill="rgb(254, 251, 251)"/>
+<text x="348.0" y="285.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.01</text>
+<rect x="370" y="260" width="43" height="43" fill="rgb(26, 23, 20)"/>
+<text x="392.0" y="285.0" text-anchor="middle" font-size="8" fill="#ffffff">1.00</text>
+<rect x="414" y="260" width="43" height="43" fill="rgb(250, 241, 241)"/>
+<text x="436.0" y="285.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.06</text>
+<text x="144" y="330.0" text-anchor="end" font-size="10" fill="#1a1714">is_guest</text>
+<text transform="translate(440.0,354) rotate(60)" font-size="10" fill="#1a1714">is_guest</text>
+<rect x="150" y="304" width="43" height="43" fill="rgb(253, 249, 249)"/>
+<text x="172.0" y="329.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.03</text>
+<rect x="194" y="304" width="43" height="43" fill="rgb(251, 251, 251)"/>
+<text x="216.0" y="329.0" text-anchor="middle" font-size="8" fill="#1a1714">0.01</text>
+<rect x="238" y="304" width="43" height="43" fill="rgb(254, 251, 251)"/>
+<text x="260.0" y="329.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.01</text>
+<rect x="282" y="304" width="43" height="43" fill="rgb(216, 215, 215)"/>
+<text x="304.0" y="329.0" text-anchor="middle" font-size="8" fill="#1a1714">0.17</text>
+<rect x="326" y="304" width="43" height="43" fill="rgb(253, 253, 253)"/>
+<text x="348.0" y="329.0" text-anchor="middle" font-size="8" fill="#1a1714">0.01</text>
+<rect x="370" y="304" width="43" height="43" fill="rgb(250, 241, 241)"/>
+<text x="392.0" y="329.0" text-anchor="middle" font-size="8" fill="#1a1714">-0.06</text>
+<rect x="414" y="304" width="43" height="43" fill="rgb(26, 23, 20)"/>
+<text x="436.0" y="329.0" text-anchor="middle" font-size="8" fill="#ffffff">1.00</text>
+</svg>

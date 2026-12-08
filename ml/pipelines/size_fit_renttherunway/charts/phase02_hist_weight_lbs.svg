@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="300" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Distribution of weight (lb)</text>
+<rect x="56.0" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="72.3" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="88.5" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="104.8" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="121.1" y="256.0" width="15.3" height="0.0" fill="#1a1714"/>
+<rect x="137.3" y="255.9" width="15.3" height="0.1" fill="#1a1714"/>
+<rect x="153.6" y="255.4" width="15.3" height="0.6" fill="#1a1714"/>
+<rect x="169.9" y="251.9" width="15.3" height="4.1" fill="#1a1714"/>
+<rect x="186.1" y="239.0" width="15.3" height="17.0" fill="#1a1714"/>
+<rect x="202.4" y="214.8" width="15.3" height="41.2" fill="#1a1714"/>
+<rect x="218.7" y="118.7" width="15.3" height="137.3" fill="#1a1714"/>
+<rect x="234.9" y="110.1" width="15.3" height="145.9" fill="#1a1714"/>
+<rect x="251.2" y="80.3" width="15.3" height="175.7" fill="#1a1714"/>
+<rect x="267.5" y="67.1" width="15.3" height="188.9" fill="#1a1714"/>
+<rect x="283.7" y="86.0" width="15.3" height="170.0" fill="#1a1714"/>
+<rect x="300.0" y="40.0" width="15.3" height="216.0" fill="#1a1714"/>
+<rect x="316.3" y="154.9" width="15.3" height="101.1" fill="#1a1714"/>
+<rect x="332.5" y="195.6" width="15.3" height="60.4" fill="#1a1714"/>
+<rect x="348.8" y="194.0" width="15.3" height="62.0" fill="#1a1714"/>
+<rect x="365.1" y="215.5" width="15.3" height="40.5" fill="#1a1714"/>
+<rect x="381.3" y="209.6" width="15.3" height="46.4" fill="#1a1714"/>
+<rect x="397.6" y="235.2" width="15.3" height="20.8" fill="#1a1714"/>
+<rect x="413.9" y="244.6" width="15.3" height="11.4" fill="#1a1714"/>
+<rect x="430.1" y="245.2" width="15.3" height="10.8" fill="#1a1714"/>
+<rect x="446.4" y="250.9" width="15.3" height="5.1" fill="#1a1714"/>
+<rect x="462.7" y="246.5" width="15.3" height="9.5" fill="#1a1714"/>
+<rect x="478.9" y="252.0" width="15.3" height="4.0" fill="#1a1714"/>
+<rect x="495.2" y="253.4" width="15.3" height="2.6" fill="#1a1714"/>
+<rect x="511.5" y="252.4" width="15.3" height="3.6" fill="#1a1714"/>
+<rect x="527.7" y="253.1" width="15.3" height="2.9" fill="#1a1714"/>
+<line x1="56" x2="544" y1="256.0" y2="256.0" stroke="#e5e5e5"/>
+<text x="50" y="260.0" text-anchor="end" font-size="10" fill="#737373">0</text>
+<line x1="56" x2="544" y1="202.0" y2="202.0" stroke="#e5e5e5"/>
+<text x="50" y="206.0" text-anchor="end" font-size="10" fill="#737373">5.9k</text>
+<line x1="56" x2="544" y1="148.0" y2="148.0" stroke="#e5e5e5"/>
+<text x="50" y="152.0" text-anchor="end" font-size="10" fill="#737373">11.8k</text>
+<line x1="56" x2="544" y1="94.0" y2="94.0" stroke="#e5e5e5"/>
+<text x="50" y="98.0" text-anchor="end" font-size="10" fill="#737373">17.7k</text>
+<line x1="56" x2="544" y1="40.0" y2="40.0" stroke="#e5e5e5"/>
+<text x="50" y="44.0" text-anchor="end" font-size="10" fill="#737373">23.7k</text>
+<text x="56.0" y="272" text-anchor="middle" font-size="10" fill="#737373">50</text>
+<text x="153.6" y="272" text-anchor="middle" font-size="10" fill="#737373">86</text>
+<text x="251.2" y="272" text-anchor="middle" font-size="10" fill="#737373">122</text>
+<text x="348.8" y="272" text-anchor="middle" font-size="10" fill="#737373">158</text>
+<text x="446.4" y="272" text-anchor="middle" font-size="10" fill="#737373">194</text>
+<text x="544.0" y="272" text-anchor="middle" font-size="10" fill="#737373">230</text>
+<text x="300.0" y="292" text-anchor="middle" font-size="11" fill="#737373">weight (lb)</text>
+<text x="544" y="24" text-anchor="end" font-size="9" fill="#737373">top 0.5% of values not drawn</text>
+</svg>

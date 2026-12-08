@@ -1,0 +1,403 @@
+{
+  "task": "will the customer buy again in the 30 days after the cutoff (churn = no)",
+  "dataset": "H&M Personalized Fashion Recommendations (Kaggle), cleaned by ml/data_cleaning",
+  "pipeline": "ml/pipelines/churn_hm (phases 1-11, one file per phase)",
+  "cutoff": "2020-07-25",
+  "horizon_days": 30,
+  "customers_full": 1316038,
+  "customers_sample": 100000,
+  "test_customers": 15000,
+  "bought_again_share": 0.1707,
+  "model": "Random Forest",
+  "threshold": 0.65,
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 10,
+    "min_leaf": 50,
+    "max_features": 9
+  },
+  "metrics_test": {
+    "accuracy": 0.8128,
+    "precision": 0.4619,
+    "recall": 0.5841,
+    "f1": 0.5159,
+    "roc_auc": 0.8281,
+    "average_precision": 0.5161
+  },
+  "metrics_later_month": {
+    "accuracy": 0.8133,
+    "precision": 0.4373,
+    "recall": 0.5733,
+    "f1": 0.4961,
+    "roc_auc": 0.8198,
+    "average_precision": 0.4882,
+    "cutoff": "2020-08-24",
+    "customers": 30000,
+    "bought_again_share": 0.1604
+  },
+  "best_baseline": "RFM score (baseline)",
+  "metrics_baseline": {
+    "accuracy": 0.757,
+    "precision": 0.3851,
+    "recall": 0.7095,
+    "f1": 0.4992,
+    "roc_auc": 0.8111,
+    "average_precision": 0.4394
+  },
+  "comparison_test": {
+    "linear_regression": {
+      "accuracy": 0.8046,
+      "precision": 0.4476,
+      "recall": 0.6173,
+      "f1": 0.519,
+      "roc_auc": 0.8299,
+      "average_precision": 0.5232
+    },
+    "logistic_regression": {
+      "accuracy": 0.8168,
+      "precision": 0.4696,
+      "recall": 0.5642,
+      "f1": 0.5126,
+      "roc_auc": 0.8265,
+      "average_precision": 0.5118
+    },
+    "gradient_descent": {
+      "accuracy": 0.8122,
+      "precision": 0.4602,
+      "recall": 0.5779,
+      "f1": 0.5124,
+      "roc_auc": 0.8302,
+      "average_precision": 0.5231
+    },
+    "svm": {
+      "accuracy": 0.8153,
+      "precision": 0.4664,
+      "recall": 0.567,
+      "f1": 0.5118,
+      "roc_auc": 0.827,
+      "average_precision": 0.5099
+    },
+    "knn": {
+      "accuracy": 0.7938,
+      "precision": 0.4211,
+      "recall": 0.5545,
+      "f1": 0.4787,
+      "roc_auc": 0.8015,
+      "average_precision": 0.4782
+    },
+    "decision_tree": {
+      "accuracy": 0.7888,
+      "precision": 0.4231,
+      "recall": 0.6521,
+      "f1": 0.5132,
+      "roc_auc": 0.8227,
+      "average_precision": 0.4774
+    },
+    "random_forest": {
+      "accuracy": 0.8128,
+      "precision": 0.4619,
+      "recall": 0.5841,
+      "f1": 0.5159,
+      "roc_auc": 0.8281,
+      "average_precision": 0.5161
+    },
+    "gradient_boosting": {
+      "accuracy": 0.8103,
+      "precision": 0.4574,
+      "recall": 0.5982,
+      "f1": 0.5184,
+      "roc_auc": 0.8307,
+      "average_precision": 0.5201
+    },
+    "rule_bought_in_the_last_8_weeks": {
+      "accuracy": 0.7319,
+      "precision": 0.3494,
+      "recall": 0.6615,
+      "f1": 0.4573,
+      "roc_auc": 0.704,
+      "average_precision": 0.302
+    },
+    "rfm_score": {
+      "accuracy": 0.757,
+      "precision": 0.3851,
+      "recall": 0.7095,
+      "f1": 0.4992,
+      "roc_auc": 0.8111,
+      "average_precision": 0.4394
+    }
+  },
+  "feature_importance": {
+    "visits": 0.0258,
+    "recency_days": 0.0149,
+    "visits_per_month": 0.0134,
+    "online_share": 0.0026,
+    "one_timer": 0.002,
+    "age": 0.0015,
+    "visits_last_8w": 0.001,
+    "days_since_per_gap": 0.0006,
+    "fashion_news_frequency": 0.0006,
+    "club_member_status": 0.0005,
+    "active_flag": 0.0003,
+    "units": 0.0003,
+    "spend_last_8w": 0.0002,
+    "club_active": 0.0001,
+    "recent_visit_share": 0.0001,
+    "age_missing": 0.0,
+    "tenure_days": -0.0,
+    "avg_units_per_visit": -0.0,
+    "spend": -0.0001,
+    "avg_price": -0.0002
+  },
+  "calibration": {
+    "method": "Platt scaling on validation",
+    "a": 0.9955,
+    "b": -1.5049,
+    "brier_test_raw": 0.1648,
+    "brier_test_calibrated": 0.1089
+  },
+  "today": {
+    "cutoff": "2020-09-23",
+    "customers": 1361792,
+    "risk_bands": [
+      {
+        "band": "low",
+        "risk_from": 0,
+        "risk_to": 0.5,
+        "customers": 90488,
+        "pct": 6.6,
+        "pct_spend": 32.5
+      },
+      {
+        "band": "medium",
+        "risk_from": 0.5,
+        "risk_to": 0.8,
+        "customers": 324973,
+        "pct": 23.9,
+        "pct_spend": 40.8
+      },
+      {
+        "band": "high",
+        "risk_from": 0.8,
+        "risk_to": 0.95,
+        "customers": 470032,
+        "pct": 34.5,
+        "pct_spend": 20.3
+      },
+      {
+        "band": "very high",
+        "risk_from": 0.95,
+        "risk_to": 1.0,
+        "customers": 476299,
+        "pct": 35.0,
+        "pct_spend": 6.3
+      }
+    ],
+    "valuable_high_risk": 1812,
+    "valuable_definition": "top 10% by spend and bought in the last 120 days",
+    "contact_list": [
+      {
+        "customer": "customer #360321",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 120,
+        "shopping_days": 2,
+        "spend": 2.2605,
+        "return_chance": 0.0673
+      },
+      {
+        "customer": "customer #549779",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 117,
+        "shopping_days": 2,
+        "spend": 2.0536,
+        "return_chance": 0.0749
+      },
+      {
+        "customer": "customer #1126676",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 114,
+        "shopping_days": 2,
+        "spend": 1.9296,
+        "return_chance": 0.0764
+      },
+      {
+        "customer": "customer #1134842",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 94,
+        "shopping_days": 2,
+        "spend": 1.9568,
+        "return_chance": 0.0799
+      },
+      {
+        "customer": "customer #624351",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 49,
+        "shopping_days": 1,
+        "spend": 2.1459,
+        "return_chance": 0.0904
+      },
+      {
+        "customer": "customer #127068",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 71,
+        "shopping_days": 2,
+        "spend": 1.6842,
+        "return_chance": 0.0912
+      },
+      {
+        "customer": "customer #73419",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 77,
+        "shopping_days": 2,
+        "spend": 1.7346,
+        "return_chance": 0.0912
+      },
+      {
+        "customer": "customer #861507",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 59,
+        "shopping_days": 3,
+        "spend": 1.9112,
+        "return_chance": 0.0913
+      },
+      {
+        "customer": "customer #512309",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 78,
+        "shopping_days": 3,
+        "spend": 1.6769,
+        "return_chance": 0.0927
+      },
+      {
+        "customer": "customer #1122214",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 77,
+        "shopping_days": 4,
+        "spend": 1.6316,
+        "return_chance": 0.093
+      },
+      {
+        "customer": "customer #544884",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 95,
+        "shopping_days": 4,
+        "spend": 3.0616,
+        "return_chance": 0.0933
+      },
+      {
+        "customer": "customer #265849",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 89,
+        "shopping_days": 3,
+        "spend": 2.6867,
+        "return_chance": 0.0946
+      },
+      {
+        "customer": "customer #1139030",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 60,
+        "shopping_days": 4,
+        "spend": 1.6314,
+        "return_chance": 0.0967
+      },
+      {
+        "customer": "customer #381824",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 104,
+        "shopping_days": 3,
+        "spend": 1.7485,
+        "return_chance": 0.0974
+      },
+      {
+        "customer": "customer #888468",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 91,
+        "shopping_days": 3,
+        "spend": 3.7206,
+        "return_chance": 0.0974
+      },
+      {
+        "customer": "customer #1346678",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 67,
+        "shopping_days": 3,
+        "spend": 2.1552,
+        "return_chance": 0.0982
+      },
+      {
+        "customer": "customer #362940",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 58,
+        "shopping_days": 3,
+        "spend": 1.6722,
+        "return_chance": 0.0983
+      },
+      {
+        "customer": "customer #30017",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 42,
+        "shopping_days": 1,
+        "spend": 1.7003,
+        "return_chance": 0.1007
+      },
+      {
+        "customer": "customer #421681",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 111,
+        "shopping_days": 2,
+        "spend": 1.6565,
+        "return_chance": 0.1023
+      },
+      {
+        "customer": "customer #53482",
+        "segment": "Lapsed regular buyers, 30 to 44",
+        "days_since_last_purchase": 79,
+        "shopping_days": 4,
+        "spend": 2.165,
+        "return_chance": 0.1025
+      }
+    ]
+  },
+  "spend_regression_validation": {
+    "Mean of training customers (baseline)": {
+      "mae": 0.036096,
+      "mse": 0.007229,
+      "rmse": 0.085026,
+      "r2": -2e-06,
+      "wape": 1.666203
+    },
+    "Same rate as the last 8 weeks (baseline)": {
+      "mae": 0.034321,
+      "mse": 0.007413,
+      "rmse": 0.086098,
+      "r2": -0.025367,
+      "wape": 1.584283
+    },
+    "Linear Regression (closed form, ridge)": {
+      "mae": 0.029026,
+      "mse": 0.005695,
+      "rmse": 0.075465,
+      "r2": 0.212258,
+      "wape": 1.339849
+    },
+    "Gradient Descent (linear, MSE loss)": {
+      "mae": 0.029009,
+      "mse": 0.005699,
+      "rmse": 0.075494,
+      "r2": 0.211645,
+      "wape": 1.33909
+    },
+    "KNN regression (k = 25)": {
+      "mae": 0.028312,
+      "mse": 0.005862,
+      "rmse": 0.076565,
+      "r2": 0.189129,
+      "wape": 1.306886
+    }
+  },
+  "api": {
+    "summary": "GET /api/ai/hm-churn-pipeline",
+    "predict": "POST /api/ai/hm-churn-predict",
+    "max_diff_vs_pipeline": 4.9e-05
+  },
+  "trained_at": "2026-12-08"
+}

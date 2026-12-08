@@ -1,0 +1,66 @@
+{
+ "cutoff": "2020-09-23",
+ "outcome_window": [
+  "2020-09-23",
+  "2020-09-22"
+ ],
+ "customers_with_history": 1361792,
+ "customers_new_after_cutoff": 0,
+ "bought_next_4w_rate": 0.0,
+ "recency_days": {
+  "count": 1361792,
+  "mean": 236.11809219029044,
+  "std": 221.0811419252652,
+  "min": 1.0,
+  "q1": 49.0,
+  "median": 152.0,
+  "q3": 399.0,
+  "max": 734.0,
+  "p99": 725.0
+ },
+ "visits": {
+  "count": 1361792,
+  "mean": 6.658834829401259,
+  "std": 9.694406784075383,
+  "min": 1.0,
+  "q1": 1.0,
+  "median": 3.0,
+  "q3": 8.0,
+  "max": 427.0,
+  "p99": 45.0
+ },
+ "spend": {
+  "count": 1361792,
+  "mean": 0.6482280066215842,
+  "std": 1.1935271109354069,
+  "min": 0.000847457627118644,
+  "q1": 0.08806779661016949,
+  "median": 0.2455593220338983,
+  "q3": 0.7000042372881357,
+  "max": 57.66427118644072,
+  "p99": 5.68618949152543
+ },
+ "columns": [
+  "customer_idx",
+  "age",
+  "age_missing",
+  "club_active",
+  "fashion_news",
+  "active_flag",
+  "recency_days",
+  "tenure_days",
+  "visits",
+  "units",
+  "spend",
+  "avg_units_per_visit",
+  "avg_price",
+  "online_share",
+  "visits_last_8w",
+  "spend_last_8w",
+  "bought_next_4w",
+  "visits_next_4w",
+  "spend_next_4w"
+ ],
+ "note": "Feature columns use purchases before the cutoff only; *_next_4w columns are the outcome.",
+ "runtime_seconds": 120.7
+}

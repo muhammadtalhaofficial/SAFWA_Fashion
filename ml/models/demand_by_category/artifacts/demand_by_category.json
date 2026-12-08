@@ -1,0 +1,5130 @@
+{
+ "model": "Gradient Boosting + seasonal naive (average)",
+ "params": {
+  "n_estimators": 200,
+  "learning_rate": 0.05,
+  "max_depth": 2,
+  "min_leaf": 15
+ },
+ "task": "weekly demand forecasting per store category",
+ "dataset": "H&M Personalized Fashion Recommendations (Kaggle), cleaned by ml/preprocessing",
+ "categories": 17,
+ "weeks": 104,
+ "first_week": "2018-09-24",
+ "last_week": "2020-09-14",
+ "tuning_weeks": [
+  "2020-01-13",
+  "2020-04-27"
+ ],
+ "test_weeks": [
+  "2020-05-04",
+  "2020-09-14"
+ ],
+ "features": [
+  "lag1 - mean4",
+  "lag2 - mean4",
+  "lag4 - mean4",
+  "last year's move to the target week",
+  "year-on-year level change (4 weeks)",
+  "has last year",
+  "sin(week)",
+  "cos(week)",
+  "sin(2\u00b7week)",
+  "cos(2\u00b7week)",
+  "level (log mean4)",
+  "category (one-hot)"
+ ],
+ "target": "log(1 + units) minus the log 4-week mean before the forecast origin",
+ "metric": "WAPE = sum|forecast - actual| / sum actual (lower is better)",
+ "comparison": {
+  "Naive (last week)": {
+   "kind": "baseline",
+   "params": {},
+   "tune_wape_h1_4": 0.2263,
+   "wape_h1": 0.2057,
+   "wape_h1_4": 0.3841,
+   "bias_h1_4": 0.0708,
+   "wape_h1_4_store_categories": 0.3684,
+   "wape_by_h": {
+    "1": 0.2613,
+    "2": 0.4118,
+    "3": 0.4081,
+    "4": 0.4459
+   }
+  },
+  "Moving average (4 weeks)": {
+   "kind": "baseline",
+   "params": {},
+   "tune_wape_h1_4": 0.2409,
+   "wape_h1": 0.2696,
+   "wape_h1_4": 0.3137,
+   "bias_h1_4": 0.0187,
+   "wape_h1_4_store_categories": 0.3072,
+   "wape_by_h": {
+    "1": 0.1981,
+    "2": 0.2887,
+    "3": 0.3415,
+    "4": 0.4097
+   }
+  },
+  "Seasonal naive (same week last year)": {
+   "kind": "baseline",
+   "params": {},
+   "tune_wape_h1_4": 0.3006,
+   "wape_h1": 0.2147,
+   "wape_h1_4": 0.2147,
+   "bias_h1_4": 0.0998,
+   "wape_h1_4_store_categories": 0.2102,
+   "wape_by_h": {
+    "1": 0.2102,
+    "2": 0.2254,
+    "3": 0.2151,
+    "4": 0.2093
+   }
+  },
+  "Seasonal naive, level-adjusted": {
+   "kind": "baseline",
+   "params": {},
+   "tune_wape_h1_4": 0.214,
+   "wape_h1": 0.1858,
+   "wape_h1_4": 0.2031,
+   "bias_h1_4": -0.0321,
+   "wape_h1_4_store_categories": 0.1985,
+   "wape_by_h": {
+    "1": 0.1665,
+    "2": 0.2204,
+    "3": 0.2229,
+    "4": 0.2015
+   }
+  },
+  "Linear Regression (ridge)": {
+   "kind": "model",
+   "params": {
+    "l2": 100.0
+   },
+   "tune_wape_h1_4": 0.2126,
+   "wape_h1": 0.1756,
+   "wape_h1_4": 0.2542,
+   "bias_h1_4": -0.0424,
+   "wape_h1_4_store_categories": 0.244,
+   "wape_by_h": {
+    "1": 0.1762,
+    "2": 0.2548,
+    "3": 0.2772,
+    "4": 0.3
+   }
+  },
+  "Linear Regression (ridge) + seasonal naive (average)": {
+   "kind": "combination",
+   "params": {
+    "l2": 100.0
+   },
+   "tune_wape_h1_4": 0.199,
+   "wape_h1": 0.169,
+   "wape_h1_4": 0.2192,
+   "bias_h1_4": -0.0372,
+   "wape_h1_4_store_categories": 0.2113,
+   "wape_by_h": {
+    "1": 0.1658,
+    "2": 0.2259,
+    "3": 0.2403,
+    "4": 0.2401
+   }
+  },
+  "Gradient Boosting": {
+   "kind": "model",
+   "params": {
+    "n_estimators": 200,
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "min_leaf": 15
+   },
+   "tune_wape_h1_4": 0.2198,
+   "wape_h1": 0.1702,
+   "wape_h1_4": 0.2617,
+   "bias_h1_4": -0.0483,
+   "wape_h1_4_store_categories": 0.2501,
+   "wape_by_h": {
+    "1": 0.1721,
+    "2": 0.2537,
+    "3": 0.3105,
+    "4": 0.2994
+   }
+  },
+  "Gradient Boosting + seasonal naive (average)": {
+   "kind": "combination",
+   "params": {
+    "n_estimators": 200,
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "min_leaf": 15
+   },
+   "tune_wape_h1_4": 0.1933,
+   "wape_h1": 0.1603,
+   "wape_h1_4": 0.2169,
+   "bias_h1_4": -0.0402,
+   "wape_h1_4_store_categories": 0.2066,
+   "wape_by_h": {
+    "1": 0.1547,
+    "2": 0.2274,
+    "3": 0.2489,
+    "4": 0.2316
+   }
+  }
+ },
+ "best_baseline": "Seasonal naive, level-adjusted",
+ "improvement_vs_best_baseline": -0.0679,
+ "improvement_vs_best_baseline_h1": 0.1372,
+ "band": "80% interval from the chosen method's test errors 1-4 weeks ahead (log scale, per step; steps beyond 4 widen with sqrt(h/4))",
+ "horizon_weeks": 12,
+ "per_category": {
+  "Accessories": {
+   "in_store": true,
+   "units_last_4_weeks": 52632,
+   "forecast_next_4_weeks": 64791,
+   "change_vs_last_4_weeks": 0.231,
+   "same_4_weeks_last_year": 61498,
+   "test_wape_model": 0.1138,
+   "test_wape_best_baseline": 0.127,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 7725
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 10634
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 12120
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 5931
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 10599
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 7901
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 7697
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 12237
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 14811
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 15900
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 13349
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 12772
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 17657
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 18930
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 16109
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 15283
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 15704
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 17323
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 16435
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 15370
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 14519
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 13962
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 15115
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 13070
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 12506
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 11941
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 7697,
+     "predicted": 8591
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 12237,
+     "predicted": 8344
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 14811,
+     "predicted": 9684
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 15900,
+     "predicted": 9914
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 13349,
+     "predicted": 12622
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 12772,
+     "predicted": 12117
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 17657,
+     "predicted": 15530
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 18930,
+     "predicted": 17101
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 16109,
+     "predicted": 16919
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 15283,
+     "predicted": 16571
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 15704,
+     "predicted": 16268
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 17323,
+     "predicted": 17423
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 16435,
+     "predicted": 14082
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 15370,
+     "predicted": 12230
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 14519,
+     "predicted": 13501
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 13962,
+     "predicted": 13489
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 15115,
+     "predicted": 14367
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 13070,
+     "predicted": 14323
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 12506,
+     "predicted": 12541
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 11941,
+     "predicted": 12015
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 19731,
+     "lower": 13481,
+     "upper": 28877
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 18465,
+     "lower": 12378,
+     "upper": 27546
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 14103,
+     "lower": 9055,
+     "upper": 21966
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 12492,
+     "lower": 8115,
+     "upper": 19231
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 13999,
+     "lower": 8642,
+     "upper": 22676
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 16476,
+     "lower": 9713,
+     "upper": 27946
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 12345,
+     "lower": 6976,
+     "upper": 21844
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 12982,
+     "lower": 7053,
+     "upper": 23895
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 14636,
+     "lower": 7662,
+     "upper": 27956
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 33235,
+     "lower": 16801,
+     "upper": 65741
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 15106,
+     "lower": 7386,
+     "upper": 30893
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 15790,
+     "lower": 7479,
+     "upper": 33335
+    }
+   ]
+  },
+  "Activewear": {
+   "in_store": true,
+   "units_last_4_weeks": 51341,
+   "forecast_next_4_weeks": 51209,
+   "change_vs_last_4_weeks": -0.0026,
+   "same_4_weeks_last_year": 38338,
+   "test_wape_model": 0.1337,
+   "test_wape_best_baseline": 0.1301,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 9017
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 10676
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 11067
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 5299
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 6966
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 4359
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 4880
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 6248
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 7812
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 9682
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 7907
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 8355
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 11792
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 13082
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 10160
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 10107
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 10786
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 11995
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 12565
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 10562
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 10396
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 12741
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 14411
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 13067
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 13523
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 10340
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 4880,
+     "predicted": 5531
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 6248,
+     "predicted": 5630
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 7812,
+     "predicted": 5678
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 9682,
+     "predicted": 5403
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 7907,
+     "predicted": 7034
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 8355,
+     "predicted": 6866
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 11792,
+     "predicted": 10285
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 13082,
+     "predicted": 10675
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 10160,
+     "predicted": 10256
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 10107,
+     "predicted": 10511
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 10786,
+     "predicted": 10675
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 11995,
+     "predicted": 11281
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 12565,
+     "predicted": 10501
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 10562,
+     "predicted": 10348
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 10396,
+     "predicted": 10695
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 12741,
+     "predicted": 10544
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 14411,
+     "predicted": 11734
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 13067,
+     "predicted": 11862
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 13523,
+     "predicted": 9626
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 10340,
+     "predicted": 10045
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 16608,
+     "lower": 11347,
+     "upper": 24307
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 14132,
+     "lower": 9473,
+     "upper": 21082
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 10857,
+     "lower": 6971,
+     "upper": 16910
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 9612,
+     "lower": 6244,
+     "upper": 14797
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 9150,
+     "lower": 5648,
+     "upper": 14822
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 9550,
+     "lower": 5630,
+     "upper": 16199
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 7983,
+     "lower": 4511,
+     "upper": 14127
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 7464,
+     "lower": 4055,
+     "upper": 13739
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 7520,
+     "lower": 3936,
+     "upper": 14363
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 15599,
+     "lower": 7886,
+     "upper": 30856
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 7018,
+     "lower": 3431,
+     "upper": 14353
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 7194,
+     "lower": 3407,
+     "upper": 15189
+    }
+   ]
+  },
+  "Dresses": {
+   "in_store": true,
+   "units_last_4_weeks": 81147,
+   "forecast_next_4_weeks": 97393,
+   "change_vs_last_4_weeks": 0.2002,
+   "same_4_weeks_last_year": 103241,
+   "test_wape_model": 0.236,
+   "test_wape_best_baseline": 0.2303,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 21494
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 37623
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 58463
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 28950
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 39561
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 29850
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 33335
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 35733
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 64187
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 55556
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 44151
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 38668
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 82629
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 99918
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 54940
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 40106
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 39052
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 37828
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 52355
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 52648
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 43830
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 29466
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 22734
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 18224
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 20974
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 19215
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 33335,
+     "predicted": 32734
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 35733,
+     "predicted": 34334
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 64187,
+     "predicted": 35427
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 55556,
+     "predicted": 38790
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 44151,
+     "predicted": 45375
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 38668,
+     "predicted": 43548
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 82629,
+     "predicted": 73337
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 99918,
+     "predicted": 86534
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 54940,
+     "predicted": 62406
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 40106,
+     "predicted": 48286
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 39052,
+     "predicted": 51601
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 37828,
+     "predicted": 74090
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 52355,
+     "predicted": 38133
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 52648,
+     "predicted": 28204
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 43830,
+     "predicted": 27614
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 29466,
+     "predicted": 22896
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 22734,
+     "predicted": 25025
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 18224,
+     "predicted": 21505
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 20974,
+     "predicted": 20654
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 19215,
+     "predicted": 20077
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 28096,
+     "lower": 19196,
+     "upper": 41120
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 29476,
+     "lower": 19759,
+     "upper": 43972
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 21377,
+     "lower": 13725,
+     "upper": 33295
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 18444,
+     "lower": 11981,
+     "upper": 28394
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 20028,
+     "lower": 12364,
+     "upper": 32442
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 23398,
+     "lower": 13794,
+     "upper": 39686
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 19274,
+     "lower": 10892,
+     "upper": 34106
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 19837,
+     "lower": 10777,
+     "upper": 36513
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 18622,
+     "lower": 9749,
+     "upper": 35569
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 38966,
+     "lower": 19699,
+     "upper": 77077
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 21634,
+     "lower": 10578,
+     "upper": 44242
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 22494,
+     "lower": 10654,
+     "upper": 47487
+    }
+   ]
+  },
+  "Footwear": {
+   "in_store": true,
+   "units_last_4_weeks": 18501,
+   "forecast_next_4_weeks": 21067,
+   "change_vs_last_4_weeks": 0.1387,
+   "same_4_weeks_last_year": 23287,
+   "test_wape_model": 0.1673,
+   "test_wape_best_baseline": 0.1865,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 4267
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 6866
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 11664
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 6113
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 9427
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 5800
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 5710
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 5627
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 7890
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 8151
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 6610
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 5735
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 15571
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 15727
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 9237
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 8097
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 7051
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 6808
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 6692
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 6084
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 5323
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 4513
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 5067
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 4586
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 4714
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 4134
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 5710,
+     "predicted": 6345
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 5627,
+     "predicted": 6852
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 7890,
+     "predicted": 6881
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 8151,
+     "predicted": 7704
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 6610,
+     "predicted": 6615
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 5735,
+     "predicted": 6498
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 15571,
+     "predicted": 12168
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 15727,
+     "predicted": 13573
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 9237,
+     "predicted": 10872
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 8097,
+     "predicted": 9377
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 7051,
+     "predicted": 9285
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 6808,
+     "predicted": 10922
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 6692,
+     "predicted": 6636
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 6084,
+     "predicted": 6436
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 5323,
+     "predicted": 6523
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 4513,
+     "predicted": 5015
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 5067,
+     "predicted": 4125
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 4586,
+     "predicted": 4151
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 4714,
+     "predicted": 3791
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 4134,
+     "predicted": 3472
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 6578,
+     "lower": 4494,
+     "upper": 9628
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 6415,
+     "lower": 4300,
+     "upper": 9570
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 4303,
+     "lower": 2763,
+     "upper": 6703
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 3771,
+     "lower": 2449,
+     "upper": 5805
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 3763,
+     "lower": 2323,
+     "upper": 6096
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 4299,
+     "lower": 2534,
+     "upper": 7292
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 3342,
+     "lower": 1888,
+     "upper": 5914
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 3485,
+     "lower": 1893,
+     "upper": 6416
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 3355,
+     "lower": 1756,
+     "upper": 6408
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 8632,
+     "lower": 4363,
+     "upper": 17075
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 4328,
+     "lower": 2116,
+     "upper": 8853
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 3861,
+     "lower": 1829,
+     "upper": 8153
+    }
+   ]
+  },
+  "Jeans": {
+   "in_store": true,
+   "units_last_4_weeks": 44570,
+   "forecast_next_4_weeks": 48167,
+   "change_vs_last_4_weeks": 0.0807,
+   "same_4_weeks_last_year": 49507,
+   "test_wape_model": 0.2235,
+   "test_wape_best_baseline": 0.2408,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 8717
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 12646
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 11996
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 6311
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 7743
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 7209
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 6634
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 8137
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 8011
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 7905
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 7647
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 6993
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 9935
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 6998
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 8071
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 7519
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 6529
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 7683
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 7014
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 5266
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 5327
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 7910
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 12856
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 12748
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 10557
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 8409
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 6634,
+     "predicted": 7560
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 8137,
+     "predicted": 7799
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 8011,
+     "predicted": 7469
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 7905,
+     "predicted": 7617
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 7647,
+     "predicted": 7319
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 6993,
+     "predicted": 7018
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 9935,
+     "predicted": 9374
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 6998,
+     "predicted": 7239
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 8071,
+     "predicted": 7226
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 7519,
+     "predicted": 9066
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 6529,
+     "predicted": 9504
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 7683,
+     "predicted": 7659
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 7014,
+     "predicted": 7675
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 5266,
+     "predicted": 8724
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 5327,
+     "predicted": 9265
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 7910,
+     "predicted": 7520
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 12856,
+     "predicted": 5885
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 12748,
+     "predicted": 6855
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 10557,
+     "predicted": 6355
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 8409,
+     "predicted": 6325
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 15448,
+     "lower": 10554,
+     "upper": 22609
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 14192,
+     "lower": 9513,
+     "upper": 21171
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 9725,
+     "lower": 6244,
+     "upper": 15147
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 8802,
+     "lower": 5718,
+     "upper": 13551
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 8630,
+     "lower": 5327,
+     "upper": 13980
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 9097,
+     "lower": 5363,
+     "upper": 15430
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 6724,
+     "lower": 3799,
+     "upper": 11898
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 6634,
+     "lower": 3604,
+     "upper": 12211
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 6778,
+     "lower": 3548,
+     "upper": 12946
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 15522,
+     "lower": 7847,
+     "upper": 30705
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 6258,
+     "lower": 3059,
+     "upper": 12798
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 7242,
+     "lower": 3430,
+     "upper": 15290
+    }
+   ]
+  },
+  "Other": {
+   "in_store": false,
+   "units_last_4_weeks": 18021,
+   "forecast_next_4_weeks": 21600,
+   "change_vs_last_4_weeks": 0.1986,
+   "same_4_weeks_last_year": 3468,
+   "test_wape_model": 0.2273,
+   "test_wape_best_baseline": 0.2342,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 1684
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 2791
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 2778
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 1315
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 1390
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 1071
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 1218
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 1360
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 2002
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 2319
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 1984
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 1768
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 2526
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 3620
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 3755
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 3224
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 3004
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 3612
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 3700
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 3332
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 3106
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 3395
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 4712
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 4498
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 4285
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 4526
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 1218,
+     "predicted": 1145
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 1360,
+     "predicted": 1354
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 2002,
+     "predicted": 1198
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 2319,
+     "predicted": 1353
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 1984,
+     "predicted": 1838
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 1768,
+     "predicted": 1712
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 2526,
+     "predicted": 2533
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 3620,
+     "predicted": 2297
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 3755,
+     "predicted": 2552
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 3224,
+     "predicted": 2424
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 3004,
+     "predicted": 2642
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 3612,
+     "predicted": 2777
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 3700,
+     "predicted": 3248
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 3332,
+     "predicted": 3253
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 3106,
+     "predicted": 3187
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 3395,
+     "predicted": 2773
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 4712,
+     "predicted": 3315
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 4498,
+     "predicted": 3180
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 4285,
+     "predicted": 2539
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 4526,
+     "predicted": 2723
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 7034,
+     "lower": 4806,
+     "upper": 10295
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 5787,
+     "lower": 3879,
+     "upper": 8633
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 4809,
+     "lower": 3088,
+     "upper": 7491
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 3970,
+     "lower": 2578,
+     "upper": 6112
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 4349,
+     "lower": 2684,
+     "upper": 7045
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 4948,
+     "lower": 2917,
+     "upper": 8394
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 3818,
+     "lower": 2157,
+     "upper": 6756
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 4040,
+     "lower": 2194,
+     "upper": 7437
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 4842,
+     "lower": 2535,
+     "upper": 9250
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 9386,
+     "lower": 4745,
+     "upper": 18568
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 5578,
+     "lower": 2727,
+     "upper": 11408
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 6607,
+     "lower": 3129,
+     "upper": 13950
+    }
+   ]
+  },
+  "Outerwear": {
+   "in_store": true,
+   "units_last_4_weeks": 61816,
+   "forecast_next_4_weeks": 82903,
+   "change_vs_last_4_weeks": 0.3411,
+   "same_4_weeks_last_year": 70949,
+   "test_wape_model": 0.3004,
+   "test_wape_best_baseline": 0.3009,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 8044
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 11334
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 10654
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 5188
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 6473
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 5413
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 4838
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 6234
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 8048
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 6713
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 6459
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 5993
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 9873
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 6418
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 7586
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 7894
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 6170
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 7841
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 6476
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 4866
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 6122
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 8592
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 15742
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 15939
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 16550
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 13585
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 4838,
+     "predicted": 5976
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 6234,
+     "predicted": 6371
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 8048,
+     "predicted": 5950
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 6713,
+     "predicted": 5829
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 6459,
+     "predicted": 5234
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 5993,
+     "predicted": 4562
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 9873,
+     "predicted": 7814
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 6418,
+     "predicted": 5805
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 7586,
+     "predicted": 6515
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 7894,
+     "predicted": 7522
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 6170,
+     "predicted": 7187
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 7841,
+     "predicted": 5683
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 6476,
+     "predicted": 7218
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 4866,
+     "predicted": 8286
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 6122,
+     "predicted": 10970
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 8592,
+     "predicted": 8271
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 15742,
+     "predicted": 6704
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 15939,
+     "predicted": 9099
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 16550,
+     "predicted": 9200
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 13585,
+     "predicted": 8690
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 26985,
+     "lower": 18437,
+     "upper": 39494
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 24031,
+     "lower": 16109,
+     "upper": 35848
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 17715,
+     "lower": 11374,
+     "upper": 27591
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 14172,
+     "lower": 9206,
+     "upper": 21817
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 15069,
+     "lower": 9302,
+     "upper": 24409
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 18658,
+     "lower": 11000,
+     "upper": 31647
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 12562,
+     "lower": 7099,
+     "upper": 22229
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 12883,
+     "lower": 6999,
+     "upper": 23713
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 12601,
+     "lower": 6597,
+     "upper": 24068
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 39160,
+     "lower": 19797,
+     "upper": 77462
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 13579,
+     "lower": 6640,
+     "upper": 27770
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 10622,
+     "lower": 5031,
+     "upper": 22426
+    }
+   ]
+  },
+  "Polos": {
+   "in_store": true,
+   "units_last_4_weeks": 1391,
+   "forecast_next_4_weeks": 1463,
+   "change_vs_last_4_weeks": 0.0518,
+   "same_4_weeks_last_year": 1877,
+   "test_wape_model": 0.1623,
+   "test_wape_best_baseline": 0.185,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 596
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 1003
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 1889
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 899
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 1209
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 953
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 975
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 1098
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 1441
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 1608
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 1389
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 1286
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 2361
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 2530
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 1744
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 1293
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 1067
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 1130
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 1202
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 1001
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 850
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 553
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 440
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 352
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 325
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 274
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 975,
+     "predicted": 893
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 1098,
+     "predicted": 1037
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 1441,
+     "predicted": 1066
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 1608,
+     "predicted": 1393
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 1389,
+     "predicted": 1331
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 1286,
+     "predicted": 1413
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 2361,
+     "predicted": 2409
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 2530,
+     "predicted": 2690
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 1744,
+     "predicted": 1938
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 1293,
+     "predicted": 1556
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 1067,
+     "predicted": 1500
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 1130,
+     "predicted": 1413
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 1202,
+     "predicted": 896
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 1001,
+     "predicted": 701
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 850,
+     "predicted": 647
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 553,
+     "predicted": 524
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 440,
+     "predicted": 563
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 352,
+     "predicted": 446
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 325,
+     "predicted": 507
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 274,
+     "predicted": 458
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 531,
+     "lower": 362,
+     "upper": 777
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 448,
+     "lower": 300,
+     "upper": 669
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 273,
+     "lower": 175,
+     "upper": 426
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 211,
+     "lower": 137,
+     "upper": 326
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 201,
+     "lower": 124,
+     "upper": 327
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 267,
+     "lower": 157,
+     "upper": 454
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 226,
+     "lower": 127,
+     "upper": 401
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 198,
+     "lower": 107,
+     "upper": 366
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 214,
+     "lower": 112,
+     "upper": 410
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 983,
+     "lower": 497,
+     "upper": 1946
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 490,
+     "lower": 239,
+     "upper": 1004
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 261,
+     "lower": 123,
+     "upper": 552
+    }
+   ]
+  },
+  "Shirts": {
+   "in_store": true,
+   "units_last_4_weeks": 80741,
+   "forecast_next_4_weeks": 99231,
+   "change_vs_last_4_weeks": 0.229,
+   "same_4_weeks_last_year": 87501,
+   "test_wape_model": 0.1919,
+   "test_wape_best_baseline": 0.1849,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 13041
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 20612
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 27640
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 14470
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 17772
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 13095
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 14207
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 16066
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 22074
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 23269
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 19836
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 18020
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 37898
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 33048
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 25445
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 21239
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 17866
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 23365
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 18677
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 16981
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 18314
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 17380
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 21374
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 19772
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 20871
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 18724
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 14207,
+     "predicted": 15093
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 16066,
+     "predicted": 15755
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 22074,
+     "predicted": 14982
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 23269,
+     "predicted": 16075
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 19836,
+     "predicted": 17704
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 18020,
+     "predicted": 16887
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 37898,
+     "predicted": 34356
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 33048,
+     "predicted": 29606
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 25445,
+     "predicted": 27646
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 21239,
+     "predicted": 26307
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 17866,
+     "predicted": 27490
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 23365,
+     "predicted": 30182
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 18677,
+     "predicted": 19504
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 16981,
+     "predicted": 17993
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 18314,
+     "predicted": 18504
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 17380,
+     "predicted": 13392
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 21374,
+     "predicted": 13057
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 19772,
+     "predicted": 14947
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 20871,
+     "predicted": 13470
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 18724,
+     "predicted": 13274
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 31082,
+     "lower": 21237,
+     "upper": 45490
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 28831,
+     "lower": 19327,
+     "upper": 43010
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 21228,
+     "lower": 13630,
+     "upper": 33063
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 18090,
+     "lower": 11751,
+     "upper": 27849
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 18680,
+     "lower": 11532,
+     "upper": 30259
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 18937,
+     "lower": 11164,
+     "upper": 32121
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 14856,
+     "lower": 8395,
+     "upper": 26289
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 14637,
+     "lower": 7952,
+     "upper": 26943
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 14541,
+     "lower": 7613,
+     "upper": 27775
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 30071,
+     "lower": 15202,
+     "upper": 59482
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 15502,
+     "lower": 7580,
+     "upper": 31703
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 16142,
+     "lower": 7646,
+     "upper": 34078
+    }
+   ]
+  },
+  "Shorts": {
+   "in_store": true,
+   "units_last_4_weeks": 7643,
+   "forecast_next_4_weeks": 4760,
+   "change_vs_last_4_weeks": -0.3772,
+   "same_4_weeks_last_year": 8083,
+   "test_wape_model": 0.3217,
+   "test_wape_best_baseline": 0.313,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 3544
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 7646
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 27183
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 12859
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 18104
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 14268
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 15836
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 13857
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 21376
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 26175
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 21501
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 18328
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 31026
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 44598
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 19316
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 13707
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 14322
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 13190
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 14158
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 17489
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 12000
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 6098
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 2621
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 1860
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 1652
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 1510
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 15836,
+     "predicted": 15720
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 13857,
+     "predicted": 15524
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 21376,
+     "predicted": 15767
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 26175,
+     "predicted": 20638
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 21501,
+     "predicted": 21067
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 18328,
+     "predicted": 18460
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 31026,
+     "predicted": 34062
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 44598,
+     "predicted": 42718
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 19316,
+     "predicted": 31519
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 13707,
+     "predicted": 25018
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 14322,
+     "predicted": 26804
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 13190,
+     "predicted": 38911
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 14158,
+     "predicted": 13003
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 17489,
+     "predicted": 10730
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 12000,
+     "predicted": 10436
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 6098,
+     "predicted": 8822
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 2621,
+     "predicted": 5832
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 1860,
+     "predicted": 3680
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 1652,
+     "predicted": 3088
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 1510,
+     "predicted": 2638
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 1696,
+     "lower": 1159,
+     "upper": 2483
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 1294,
+     "lower": 867,
+     "upper": 1930
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 921,
+     "lower": 591,
+     "upper": 1435
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 849,
+     "lower": 551,
+     "upper": 1308
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 609,
+     "lower": 376,
+     "upper": 988
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 714,
+     "lower": 421,
+     "upper": 1212
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 600,
+     "lower": 339,
+     "upper": 1063
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 667,
+     "lower": 362,
+     "upper": 1228
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 710,
+     "lower": 371,
+     "upper": 1358
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 1712,
+     "lower": 865,
+     "upper": 3387
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 797,
+     "lower": 389,
+     "upper": 1630
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 754,
+     "lower": 357,
+     "upper": 1593
+    }
+   ]
+  },
+  "Skirts": {
+   "in_store": true,
+   "units_last_4_weeks": 25539,
+   "forecast_next_4_weeks": 31802,
+   "change_vs_last_4_weeks": 0.2452,
+   "same_4_weeks_last_year": 38195,
+   "test_wape_model": 0.236,
+   "test_wape_best_baseline": 0.2146,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 5696
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 9473
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 13849
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 7518
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 10777
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 7023
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 6987
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 7075
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 11985
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 12137
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 9420
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 8452
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 18449
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 21445
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 11797
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 9111
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 8537
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 8395
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 10338
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 12090
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 11997
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 8088
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 7122
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 6408
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 6326
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 5683
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 6987,
+     "predicted": 7300
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 7075,
+     "predicted": 8078
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 11985,
+     "predicted": 8554
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 12137,
+     "predicted": 9768
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 9420,
+     "predicted": 9431
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 8452,
+     "predicted": 8018
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 18449,
+     "predicted": 15373
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 21445,
+     "predicted": 17420
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 11797,
+     "predicted": 14345
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 9111,
+     "predicted": 11730
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 8537,
+     "predicted": 11982
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 8395,
+     "predicted": 15994
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 10338,
+     "predicted": 8638
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 12090,
+     "predicted": 7383
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 11997,
+     "predicted": 8156
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 8088,
+     "predicted": 6820
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 7122,
+     "predicted": 7649
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 6408,
+     "predicted": 8399
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 6326,
+     "predicted": 7914
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 5683,
+     "predicted": 6820
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 9255,
+     "lower": 6323,
+     "upper": 13546
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 9553,
+     "lower": 6403,
+     "upper": 14251
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 7120,
+     "lower": 4571,
+     "upper": 11090
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 5874,
+     "lower": 3815,
+     "upper": 9043
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 5949,
+     "lower": 3672,
+     "upper": 9638
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 6370,
+     "lower": 3755,
+     "upper": 10805
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 5409,
+     "lower": 3056,
+     "upper": 9571
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 4893,
+     "lower": 2658,
+     "upper": 9008
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 4978,
+     "lower": 2606,
+     "upper": 9510
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 11638,
+     "lower": 5883,
+     "upper": 23022
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 6214,
+     "lower": 3038,
+     "upper": 12709
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 6621,
+     "lower": 3136,
+     "upper": 13978
+    }
+   ]
+  },
+  "Sweaters": {
+   "in_store": true,
+   "units_last_4_weeks": 157211,
+   "forecast_next_4_weeks": 241864,
+   "change_vs_last_4_weeks": 0.5385,
+   "same_4_weeks_last_year": 249508,
+   "test_wape_model": 0.4006,
+   "test_wape_best_baseline": 0.4046,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 14654
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 16061
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 11331
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 6481
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 7427
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 6742
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 6447
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 8217
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 9133
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 8596
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 8576
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 7633
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 8342
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 6418
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 7243
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 7507
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 7369
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 8865
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 9886
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 7326
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 10105
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 17145
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 36815
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 39692
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 44658
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 36046
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 6447,
+     "predicted": 7837
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 8217,
+     "predicted": 7325
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 9133,
+     "predicted": 7423
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 8596,
+     "predicted": 7634
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 8576,
+     "predicted": 6144
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 7633,
+     "predicted": 5822
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 8342,
+     "predicted": 10144
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 6418,
+     "predicted": 8767
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 7243,
+     "predicted": 8970
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 7507,
+     "predicted": 9707
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 7369,
+     "predicted": 9765
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 8865,
+     "predicted": 8621
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 9886,
+     "predicted": 8685
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 7326,
+     "predicted": 10310
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 10105,
+     "predicted": 16705
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 17145,
+     "predicted": 14479
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 36815,
+     "predicted": 12003
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 39692,
+     "predicted": 18527
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 44658,
+     "predicted": 19264
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 36046,
+     "predicted": 22186
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 70385,
+     "lower": 48091,
+     "upper": 103014
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 75305,
+     "lower": 50480,
+     "upper": 112336
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 52109,
+     "lower": 33457,
+     "upper": 81158
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 44065,
+     "lower": 28624,
+     "upper": 67835
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 44814,
+     "lower": 27665,
+     "upper": 72591
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 50770,
+     "lower": 29932,
+     "upper": 86113
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 35270,
+     "lower": 19932,
+     "upper": 62411
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 33913,
+     "lower": 18424,
+     "upper": 62421
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 34690,
+     "lower": 18162,
+     "upper": 66259
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 96154,
+     "lower": 48610,
+     "upper": 190198
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 32383,
+     "lower": 15835,
+     "upper": 66224
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 30298,
+     "lower": 14351,
+     "upper": 63962
+    }
+   ]
+  },
+  "Sweatshirts": {
+   "in_store": true,
+   "units_last_4_weeks": 31781,
+   "forecast_next_4_weeks": 41038,
+   "change_vs_last_4_weeks": 0.2913,
+   "same_4_weeks_last_year": 29293,
+   "test_wape_model": 0.4511,
+   "test_wape_best_baseline": 0.3967,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 4150
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 3117
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 1778
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 843
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 779
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 745
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 970
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 1630
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 1574
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 1474
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 1481
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 1788
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 1398
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 1033
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 1358
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 1315
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 1814
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 2559
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 2696
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 1908
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 1900
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 3591
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 8699
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 9035
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 8229
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 5818
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 970,
+     "predicted": 991
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 1630,
+     "predicted": 1018
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 1574,
+     "predicted": 810
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 1474,
+     "predicted": 811
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 1481,
+     "predicted": 1108
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 1788,
+     "predicted": 1208
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 1398,
+     "predicted": 1689
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 1033,
+     "predicted": 1570
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 1358,
+     "predicted": 1460
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 1315,
+     "predicted": 2169
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 1814,
+     "predicted": 1644
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 2559,
+     "predicted": 1277
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 2696,
+     "predicted": 1814
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 1908,
+     "predicted": 2081
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 1900,
+     "predicted": 2983
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 3591,
+     "predicted": 2053
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 8699,
+     "predicted": 2270
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 9035,
+     "predicted": 4071
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 8229,
+     "predicted": 4011
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 5818,
+     "predicted": 4168
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 11881,
+     "lower": 8118,
+     "upper": 17390
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 13439,
+     "lower": 9008,
+     "upper": 20047
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 8737,
+     "lower": 5609,
+     "upper": 13608
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 6981,
+     "lower": 4534,
+     "upper": 10747
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 6856,
+     "lower": 4232,
+     "upper": 11106
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 7319,
+     "lower": 4315,
+     "upper": 12416
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 5663,
+     "lower": 3200,
+     "upper": 10022
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 5780,
+     "lower": 3140,
+     "upper": 10640
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 6467,
+     "lower": 3385,
+     "upper": 12352
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 15239,
+     "lower": 7703,
+     "upper": 30144
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 5158,
+     "lower": 2522,
+     "upper": 10549
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 4988,
+     "lower": 2362,
+     "upper": 10532
+    }
+   ]
+  },
+  "Swimwear": {
+   "in_store": false,
+   "units_last_4_weeks": 20384,
+   "forecast_next_4_weeks": 12469,
+   "change_vs_last_4_weeks": -0.3883,
+   "same_4_weeks_last_year": 16131,
+   "test_wape_model": 0.3873,
+   "test_wape_best_baseline": 0.3393,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 13885
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 29169
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 50333
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 26538
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 38767
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 24535
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 32414
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 45338
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 61387
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 64338
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 49794
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 35916
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 55919
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 88128
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 41952
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 28828
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 37949
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 25448
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 30210
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 47574
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 34241
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 13431
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 7649
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 5390
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 3896
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 3449
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 32414,
+     "predicted": 30999
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 45338,
+     "predicted": 32861
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 61387,
+     "predicted": 31975
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 64338,
+     "predicted": 40968
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 49794,
+     "predicted": 47225
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 35916,
+     "predicted": 64257
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 55919,
+     "predicted": 71235
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 88128,
+     "predicted": 93334
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 41952,
+     "predicted": 59189
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 28828,
+     "predicted": 47892
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 37949,
+     "predicted": 50459
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 25448,
+     "predicted": 68714
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 30210,
+     "predicted": 22040
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 47574,
+     "predicted": 22401
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 34241,
+     "predicted": 22932
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 13431,
+     "predicted": 16344
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 7649,
+     "predicted": 12736
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 5390,
+     "predicted": 9914
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 3896,
+     "predicted": 9280
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 3449,
+     "predicted": 6957
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 3522,
+     "lower": 2406,
+     "upper": 5155
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 3896,
+     "lower": 2612,
+     "upper": 5813
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 2991,
+     "lower": 1920,
+     "upper": 4660
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 2060,
+     "lower": 1338,
+     "upper": 3172
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 1585,
+     "lower": 978,
+     "upper": 2568
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 1829,
+     "lower": 1078,
+     "upper": 3103
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 1657,
+     "lower": 936,
+     "upper": 2933
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 1773,
+     "lower": 963,
+     "upper": 3265
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 1895,
+     "lower": 992,
+     "upper": 3621
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 4121,
+     "lower": 2083,
+     "upper": 8153
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 1790,
+     "lower": 875,
+     "upper": 3661
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 2533,
+     "lower": 1199,
+     "upper": 5349
+    }
+   ]
+  },
+  "T-Shirts": {
+   "in_store": true,
+   "units_last_4_weeks": 139179,
+   "forecast_next_4_weeks": 146395,
+   "change_vs_last_4_weeks": 0.0518,
+   "same_4_weeks_last_year": 151381,
+   "test_wape_model": 0.1241,
+   "test_wape_best_baseline": 0.1143,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 44667
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 59716
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 88415
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 45071
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 58600
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 42088
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 45659
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 51814
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 63359
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 65179
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 53973
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 53232
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 84732
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 100761
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 69151
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 55036
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 51879
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 56708
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 52395
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 52244
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 46259
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 39632
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 40038
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 34846
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 34859
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 29436
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 45659,
+     "predicted": 41004
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 51814,
+     "predicted": 47614
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 63359,
+     "predicted": 48792
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 65179,
+     "predicted": 54258
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 53973,
+     "predicted": 56092
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 53232,
+     "predicted": 52411
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 84732,
+     "predicted": 85936
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 100761,
+     "predicted": 98689
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 69151,
+     "predicted": 74398
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 55036,
+     "predicted": 67853
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 51879,
+     "predicted": 67813
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 56708,
+     "predicted": 77360
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 52395,
+     "predicted": 50530
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 52244,
+     "predicted": 43680
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 46259,
+     "predicted": 38984
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 39632,
+     "predicted": 32184
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 40038,
+     "predicted": 35964
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 34846,
+     "predicted": 32647
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 34859,
+     "predicted": 29439
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 29436,
+     "predicted": 27345
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 46709,
+     "lower": 31915,
+     "upper": 68363
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 40630,
+     "lower": 27236,
+     "upper": 60610
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 32556,
+     "lower": 20903,
+     "upper": 50704
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 26500,
+     "lower": 17214,
+     "upper": 40795
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 26508,
+     "lower": 16364,
+     "upper": 42939
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 27925,
+     "lower": 16463,
+     "upper": 47365
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 22099,
+     "lower": 12488,
+     "upper": 39104
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 21722,
+     "lower": 11801,
+     "upper": 39983
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 21899,
+     "lower": 11465,
+     "upper": 41828
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 47080,
+     "lower": 23801,
+     "upper": 93128
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 20733,
+     "lower": 10138,
+     "upper": 42400
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 23539,
+     "lower": 11150,
+     "upper": 49695
+    }
+   ]
+  },
+  "Trousers": {
+   "in_store": true,
+   "units_last_4_weeks": 146545,
+   "forecast_next_4_weeks": 175994,
+   "change_vs_last_4_weeks": 0.201,
+   "same_4_weeks_last_year": 158548,
+   "test_wape_model": 0.1835,
+   "test_wape_best_baseline": 0.1502,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 32767
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 42445
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 42352
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 24685
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 33207
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 25377
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 24279
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 28126
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 32591
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 33951
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 33233
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 27107
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 44962
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 40670
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 33401
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 26953
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 24478
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 27736
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 28302
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 23686
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 23105
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 27509
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 38133
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 37615
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 38993
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 31804
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 24279,
+     "predicted": 26430
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 28126,
+     "predicted": 27020
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 32591,
+     "predicted": 28091
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 33951,
+     "predicted": 27705
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 33233,
+     "predicted": 27375
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 27107,
+     "predicted": 25318
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 44962,
+     "predicted": 41204
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 40670,
+     "predicted": 39700
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 33401,
+     "predicted": 34626
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 26953,
+     "predicted": 34182
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 24478,
+     "predicted": 35123
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 27736,
+     "predicted": 36927
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 28302,
+     "predicted": 25745
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 23686,
+     "predicted": 26034
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 23105,
+     "predicted": 26889
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 27509,
+     "predicted": 23049
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 38133,
+     "predicted": 24090
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 37615,
+     "predicted": 26542
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 38993,
+     "predicted": 24183
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 31804,
+     "predicted": 24530
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 54744,
+     "lower": 37404,
+     "upper": 80122
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 51660,
+     "lower": 34630,
+     "upper": 77065
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 38761,
+     "lower": 24887,
+     "upper": 60369
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 30829,
+     "lower": 20026,
+     "upper": 47459
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 31139,
+     "lower": 19223,
+     "upper": 50441
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 34365,
+     "lower": 20260,
+     "upper": 58289
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 25050,
+     "lower": 14156,
+     "upper": 44327
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 24057,
+     "lower": 13070,
+     "upper": 44281
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 25185,
+     "lower": 13186,
+     "upper": 48105
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 61181,
+     "lower": 30930,
+     "upper": 121020
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 30606,
+     "lower": 14966,
+     "upper": 62591
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 26855,
+     "lower": 12720,
+     "upper": 56696
+    }
+   ]
+  },
+  "Underwear & Nightwear": {
+   "in_store": false,
+   "units_last_4_weeks": 117794,
+   "forecast_next_4_weeks": 146977,
+   "change_vs_last_4_weeks": 0.2477,
+   "same_4_weeks_last_year": 134275,
+   "test_wape_model": 0.1119,
+   "test_wape_best_baseline": 0.0905,
+   "history": [
+    {
+     "week_start": "2020-03-23",
+     "units": 31786
+    },
+    {
+     "week_start": "2020-03-30",
+     "units": 40028
+    },
+    {
+     "week_start": "2020-04-06",
+     "units": 42581
+    },
+    {
+     "week_start": "2020-04-13",
+     "units": 25131
+    },
+    {
+     "week_start": "2020-04-20",
+     "units": 33123
+    },
+    {
+     "week_start": "2020-04-27",
+     "units": 26511
+    },
+    {
+     "week_start": "2020-05-04",
+     "units": 25724
+    },
+    {
+     "week_start": "2020-05-11",
+     "units": 31125
+    },
+    {
+     "week_start": "2020-05-18",
+     "units": 36368
+    },
+    {
+     "week_start": "2020-05-25",
+     "units": 39821
+    },
+    {
+     "week_start": "2020-06-01",
+     "units": 33284
+    },
+    {
+     "week_start": "2020-06-08",
+     "units": 31277
+    },
+    {
+     "week_start": "2020-06-15",
+     "units": 49934
+    },
+    {
+     "week_start": "2020-06-22",
+     "units": 49753
+    },
+    {
+     "week_start": "2020-06-29",
+     "units": 43098
+    },
+    {
+     "week_start": "2020-07-06",
+     "units": 34776
+    },
+    {
+     "week_start": "2020-07-13",
+     "units": 31277
+    },
+    {
+     "week_start": "2020-07-20",
+     "units": 34812
+    },
+    {
+     "week_start": "2020-07-27",
+     "units": 32107
+    },
+    {
+     "week_start": "2020-08-03",
+     "units": 30243
+    },
+    {
+     "week_start": "2020-08-10",
+     "units": 29042
+    },
+    {
+     "week_start": "2020-08-17",
+     "units": 30045
+    },
+    {
+     "week_start": "2020-08-24",
+     "units": 32443
+    },
+    {
+     "week_start": "2020-08-31",
+     "units": 28944
+    },
+    {
+     "week_start": "2020-09-07",
+     "units": 30297
+    },
+    {
+     "week_start": "2020-09-14",
+     "units": 26110
+    }
+   ],
+   "backtest": [
+    {
+     "week_start": "2020-05-04",
+     "actual": 25724,
+     "predicted": 29300
+    },
+    {
+     "week_start": "2020-05-11",
+     "actual": 31125,
+     "predicted": 28289
+    },
+    {
+     "week_start": "2020-05-18",
+     "actual": 36368,
+     "predicted": 31687
+    },
+    {
+     "week_start": "2020-05-25",
+     "actual": 39821,
+     "predicted": 34320
+    },
+    {
+     "week_start": "2020-06-01",
+     "actual": 33284,
+     "predicted": 31085
+    },
+    {
+     "week_start": "2020-06-08",
+     "actual": 31277,
+     "predicted": 33261
+    },
+    {
+     "week_start": "2020-06-15",
+     "actual": 49934,
+     "predicted": 44152
+    },
+    {
+     "week_start": "2020-06-22",
+     "actual": 49753,
+     "predicted": 45988
+    },
+    {
+     "week_start": "2020-06-29",
+     "actual": 43098,
+     "predicted": 42726
+    },
+    {
+     "week_start": "2020-07-06",
+     "actual": 34776,
+     "predicted": 40604
+    },
+    {
+     "week_start": "2020-07-13",
+     "actual": 31277,
+     "predicted": 38286
+    },
+    {
+     "week_start": "2020-07-20",
+     "actual": 34812,
+     "predicted": 38919
+    },
+    {
+     "week_start": "2020-07-27",
+     "actual": 32107,
+     "predicted": 32815
+    },
+    {
+     "week_start": "2020-08-03",
+     "actual": 30243,
+     "predicted": 32488
+    },
+    {
+     "week_start": "2020-08-10",
+     "actual": 29042,
+     "predicted": 31859
+    },
+    {
+     "week_start": "2020-08-17",
+     "actual": 30045,
+     "predicted": 25111
+    },
+    {
+     "week_start": "2020-08-24",
+     "actual": 32443,
+     "predicted": 27214
+    },
+    {
+     "week_start": "2020-08-31",
+     "actual": 28944,
+     "predicted": 26403
+    },
+    {
+     "week_start": "2020-09-07",
+     "actual": 30297,
+     "predicted": 23187
+    },
+    {
+     "week_start": "2020-09-14",
+     "actual": 26110,
+     "predicted": 23199
+    }
+   ],
+   "forecast": [
+    {
+     "week_start": "2020-09-21",
+     "units": 45058,
+     "lower": 30786,
+     "upper": 65945
+    },
+    {
+     "week_start": "2020-09-28",
+     "units": 41268,
+     "lower": 27664,
+     "upper": 61561
+    },
+    {
+     "week_start": "2020-10-05",
+     "units": 31664,
+     "lower": 20330,
+     "upper": 49316
+    },
+    {
+     "week_start": "2020-10-12",
+     "units": 28987,
+     "lower": 18830,
+     "upper": 44624
+    },
+    {
+     "week_start": "2020-10-19",
+     "units": 33325,
+     "lower": 20573,
+     "upper": 53982
+    },
+    {
+     "week_start": "2020-10-26",
+     "units": 36759,
+     "lower": 21672,
+     "upper": 62349
+    },
+    {
+     "week_start": "2020-11-02",
+     "units": 29154,
+     "lower": 16475,
+     "upper": 51588
+    },
+    {
+     "week_start": "2020-11-09",
+     "units": 30868,
+     "lower": 16770,
+     "upper": 56816
+    },
+    {
+     "week_start": "2020-11-16",
+     "units": 32151,
+     "lower": 16833,
+     "upper": 61410
+    },
+    {
+     "week_start": "2020-11-23",
+     "units": 79432,
+     "lower": 40156,
+     "upper": 157121
+    },
+    {
+     "week_start": "2020-11-30",
+     "units": 30580,
+     "lower": 14953,
+     "upper": 62536
+    },
+    {
+     "week_start": "2020-12-07",
+     "units": 30974,
+     "lower": 14672,
+     "upper": 65391
+    }
+   ]
+  }
+ },
+ "trained_at": "2026-12-07"
+}

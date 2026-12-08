@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="320" viewBox="0 0 620 320" font-family="Helvetica, Arial, sans-serif">
+<rect width="620" height="320" fill="#ffffff"/>
+<text x="16" y="24" font-size="14" font-weight="700" fill="#1a1714">Rentals by garment category (top 12)</text>
+<text x="182" y="54" text-anchor="end" font-size="11" fill="#1a1714">dress</text>
+<rect x="190" y="44" width="360.0" height="14" fill="#1a1714"/>
+<text x="556.0" y="54" font-size="10" fill="#737373">92.9k</text>
+<text x="182" y="76" text-anchor="end" font-size="11" fill="#1a1714">gown</text>
+<rect x="190" y="66" width="172.0" height="14" fill="#1a1714"/>
+<text x="368.0" y="76" font-size="10" fill="#737373">44.4k</text>
+<text x="182" y="98" text-anchor="end" font-size="11" fill="#1a1714">sheath</text>
+<rect x="190" y="88" width="74.9" height="14" fill="#1a1714"/>
+<text x="270.9" y="98" font-size="10" fill="#737373">19.3k</text>
+<text x="182" y="120" text-anchor="end" font-size="11" fill="#1a1714">shift</text>
+<rect x="190" y="110" width="20.8" height="14" fill="#1a1714"/>
+<text x="216.8" y="120" font-size="10" fill="#737373">5.4k</text>
+<text x="182" y="142" text-anchor="end" font-size="11" fill="#1a1714">jumpsuit</text>
+<rect x="190" y="132" width="20.1" height="14" fill="#1a1714"/>
+<text x="216.1" y="142" font-size="10" fill="#737373">5.2k</text>
+<text x="182" y="164" text-anchor="end" font-size="11" fill="#1a1714">top</text>
+<rect x="190" y="154" width="19.1" height="14" fill="#1a1714"/>
+<text x="215.1" y="164" font-size="10" fill="#737373">4.9k</text>
+<text x="182" y="186" text-anchor="end" font-size="11" fill="#1a1714">maxi</text>
+<rect x="190" y="176" width="13.3" height="14" fill="#1a1714"/>
+<text x="209.3" y="186" font-size="10" fill="#737373">3.4k</text>
+<text x="182" y="208" text-anchor="end" font-size="11" fill="#1a1714">romper</text>
+<rect x="190" y="198" width="11.9" height="14" fill="#1a1714"/>
+<text x="207.9" y="208" font-size="10" fill="#737373">3.1k</text>
+<text x="182" y="230" text-anchor="end" font-size="11" fill="#1a1714">jacket</text>
+<rect x="190" y="220" width="9.3" height="14" fill="#1a1714"/>
+<text x="205.3" y="230" font-size="10" fill="#737373">2.4k</text>
+<text x="182" y="252" text-anchor="end" font-size="11" fill="#1a1714">mini</text>
+<rect x="190" y="242" width="6.8" height="14" fill="#1a1714"/>
+<text x="202.8" y="252" font-size="10" fill="#737373">1.8k</text>
+<text x="182" y="274" text-anchor="end" font-size="11" fill="#1a1714">skirt</text>
+<rect x="190" y="264" width="5.9" height="14" fill="#1a1714"/>
+<text x="201.9" y="274" font-size="10" fill="#737373">1.5k</text>
+<text x="182" y="296" text-anchor="end" font-size="11" fill="#1a1714">sweater</text>
+<rect x="190" y="286" width="4.5" height="14" fill="#1a1714"/>
+<text x="200.5" y="296" font-size="10" fill="#737373">1.1k</text>
+</svg>

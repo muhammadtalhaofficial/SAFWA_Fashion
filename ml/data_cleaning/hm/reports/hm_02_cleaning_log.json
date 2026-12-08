@@ -1,0 +1,200 @@
+{
+  "stage": "cleaning log",
+  "generated": "2026-12-07",
+  "steps": [
+    {
+      "table": "customers",
+      "rule": "C1",
+      "description": "drop duplicate customer_id",
+      "rows_before": 1371980,
+      "rows_after": 1371980,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "customers",
+      "rule": "C2",
+      "description": "FN, Active missing -> 0",
+      "rows_before": 1371980,
+      "rows_after": 1371980,
+      "rows_removed": 0,
+      "values_changed": 1802626
+    },
+    {
+      "table": "customers",
+      "rule": "C3",
+      "description": "club_member_status missing -> UNKNOWN",
+      "rows_before": 1371980,
+      "rows_after": 1371980,
+      "rows_removed": 0,
+      "values_changed": 6062
+    },
+    {
+      "table": "customers",
+      "rule": "C4",
+      "description": "fashion_news_frequency 'None', missing -> NONE",
+      "rows_before": 1371980,
+      "rows_after": 1371980,
+      "rows_removed": 0,
+      "values_changed": 16011
+    },
+    {
+      "table": "customers",
+      "rule": "C5",
+      "description": "age outside 16..99 (0) or missing -> median 32, flag age_missing",
+      "rows_before": 1371980,
+      "rows_after": 1371980,
+      "rows_removed": 0,
+      "values_changed": 15861
+    },
+    {
+      "table": "customers",
+      "rule": "C6",
+      "description": "drop postal_code column (hashed, ~350k values)",
+      "rows_before": 1371980,
+      "rows_after": 1371980,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "customers",
+      "rule": "C7",
+      "description": "customer_id (64 chars) -> customer_idx (int), mapping saved",
+      "rows_before": 1371980,
+      "rows_after": 1371980,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "articles",
+      "rule": "A1",
+      "description": "drop duplicate article_id",
+      "rows_before": 105542,
+      "rows_after": 105542,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "articles",
+      "rule": "A2",
+      "description": "drop 10 numeric code columns that repeat a name column",
+      "rows_before": 105542,
+      "rows_after": 105542,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "articles",
+      "rule": "A3",
+      "description": "placeholder labels (undefined, -1, blank) -> Unknown",
+      "rows_before": 105542,
+      "rows_after": 105542,
+      "rows_removed": 0,
+      "values_changed": 210
+    },
+    {
+      "table": "articles",
+      "rule": "A4",
+      "description": "detail_desc missing -> '' with has_description flag",
+      "rows_before": 105542,
+      "rows_after": 105542,
+      "rows_removed": 0,
+      "values_changed": 416
+    },
+    {
+      "table": "articles",
+      "rule": "A5",
+      "description": "add store_category, segment, is_fashion",
+      "rows_before": 105542,
+      "rows_after": 105542,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "transactions",
+      "rule": "T1",
+      "description": "drop rows with missing field, invalid date or non-numeric price",
+      "rows_before": 31788324,
+      "rows_after": 31788324,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "transactions",
+      "rule": "T2",
+      "description": "drop rows with price <= 0",
+      "rows_before": 31788324,
+      "rows_after": 31788324,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "transactions",
+      "rule": "T3",
+      "description": "drop rows pointing at an unknown article or customer",
+      "rows_before": 31788324,
+      "rows_after": 31788324,
+      "rows_removed": 0,
+      "values_changed": 0
+    },
+    {
+      "table": "transactions",
+      "rule": "T4",
+      "description": "drop price outliers (log price outside Q1-3·IQR..Q3+3·IQR of its product type)",
+      "rows_before": 31788324,
+      "rows_after": 31695578,
+      "rows_removed": 92746,
+      "values_changed": 0,
+      "examples": [
+        {
+          "t_dat": "2018-09-20",
+          "customer_id": "00b1804e347ad55d1a75d7c07169e17d1890ad48953824879234177741a85955",
+          "article_id": "0294008002",
+          "price": "0.013542372881355931",
+          "sales_channel_id": "2",
+          "product_type": "Costumes",
+          "fence_low": 0.01524,
+          "fence_high": 0.01833
+        },
+        {
+          "t_dat": "2018-09-20",
+          "customer_id": "044cf4faf79854a300e1203a5f4dbcd03585da1b194d0b0fba4ca13bd0661765",
+          "article_id": "0616086002",
+          "price": "0.0033728813559322033",
+          "sales_channel_id": "2",
+          "product_type": "Swimwear bottom",
+          "fence_low": 0.00383,
+          "fence_high": 0.08171
+        },
+        {
+          "t_dat": "2018-09-20",
+          "customer_id": "090ac65ad7e08f3c38bbda53d3524d6cb34e07d2072c5b0ac9ce5a17215ac6fd",
+          "article_id": "0633347005",
+          "price": "0.011542372881355933",
+          "sales_channel_id": "2",
+          "product_type": "Underwear set",
+          "fence_low": 0.01433,
+          "fence_high": 0.03904
+        }
+      ]
+    },
+    {
+      "table": "transactions",
+      "rule": "T5",
+      "description": "merge identical same-day rows into one line with quantity",
+      "rows_before": 31695578,
+      "rows_after": 28728083,
+      "rows_removed": 2967495,
+      "values_changed": 2967495
+    },
+    {
+      "table": "transactions",
+      "rule": "T6",
+      "description": "encode customer_idx, add week_start",
+      "rows_before": 28728083,
+      "rows_after": 28728083,
+      "rows_removed": 0,
+      "values_changed": 0
+    }
+  ]
+}
