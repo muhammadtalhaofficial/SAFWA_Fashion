@@ -8,6 +8,8 @@ and reads the sentiment of reviews. The store is built with **React**, the API w
 **FastAPI**, and every ML algorithm is written **from scratch in NumPy** (no scikit-learn,
 no pandas).
 
+![SAFWA home page](docs/images/store-home.png)
+
 ---
 
 ## How it works
@@ -45,6 +47,28 @@ reviews with live sentiment, wishlist, cart, checkout and order history, custome
 
 ---
 
+## Screenshots
+
+### The store
+
+| Categories in Focus | Product page |
+|---|---|
+| ![Categories in Focus](docs/images/store-categories.png) | ![Product page](docs/images/store-product.png) |
+| **AI Colour Match** (what goes with this piece) | **Customer reviews** (each scored live by the sentiment model) |
+| ![AI Colour Match](docs/images/store-colour-match.png) | ![Customer reviews](docs/images/store-reviews.png) |
+| **AI Size Finder: your measurements** | **AI Size Finder: the trained fit model's answer** |
+| ![AI Size Finder form](docs/images/store-size-finder-form.png) | ![AI Size Finder result](docs/images/store-size-finder-result.png) |
+
+### The admin console
+
+| Models (every model, its test score and baseline) | Demand forecast |
+|---|---|
+| ![Admin Models page](docs/images/admin-models.png) | ![Demand forecast](docs/images/admin-forecast.png) |
+| **Stock planner** | **Review sentiment** |
+| ![Stock planner](docs/images/admin-stock-planner.png) | ![Review sentiment](docs/images/admin-reviews.png) |
+
+---
+
 ## The ML models
 
 All scores are on test data the model never saw, and each model must beat a simple baseline.
@@ -63,6 +87,27 @@ All scores are on test data the model never saw, and each model must beat a simp
 The **stock planner** reuses the per-category demand model: next month's sales are last
 month's sales scaled by the category's forecast change, plus a safety buffer equal to the
 model's measured error.
+
+### Evaluation
+
+**All eight algorithms compared on validation data** (red bar = the best simple baseline):
+
+| Size fit (macro F1) | Churn (F1) | Buy again (F1) |
+|---|---|---|
+| <img src="ml/pipelines/size_fit_renttherunway/charts/phase08_comparison.svg" alt="Size fit: algorithms compared" /> | <img src="ml/pipelines/churn_hm/charts/phase08_comparison.svg" alt="Churn: algorithms compared" /> | <img src="ml/pipelines/buy_again_online_retail/charts/phase08_comparison.svg" alt="Buy again: algorithms compared" /> |
+
+**Final test of the served models:**
+
+| Size fit: confusion matrix on the test set | Churn: F1 on training, validation, test and a later month |
+|---|---|
+| <img src="ml/pipelines/size_fit_renttherunway/charts/phase10_confusion_test.svg" alt="Size fit confusion matrix" /> | <img src="ml/pipelines/churn_hm/charts/phase10_generalisation.svg" alt="Churn generalisation" /> |
+
+The churn scores barely drop from training (0.539) to a later month the model never saw
+(0.496), so it is not overfitting.
+
+**Customer segments** found by K-Means, shown on the first two principal components:
+
+<img src="ml/models/customer_rfm_segments/charts/02_segments_pca.svg" alt="Customer segments (K-Means)" width="80%" />
 
 ### Algorithms written from scratch
 
